@@ -1,0 +1,313 @@
+/* Miner Flow level format, v1 (drafted by this tool; the game has no official level file yet).
+   One level is one JSON object with these keys, in this order:
+
+   Level         level number (1, 2, 3 ...), also the row in the Level Data sheet
+   Difficulty    0 Normal, 1 Hard, 2 Super hard
+   Colors        color letters used in the level, e.g. "BCW"
+   SlotCount     slots at the start (GDD: set per level; RV Slot can add up to 6 in total)
+   SlotLocks     one number per slot: Locked Slot counter, 0 = open
+   WallRows      the brick wall, one string per row, top row first. A color letter is a brick, "." is no brick.
+   Columns       mine cart columns, left to right (1–5). Each column is a list of carts, front cart first.
+                 A cart: {"Color":"B","Miners":20} plus optional element keys:
+                   "Hidden":true   Hidden Cart: color and number show only when it is the front cart
+                   "Lock":3        Locked Cart: counter, starts when it is the front cart
+                   "Link":1        Linked Carts: the two carts with the same Link number are chained;
+                                   they must sit in two columns side by side
+   BlockedQueue  null, or {"Columns":[0,1],"Count":3}: Blocked Queue. The blocker starts on the first column
+                 listed (columns counted from 0), moves to the other one when the counter hits 0, and the
+                 counter resets.
+
+   Rules the checks use: every color has as many miners in its carts as bricks on the wall. */
+
+export const VERSION=1;
+export const KEYS=['Level','Difficulty','Colors','SlotCount','SlotLocks','WallRows','Columns','BlockedQueue'];
+export const CART_KEYS=['Color','Miners','Hidden','Lock','Link'];
+
+/* Color letters. None are confirmed by the game yet; the hex values are picked to read well in the tool. */
+export const PALETTE=[
+  {k:'R',name:'Red',hex:'#E5484D'},
+  {k:'O',name:'Orange',hex:'#F27A1A'},
+  {k:'Y',name:'Yellow',hex:'#F5C21A'},
+  {k:'L',name:'Lime',hex:'#9BD13A'},
+  {k:'G',name:'Green',hex:'#2FB457'},
+  {k:'C',name:'Cyan',hex:'#45C8E6'},
+  {k:'B',name:'Blue',hex:'#2F6FEB'},
+  {k:'P',name:'Purple',hex:'#7B4DDB'},
+  {k:'K',name:'Pink',hex:'#EE5FAE'},
+  {k:'N',name:'Brown',hex:'#9A5B2E'},
+  {k:'W',name:'White',hex:'#F2F4F8'},
+  {k:'A',name:'Gray',hex:'#8A93A6'},
+  {k:'D',name:'Black',hex:'#2B2F3A'},
+];
+export const COLOR_KEYS=PALETTE.map(p=>p.k);
+export const LIGHT=new Set(['W','Y','L','C']);
+export const colorHex=k=>(PALETTE.find(p=>p.k===k)||{hex:'#888'}).hex;
+export const colorName=k=>(PALETTE.find(p=>p.k===k)||{name:k}).name;
+export const EMPTY='.';
+export const DIFFICULTY=[{v:0,name:'Normal'},{v:1,name:'Hard'},{v:2,name:'Super hard'}];
+export const LIMITS={minColumns:1,maxColumns:5,minMiners:5,maxMiners:40,maxSlots:6,maxWall:48};
+
+export function blankLevel(n){
+  const rows=[
+    '..BBBB..',
+    '.BCCCCB.',
+    'BCCWWCCB',
+    'BCWWWWCB',
+    'BCCWWCCB',
+    '.BCCCCB.',
+    '..BBBB..'];
+  return normalize({Level:n||1,Difficulty:0,Colors:'BCW',SlotCount:5,SlotLocks:[0,0,0,0,0],WallRows:rows,
+    Columns:[[{Color:'B',Miners:10},{Color:'W',Miners:8}],[{Color:'C',Miners:10},{Color:'B',Miners:8}],[{Color:'C',Miners:8}]],BlockedQueue:null});
+}
+
+/* Cart: keys in a fixed order, element keys only when set. */
+export function normCart(c){
+  const o={Color:String(c&&c.Color||'').toUpperCase().slice(0,1)||'?',Miners:Math.round(+(c&&c.Miners))||0};
+  if(c&&c.Hidden)o.Hidden=true;
+  if(c&&+c.Lock>0)o.Lock=Math.round(+c.Lock);
+  if(c&&+c.Link>0)o.Link=Math.round(+c.Link);
+  for(const k of Object.keys(c||{}))if(!CART_KEYS.includes(k))o[k]=c[k];
+  return o;
+}
+/* Fill in anything missing and put the keys in order. Unknown keys are kept at the end so nothing is lost. */
+export function normalize(src){
+  src=src&&typeof src==='object'?src:{};
+  const out={};
+  out.Level=Number.isFinite(+src.Level)&&src.Level!==''&&src.Level!=null?+src.Level:1;
+  out.Difficulty=Number.isFinite(+src.Difficulty)?+src.Difficulty:0;
+  out.Colors=typeof src.Colors==='string'?src.Colors:inferColors(src);
+  out.SlotCount=+src.SlotCount>0?Math.round(+src.SlotCount):5;
+  let locks=Array.isArray(src.SlotLocks)?src.SlotLocks.map(x=>Math.max(0,Math.round(+x)||0)):[];
+  while(locks.length<out.SlotCount)locks.push(0);locks.length=out.SlotCount;
+  out.SlotLocks=locks;
+  out.WallRows=Array.isArray(src.WallRows)?src.WallRows.map(String):[];
+  out.Columns=Array.isArray(src.Columns)?src.Columns.map(col=>Array.isArray(col)?col.map(normCart):[]):[];
+  const bq=src.BlockedQueue;
+  out.BlockedQueue=bq&&Array.isArray(bq.Columns)?{Columns:bq.Columns.slice(0,2).map(x=>Math.round(+x)||0),Count:Math.max(1,Math.round(+bq.Count)||1)}:null;
+  for(const k of Object.keys(src))if(!(k in out))out[k]=src[k];
+  return out;
+}
+function inferColors(src){
+  const s=new Set();(src.WallRows||[]).forEach(r=>{for(const ch of String(r))if(ch!==EMPTY)s.add(ch);});
+  return COLOR_KEYS.filter(k=>s.has(k)).join('')+[...s].filter(k=>!COLOR_KEYS.includes(k)).join('');
+}
+
+/* Written layout: 2-space indent, one wall row per line, one cart per line. Easy to read in the sheet and in a diff. */
+export function serialize(lv){
+  lv=normalize(lv);
+  const j=v=>JSON.stringify(v);
+  const lines=['{'];
+  const keys=Object.keys(lv);
+  keys.forEach((k,i)=>{
+    const end=i<keys.length-1?',':'';
+    const v=lv[k];
+    if(k==='WallRows'){
+      lines.push(`  "WallRows": [`);
+      v.forEach((r,ri)=>lines.push(`    ${j(r)}${ri<v.length-1?',':''}`));
+      lines.push(`  ]${end}`);
+    }else if(k==='Columns'){
+      lines.push(`  "Columns": [`);
+      v.forEach((col,ci)=>{
+        if(!col.length){lines.push(`    []${ci<v.length-1?',':''}`);return;}
+        lines.push('    [');
+        col.forEach((c,i2)=>lines.push(`      ${cartJson(c)}${i2<col.length-1?',':''}`));
+        lines.push(`    ]${ci<v.length-1?',':''}`);
+      });
+      lines.push(`  ]${end}`);
+    }else if(k==='SlotLocks'){
+      lines.push(`  "SlotLocks": [${v.join(', ')}]${end}`);
+    }else if(k==='BlockedQueue'&&v){
+      lines.push(`  "BlockedQueue": {"Columns": [${v.Columns.join(', ')}], "Count": ${v.Count}}${end}`);
+    }else{
+      lines.push(`  ${j(k)}: ${JSON.stringify(v,null,2).replace(/\n/g,'\n  ')}${end}`);
+    }
+  });
+  lines.push('}');
+  return lines.join('\n');
+}
+const cartJson=c=>'{'+Object.keys(c).map(k=>`${JSON.stringify(k)}: ${JSON.stringify(c[k])}`).join(', ')+'}';
+export const serializeAll=list=>'[\n'+list.map(lv=>serialize(lv).replace(/^/gm,'  ')).join(',\n')+'\n]';
+
+export function looksLikeLevel(o){return !!(o&&typeof o==='object'&&!Array.isArray(o)&&Array.isArray(o.WallRows)&&Array.isArray(o.Columns));}
+/* Reads one level, a list, {levels:[...]}, objects pasted one after another, or rows copied from the sheet
+   (Level number, tab, the JSON cell; quotes doubled the way the sheet copies them). */
+export function parseLevels(text){
+  text=String(text||'').trim();if(!text)return [];
+  if(/\t"\{/.test(text)||/^"\{/.test(text)){
+    const got=[];
+    for(const m of text.matchAll(/(?:^|\n)\s*(\d*)\s*\t?"((?:[^"]|"")*)"/g)){
+      try{const x=JSON.parse(m[2].replace(/""/g,'"'));if(looksLikeLevel(x)){if(m[1]&&x.Level==null)x.Level=+m[1];got.push(normalize(x));}}catch(e){}
+    }
+    if(got.length)return got;
+  }
+  let o;
+  try{o=JSON.parse(text);}catch(e){
+    const parts=[];let depth=0,start=-1,q=false,es=false;
+    for(let i=0;i<text.length;i++){const ch=text[i];
+      if(q){if(es)es=false;else if(ch==='\\')es=true;else if(ch==='"')q=false;continue;}
+      if(ch==='"')q=true;else if(ch==='{'){if(!depth)start=i;depth++;}else if(ch==='}'){depth--;if(!depth&&start>=0){parts.push(text.slice(start,i+1));start=-1;}}}
+    const got=[];parts.forEach(p=>{try{const x=JSON.parse(p);if(looksLikeLevel(x))got.push(normalize(x));}catch(e2){}});
+    return got;
+  }
+  if(Array.isArray(o))return o.filter(looksLikeLevel).map(normalize);
+  if(looksLikeLevel(o))return [normalize(o)];
+  if(o&&Array.isArray(o.levels))return o.levels.filter(looksLikeLevel).map(normalize);
+  if(o&&Array.isArray(o.Levels))return o.Levels.filter(looksLikeLevel).map(normalize);
+  return [];
+}
+
+/* ---------- wall ---------- */
+export const wallSize=lv=>({rows:(lv.WallRows||[]).length,cols:Math.max(0,...(lv.WallRows||['']).map(r=>r.length))});
+export function brickCounts(lv){
+  const by={};let total=0;
+  (lv.WallRows||[]).forEach(r=>{for(const ch of r)if(ch!==EMPTY){by[ch]=(by[ch]||0)+1;total++;}});
+  return {by,total};
+}
+export function minerCounts(lv){
+  const by={};let total=0,carts=0;
+  (lv.Columns||[]).forEach(col=>col.forEach(c=>{by[c.Color]=(by[c.Color]||0)+(+c.Miners||0);total+=+c.Miners||0;carts++;}));
+  return {by,total,carts};
+}
+/* Bricks a miner can reach: a brick next to the outside of the wall, or next to an empty cell that is
+   joined to the outside through other empty cells. */
+export function reachable(grid){
+  const R=grid.length,C=R?grid[0].length:0;
+  const open=Array.from({length:R},()=>new Uint8Array(C));
+  const st=[];
+  const push=(r,c)=>{if(r<0||c<0||r>=R||c>=C||open[r][c]||grid[r][c]!==EMPTY)return;open[r][c]=1;st.push(r,c);};
+  for(let r=0;r<R;r++){push(r,0);push(r,C-1);}
+  for(let c=0;c<C;c++){push(0,c);push(R-1,c);}
+  while(st.length){const c=st.pop(),r=st.pop();push(r+1,c);push(r-1,c);push(r,c+1);push(r,c-1);}
+  const out=Array.from({length:R},()=>new Uint8Array(C));
+  for(let r=0;r<R;r++)for(let c=0;c<C;c++){
+    if(grid[r][c]===EMPTY)continue;
+    if(r===0||c===0||r===R-1||c===C-1||open[r-1][c]||open[r+1][c]||open[r][c-1]||open[r][c+1])out[r][c]=1;
+  }
+  return out;
+}
+/* Peel order: how many layers of bricks lie between a brick and the outside (0 = reachable now). */
+export function depthMap(rows){
+  const grid=rows.map(r=>[...r]),R=grid.length,C=R?grid[0].length:0;
+  const d=Array.from({length:R},()=>new Array(C).fill(-1));
+  let layer=0,left=0;grid.forEach(r=>r.forEach(ch=>{if(ch!==EMPTY)left++;}));
+  while(left>0&&layer<999){
+    const re=reachable(grid),hit=[];
+    for(let r=0;r<R;r++)for(let c=0;c<C;c++)if(re[r][c]){d[r][c]=layer;hit.push([r,c]);}
+    if(!hit.length)break;
+    hit.forEach(([r,c])=>{grid[r][c]=EMPTY;left--;});layer++;
+  }
+  return d;
+}
+
+/* ---------- summary ---------- */
+export function tally(lv){
+  const b=brickCounts(lv),m=minerCounts(lv);
+  let hidden=0,locked=0,links=new Set();
+  (lv.Columns||[]).forEach(col=>col.forEach(c=>{if(c.Hidden)hidden++;if(c.Lock)locked++;if(c.Link)links.add(c.Link);}));
+  return {bricks:b.total,bricksBy:b.by,miners:m.total,minersBy:m.by,carts:m.carts,hidden,locked,linked:links.size,
+    lockedSlots:(lv.SlotLocks||[]).filter(x=>x>0).length,blocked:!!lv.BlockedQueue};
+}
+
+/* ---------- checks ---------- */
+export function check(lv){
+  const out=[];
+  const bad=t=>out.push({lvl:'bad',t}),warn=t=>out.push({lvl:'warn',t});
+  const colors=String(lv.Colors||'');
+  if(!colors.length)bad('Colors is empty.');
+  [...colors].forEach(k=>{if(!COLOR_KEYS.includes(k))bad(`Colors has "${k}", which is not a known color letter.`);});
+  if(new Set(colors).size!==colors.length)warn('Colors lists a color twice.');
+  // wall
+  const rows=lv.WallRows||[];
+  if(!rows.length)bad('The wall has no rows.');
+  const W=rows.length?rows[0].length:0;
+  rows.forEach((row,r)=>{
+    if(row.length!==W)bad(`Wall row ${r+1} has ${row.length} cells, row 1 has ${W}.`);
+    [...row].forEach((k,c)=>{if(k!==EMPTY&&!colors.includes(k))bad(`Wall row ${r+1}, cell ${c+1}: "${k}" is not in Colors.`);});
+  });
+  if(rows.length>LIMITS.maxWall||W>LIMITS.maxWall)warn(`The wall is ${W}×${rows.length}; the tool is tuned for up to ${LIMITS.maxWall}×${LIMITS.maxWall}.`);
+  // slots
+  const n=+lv.SlotCount;
+  if(!(n>0))bad('SlotCount must be above 0.');
+  if(n>LIMITS.maxSlots)warn(`SlotCount is ${n}. RV Slot caps a level at ${LIMITS.maxSlots} slots, so a level should start below that.`);
+  else if(n===LIMITS.maxSlots)warn(`SlotCount is ${n}, the RV Slot cap: the RV Slot ad can't add a slot in this level.`);
+  const locks=lv.SlotLocks||[];
+  if(locks.length!==n)bad(`SlotLocks has ${locks.length} numbers, SlotCount is ${n}.`);
+  if(n>0&&locks.length&&locks.every(x=>x>0))bad('Every slot is locked: no cart can ever go up, so no lock can open.');
+  // columns
+  const cols=lv.Columns||[];
+  if(cols.length<LIMITS.minColumns||cols.length>LIMITS.maxColumns)bad(`The level has ${cols.length} cart columns; the GDD allows ${LIMITS.minColumns} to ${LIMITS.maxColumns}.`);
+  cols.forEach((col,ci)=>{
+    if(!col.length)warn(`Column ${ci+1} has no carts.`);
+    col.forEach((c,i)=>{
+      const at=`Column ${ci+1}, cart ${i+1}`;
+      if(!colors.includes(c.Color))bad(`${at}: color "${c.Color}" is not in Colors.`);
+      if(!(c.Miners>0))bad(`${at}: Miners must be above 0.`);
+      else if(c.Miners<LIMITS.minMiners||c.Miners>LIMITS.maxMiners)warn(`${at}: ${c.Miners} miner${c.Miners===1?'':'s'}; the GDD range is ${LIMITS.minMiners}–${LIMITS.maxMiners}.`);
+    });
+  });
+  // linked carts
+  const links={};
+  cols.forEach((col,ci)=>col.forEach((c,i)=>{if(c.Link){(links[c.Link]=links[c.Link]||[]).push({ci,i});}}));
+  Object.entries(links).forEach(([id,a])=>{
+    if(a.length!==2){bad(`Link ${id} is on ${a.length} cart${a.length===1?'':'s'}; a link joins exactly 2 carts.`);return;}
+    const [p,q]=a;
+    if(p.ci===q.ci)bad(`Link ${id} joins two carts in the same column ${p.ci+1}; it must join two columns side by side.`);
+    else if(Math.abs(p.ci-q.ci)!==1)bad(`Link ${id} joins columns ${p.ci+1} and ${q.ci+1}; it must join two columns side by side.`);
+    if(n<2)bad(`Link ${id}: linked carts need 2 empty slots, the level has ${n}.`);
+  });
+  // blocked queue
+  const bq=lv.BlockedQueue;
+  if(bq){
+    const [a,b]=bq.Columns;
+    if(bq.Columns.length!==2)bad('BlockedQueue needs exactly 2 columns.');
+    else{
+      if(a===b)bad('BlockedQueue: the 2 columns must be different.');
+      [a,b].forEach(x=>{if(!(x>=0&&x<cols.length))bad(`BlockedQueue: column ${x} does not exist (columns are counted from 0).`);});
+    }
+    if(!(bq.Count>0))bad('BlockedQueue: Count must be above 0.');
+    if(cols.length<3)warn('BlockedQueue with fewer than 3 columns: while one column is blocked, few carts can be sent.');
+  }
+  // bricks vs miners
+  const b=brickCounts(lv),m=minerCounts(lv);
+  const all=new Set([...Object.keys(b.by),...Object.keys(m.by)]);
+  [...all].sort().forEach(k=>{
+    const bb=b.by[k]||0,mm=m.by[k]||0;
+    if(bb!==mm)bad(`${colorName(k)} (${k}): ${bb} brick${bb===1?'':'s'} on the wall, ${mm} miner${mm===1?'':'s'} in carts. They must be equal.`);
+  });
+  [...colors].forEach(k=>{if(!b.by[k]&&!m.by[k])warn(`${colorName(k)} (${k}) is in Colors but not used.`);});
+  if(![0,1,2].includes(lv.Difficulty))warn(`Difficulty is ${lv.Difficulty}; the tool knows 0 Normal, 1 Hard, 2 Super hard.`);
+  if(!(lv.Level>0))warn('Level should be a number from 1.');
+  return out;
+}
+export const statusOf=issues=>issues.some(i=>i.lvl==='bad')?'bad':issues.some(i=>i.lvl==='warn')?'warn':'ok';
+
+/* ---------- cart generator ----------
+   Splits each color's bricks into carts in the order miners would take them (outer layer first, lowest row first),
+   then deals the carts into columns. mix 0 = strict peel order (easy), 1 = fully random (hard). */
+export function genCarts(lv,o){
+  const {columns=3,min=10,max=30,step=5,mix=0.3,rand=Math.random}=o||{};
+  const rows=lv.WallRows,d=depthMap(rows),R=rows.length,C=R?rows[0].length:0;
+  const byColor={};
+  for(let r=0;r<R;r++)for(let c=0;c<C;c++){const k=rows[r][c];if(k===EMPTY)continue;(byColor[k]=byColor[k]||[]).push({r,c,d:d[r][c]});}
+  const carts=[];
+  const sizes=[];for(let s=Math.max(1,min);s<=max;s+=Math.max(1,step))sizes.push(s);
+  Object.keys(byColor).forEach(k=>{
+    const list=byColor[k].sort((a,b)=>a.d-b.d||b.r-a.r||Math.abs(a.c-C/2)-Math.abs(b.c-C/2));
+    let i=0;
+    while(i<list.length){
+      let left=list.length-i;
+      let s=sizes[Math.floor(rand()*sizes.length)]||left;
+      if(left-s<min&&left-s>0)s=left<=max?left:Math.max(min,left-min);
+      s=Math.min(s,left);
+      const chunk=list.slice(i,i+s);
+      carts.push({Color:k,Miners:s,key:chunk[0].d+chunk.length*0.02});
+      i+=s;
+    }
+  });
+  const maxKey=Math.max(1,...carts.map(c=>c.key));
+  carts.forEach(c=>{c.sort=(1-mix)*c.key/maxKey+mix*rand();});
+  carts.sort((a,b)=>a.sort-b.sort);
+  const out=Array.from({length:columns},()=>[]);
+  carts.forEach((c,i)=>out[i%columns].push({Color:c.Color,Miners:c.Miners}));
+  return out;
+}

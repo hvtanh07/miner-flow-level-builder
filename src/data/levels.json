@@ -1,0 +1,383 @@
+[
+  {
+    "Level": 1,
+    "Difficulty": 0,
+    "Colors": "RK",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      ".RR...RR.",
+      "RKKR.RRRR",
+      "RKRRRRRRR",
+      "RKRRRRRRR",
+      ".RKRRRRR.",
+      "..RRRRR..",
+      "...RRR...",
+      "....R...."
+    ],
+    "Columns": [
+      [
+        {"Color": "R", "Miners": 6},
+        {"Color": "R", "Miners": 10},
+        {"Color": "R", "Miners": 11}
+      ],
+      [
+        {"Color": "R", "Miners": 8},
+        {"Color": "K", "Miners": 5},
+        {"Color": "R", "Miners": 6}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 2,
+    "Difficulty": 0,
+    "Colors": "RWD",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "...RRRR...",
+      ".RRWWRRRR.",
+      "RRWWWRRWRR",
+      "RRRRRRWWWR",
+      "RWWRRRRWRR",
+      "RRRRRRRRRR",
+      "..WWWWWW..",
+      "..WDWWDW..",
+      "..WDWWDW..",
+      "..WWDDWW.."
+    ],
+    "Columns": [
+      [
+        {"Color": "R", "Miners": 6},
+        {"Color": "W", "Miners": 12},
+        {"Color": "W", "Miners": 6},
+        {"Color": "W", "Miners": 12}
+      ],
+      [
+        {"Color": "R", "Miners": 12},
+        {"Color": "D", "Miners": 6},
+        {"Color": "R", "Miners": 15},
+        {"Color": "R", "Miners": 7}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 3,
+    "Difficulty": 0,
+    "Colors": "OYD",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "....OOOO....",
+      "..OOYOOOO..O",
+      ".OODYOOOOOOO",
+      "ODDOYOOOOOO.",
+      "ODDOYOOOOOO.",
+      ".OOOYOOOOOOO",
+      "..OOYOOOO..O",
+      "....OOOO...."
+    ],
+    "Columns": [
+      [
+        {"Color": "O", "Miners": 10},
+        {"Color": "Y", "Miners": 6},
+        {"Color": "O", "Miners": 14}
+      ],
+      [
+        {"Color": "O", "Miners": 8},
+        {"Color": "D", "Miners": 5}
+      ],
+      [
+        {"Color": "O", "Miners": 12},
+        {"Color": "O", "Miners": 13}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 4,
+    "Difficulty": 0,
+    "Colors": "YGK",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "...KKK.KKK..",
+      "..KKKKKKKKK.",
+      "..KKKYYYKKK.",
+      "..KKYYYYYKK.",
+      "..KKKYYYKKK.",
+      "..KKKKKKKKK.",
+      "...KKK.KKK..",
+      "......G.....",
+      "..GG..G.....",
+      "...GGGG..GG.",
+      "......GGGG..",
+      "......G....."
+    ],
+    "Columns": [
+      [
+        {"Color": "K", "Miners": 6},
+        {"Color": "K", "Miners": 12},
+        {"Color": "K", "Miners": 10}
+      ],
+      [
+        {"Color": "K", "Miners": 6},
+        {"Color": "K", "Miners": 12}
+      ],
+      [
+        {"Color": "G", "Miners": 15},
+        {"Color": "Y", "Miners": 11}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 5,
+    "Difficulty": 0,
+    "Colors": "GWAD",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "A..........A",
+      "AA........AA",
+      "AWA......AWA",
+      "AWWAAAAAAWWA",
+      "AAAAAAAAAAAA",
+      "AAGDAAAAGDAA",
+      "AAGGAAAAGGAA",
+      "AAAAADDAAAAA",
+      "AWWWADDAWWWA",
+      ".AWWWWWWWWA.",
+      "..AAAAAAAA.."
+    ],
+    "Columns": [
+      [
+        {"Color": "A", "Miners": 16},
+        {"Color": "W", "Miners": 8},
+        {"Color": "A", "Miners": 14}
+      ],
+      [
+        {"Color": "A", "Miners": 8},
+        {"Color": "A", "Miners": 16},
+        {"Color": "G", "Miners": 6}
+      ],
+      [
+        {"Color": "A", "Miners": 16},
+        {"Color": "W", "Miners": 12},
+        {"Color": "D", "Miners": 6}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 6,
+    "Difficulty": 0,
+    "Colors": "OCBPW",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "....BBBBBB....",
+      "..BBBBBBBBBB..",
+      ".BBCCCCCCCCBB.",
+      ".BCCWWCCWWCCB.",
+      "BBCWPWWWWPWCBB",
+      "BCWWPWWWWPWWCB",
+      "BCWWWWOOWWWWCB",
+      "PCWWWWWWWWWWCP",
+      "PBCWWWWWWWWCBP",
+      "PBCWWWWWWWWCBP",
+      ".BCCWWWWWWCCB.",
+      ".BBCCCCCCCCBB.",
+      "..OOO....OOO.."
+    ],
+    "Columns": [
+      [
+        {"Color": "O", "Miners": 8},
+        {"Color": "B", "Miners": 20},
+        {"Color": "C", "Miners": 14}
+      ],
+      [
+        {"Color": "B", "Miners": 8},
+        {"Color": "W", "Miners": 10},
+        {"Color": "W", "Miners": 15}
+      ],
+      [
+        {"Color": "P", "Miners": 10},
+        {"Color": "C", "Miners": 24},
+        {"Color": "W", "Miners": 11}
+      ],
+      [
+        {"Color": "B", "Miners": 12},
+        {"Color": "W", "Miners": 13},
+        {"Color": "W", "Miners": 9}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 7,
+    "Difficulty": 0,
+    "Colors": "RGNW",
+    "SlotCount": 5,
+    "SlotLocks": [0, 0, 0, 0, 0],
+    "WallRows": [
+      "....NN.....",
+      ".....NGGG..",
+      ".....NGG...",
+      "..RRRNRRR..",
+      ".RRWWRRRRR.",
+      "RRWRRRRRRRR",
+      "RRWRRRRRRRR",
+      "RRRWRRRRRRR",
+      "RRRRRRRRRRR",
+      ".RRRRRRRRR.",
+      "..RRRRRRR..",
+      "...RR.RR..."
+    ],
+    "Columns": [
+      [
+        {"Color": "N", "Miners": 5},
+        {"Color": "R", "Miners": 16},
+        {"Color": "R", "Miners": 8}
+      ],
+      [
+        {"Color": "R", "Miners": 20},
+        {"Color": "W", "Miners": 5, "Hidden": true},
+        {"Color": "R", "Miners": 10}
+      ],
+      [
+        {"Color": "G", "Miners": 5},
+        {"Color": "R", "Miners": 20, "Hidden": true}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 8,
+    "Difficulty": 0,
+    "Colors": "OY",
+    "SlotCount": 4,
+    "SlotLocks": [0, 0, 0, 0],
+    "WallRows": [
+      "......Y......",
+      ".....YYY.....",
+      ".....YOY.....",
+      "YYYYYYOYYYYYY",
+      ".YYOOOOOOOYY.",
+      "..YYOOOOOYY..",
+      "...YYOOOYY...",
+      "...YYOYOYY...",
+      "..YYOY.YOYY..",
+      "..YYY...YYY..",
+      ".YY.......YY."
+    ],
+    "Columns": [
+      [
+        {"Color": "Y", "Miners": 6},
+        {"Color": "Y", "Miners": 6, "Hidden": true}
+      ],
+      [
+        {"Color": "Y", "Miners": 9},
+        {"Color": "Y", "Miners": 12, "Hidden": true}
+      ],
+      [
+        {"Color": "Y", "Miners": 9},
+        {"Color": "O", "Miners": 9, "Hidden": true}
+      ],
+      [
+        {"Color": "Y", "Miners": 9},
+        {"Color": "O", "Miners": 12, "Hidden": true}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 9,
+    "Difficulty": 0,
+    "Colors": "RGCNW",
+    "SlotCount": 4,
+    "SlotLocks": [0, 0, 0, 0],
+    "WallRows": [
+      ".....RR.......",
+      "....RRRR..NN..",
+      "...RRRRRR.NN..",
+      "..RRRRRRRRRR..",
+      ".RRRRRRRRRRRR.",
+      "RRRRRRRRRRRRRR",
+      ".WWWWWWWWWWWW.",
+      ".WCCCWWWWNNNW.",
+      ".WCCCWWWWNNNW.",
+      ".WWWWWWWWNNNW.",
+      ".WWWWWWWWNNNW.",
+      "GGGGGGGGGGGGGG"
+    ],
+    "Columns": [
+      [
+        {"Color": "W", "Miners": 12},
+        {"Color": "G", "Miners": 14},
+        {"Color": "R", "Miners": 16, "Hidden": true}
+      ],
+      [
+        {"Color": "W", "Miners": 12},
+        {"Color": "R", "Miners": 8, "Hidden": true},
+        {"Color": "W", "Miners": 18, "Hidden": true}
+      ],
+      [
+        {"Color": "N", "Miners": 16},
+        {"Color": "C", "Miners": 6}
+      ],
+      [
+        {"Color": "R", "Miners": 16},
+        {"Color": "R", "Miners": 8}
+      ]
+    ],
+    "BlockedQueue": null
+  },
+  {
+    "Level": 10,
+    "Difficulty": 1,
+    "Colors": "ROYLBPW",
+    "SlotCount": 3,
+    "SlotLocks": [0, 0, 0],
+    "WallRows": [
+      ".....RRRRRR.....",
+      "...RRROOOORRR...",
+      "..RROOYYYYOORR..",
+      ".RROYYLLLLYYORR.",
+      ".ROYYLLBBLLYYOR.",
+      "RROYLBBPPBBLYORR",
+      "ROYLLBPPPPBLLYOR",
+      "ROYLBBP..PBBLYOR",
+      "ROYLBP....PBLYOR",
+      "WWWLBP....PBLWWW",
+      "WWWWWW....WWWWWW"
+    ],
+    "Columns": [
+      [
+        {"Color": "B", "Miners": 9},
+        {"Color": "Y", "Miners": 6},
+        {"Color": "P", "Miners": 12},
+        {"Color": "B", "Miners": 7}
+      ],
+      [
+        {"Color": "Y", "Miners": 14},
+        {"Color": "R", "Miners": 11},
+        {"Color": "W", "Miners": 6},
+        {"Color": "L", "Miners": 11}
+      ],
+      [
+        {"Color": "O", "Miners": 14},
+        {"Color": "O", "Miners": 6, "Hidden": true},
+        {"Color": "W", "Miners": 12, "Hidden": true}
+      ],
+      [
+        {"Color": "L", "Miners": 9},
+        {"Color": "R", "Miners": 6},
+        {"Color": "R", "Miners": 15, "Hidden": true}
+      ]
+    ],
+    "BlockedQueue": null
+  }
+]
