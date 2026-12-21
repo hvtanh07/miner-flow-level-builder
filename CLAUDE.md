@@ -11,4 +11,4 @@ When asked to write or update level data in the sheet:
 
 # Level format
 
-The format is v1, drafted by this tool (the game had no official format yet). Keys and their meaning are in README.md. If the game later fixes its own format, change `src/format.js` and the README together, and keep old levels readable.
+The format is the game's standard format (team sample files in `tests/samples/`, 2026-12-21). Keys are in README.md. Color numbers other than L 2, Y 4, P 5, N 7, W 10 are guesses (`STD_COLOR` in `src/format.js`). Old v1 files still import.

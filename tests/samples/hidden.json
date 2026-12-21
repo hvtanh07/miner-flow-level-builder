@@ -1,0 +1,102 @@
+{
+  "name": "Ice Cream",
+  "slots": 5,
+  "picture": [
+    "...WWWWW...",
+    "..WPPPPPW..",
+    ".PPPPPPPPP.",
+    ".PPWPPPPPP.",
+    "PPPPPPPWPPP",
+    "PPPPPPPPPPP",
+    ".PPPPPPPPP.",
+    "NNNNNNNNNNN",
+    ".NYNNNNNYN.",
+    ".NNNYNNNNN.",
+    "..NNNNNYN..",
+    "..NYNNNNN..",
+    "...NNNYN...",
+    "....NNN....",
+    ".....N....."
+  ],
+  "columns": [
+    [
+      {
+        "color": 10,
+        "miners": 9,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 7,
+        "miners": 14,
+        "hidden": true,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 5,
+        "miners": 10,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      }
+    ],
+    [
+      {
+        "color": 7,
+        "miners": 16,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 5,
+        "miners": 12,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      }
+    ],
+    [
+      {
+        "color": 4,
+        "miners": 6,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 5,
+        "miners": 17,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      }
+    ],
+    [
+      {
+        "color": 5,
+        "miners": 13,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 7,
+        "miners": 16,
+        "hidden": true,
+        "link": -1,
+        "lock": 0
+      }
+    ]
+  ],
+  "slotLocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "blocker": null
+}

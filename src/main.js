@@ -1,6 +1,6 @@
 import './style.css';
-import ORIGINAL from './data/levels.json';
-import {PALETTE,COLOR_KEYS,colorHex,colorName,LIGHT,EMPTY,DIFFICULTY,LIMITS,normalize,normCart,serialize,serializeAll,parseLevels,
+import ORIGINAL_STD from './data/levels.json';
+import {PALETTE,COLOR_KEYS,colorHex,colorName,LIGHT,EMPTY,DIFFICULTY,LIMITS,normalize,normCart,serialize,fromStandard,STD_COLOR,STD_CONFIRMED,serializeAll,parseLevels,
   blankLevel,tally,check,statusOf,wallSize,brickCounts,minerCounts,genCarts,reachable} from './format.js';
 import {newGame,step,tap,canTap,pickUp,removeBooster,tornado,rvSlot,canBooster,canRelease,botChoice,simulate,rng,blockedCol} from './engine.js';
 import {layout,fitCanvas,toWorld,draw,hitPlay} from './render.js';
@@ -21,6 +21,8 @@ let tool='paint',brushColor='B',sel=null;
 let prefs={zoom:'fit',botRuns:20,botThink:0.5,showReach:true,gen:{columns:3,min:10,max:30,step:5,mix:0.3,seed:1}};
 const L=()=>levels[cur];
 
+/* Built-in levels are stored in the standard format; level N is entry N in the list. */
+const ORIGINAL=ORIGINAL_STD.map((o,i)=>fromStandard(o,i+1));
 const BASE=(()=>{const t=JSON.stringify(ORIGINAL);let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))|0;return String(h>>>0);})();
 let savedBase=BASE;
 function load(){
@@ -61,7 +63,7 @@ function refreshList(){
   $('#lvList').innerHTML=levels.map((lv,i)=>{
     if(q&&!(String(lv.Level)===q||('level '+lv.Level).includes(q)))return '';
     const st=listStatus[i]||'ok',ch=isChanged(lv),t=tally(lv),w=wallSize(lv),el=elementTags(t);
-    return `<li><button type="button" class="lv" data-i="${i}" aria-current="${i===cur}"><span class="n">${esc(lv.Level)}</span><span><span class="t">Level ${esc(lv.Level)}${ch?' <i class="sr">changed</i>':''}</span><span class="m">${ch?'<i>● </i>':''}${lv.Difficulty>0?`<b class="hard">${esc(diffName(lv.Difficulty).toUpperCase())}</b> · `:''}${w.cols}×${w.rows} · ${t.carts} carts · ${lv.Columns.length} col · ${lv.SlotCount} slots${el.length?' · '+el.join(', '):''}</span></span><span class="dot ${st}" title="${st==='ok'?'No problems':st==='warn'?'Has warnings':'Has errors'}"></span></button></li>`;
+    return `<li><button type="button" class="lv" data-i="${i}" aria-current="${i===cur}"><span class="n">${esc(lv.Level)}</span><span><span class="t">Level ${esc(lv.Level)}${lv.Name?' · '+esc(lv.Name):''}${ch?' <i class="sr">changed</i>':''}</span><span class="m">${ch?'<i>● </i>':''}${lv.Difficulty>0?`<b class="hard">${esc(diffName(lv.Difficulty).toUpperCase())}</b> · `:''}${w.cols}×${w.rows} · ${t.carts} carts · ${lv.Columns.length} col · ${lv.SlotCount} slots${el.length?' · '+el.join(', '):''}</span></span><span class="dot ${st}" title="${st==='ok'?'No problems':st==='warn'?'Has warnings':'Has errors'}"></span></button></li>`;
   }).join('');
   const a=$('#lvList [aria-current="true"]');if(a)a.scrollIntoView({block:'nearest'});
 }
@@ -288,11 +290,12 @@ function renderPane(){
     const bq=lv.BlockedQueue,nc=lv.Columns.length;
     p.innerHTML=`<h2>Level</h2><div class="fields">
       ${fld('Level number','Level',num('fLevel',lv.Level,'min="1"'))}
-      ${fld('Difficulty','Difficulty',`<select id="fDiff">${DIFFICULTY.map(d=>`<option value="${d.v}" ${d.v===lv.Difficulty?'selected':''}>${d.v} · ${d.name}</option>`).join('')}</select>`)}
+      ${fld('Name','name',`<input type="text" id="fName" value="${esc(lv.Name)}">`)}
+      ${fld('Difficulty (tool only, not in the file)','',`<select id="fDiff">${DIFFICULTY.map(d=>`<option value="${d.v}" ${d.v===lv.Difficulty?'selected':''}>${d.v} · ${d.name}</option>`).join('')}</select>`)}
       </div>
       <h3>Colors <code>Colors</code></h3>
       <div class="swatches" id="fColors">${PALETTE.map(c=>`<button type="button" class="sw big" data-col="${c.k}" style="background:${c.hex};color:${LIGHT.has(c.k)?'#2B2F3A':'#fff'}" aria-pressed="${lv.Colors.includes(c.k)}" title="${c.name}">${c.k}</button>`).join('')}</div>
-      <p class="hint">In this level: <code>${esc(lv.Colors)||'none'}</code>. The letters are the tool's own until the game fixes its color list. Painting with a new color adds it here.</p>
+      <p class="hint">In this level: <code>${esc(lv.Colors)||'none'}</code>. Carts are written with the color number: ${[...lv.Colors].map(k=>`${k} = ${STD_COLOR[k]}${STD_CONFIRMED.includes(k)?'':'?'}`).join(', ')}. A "?" number is a guess until the game's full color list is known. Painting with a new color adds it here.</p>
       <h3>Slots</h3>
       <div class="fields">${fld('Slots at start','SlotCount',num('fSlots',lv.SlotCount,`min="1" max="${LIMITS.maxSlots}"`))}</div>
       <p class="hint">Locked Slot <code>SlotLocks</code>: carts to send before it opens. 0 = open. Carts skip a locked slot. You can also click a slot in the design view (+1, Shift −1).</p>
@@ -308,6 +311,7 @@ function renderPane(){
       <h3>Level data</h3><p class="hint">Levels live in the <a href="${SHEET_URL}" target="_blank" rel="noopener">Miner Flow – Level Data</a> sheet: column A the level number, column B this level's JSON. Export → Copy as sheet rows pastes straight into it.</p>
       <h3>Keys</h3><div class="keys"><kbd>P</kbd><span>Design / Play test</span><kbd>Ctrl Z</kbd><span>Undo (Ctrl Y redo)</span><kbd>B F E I</kbd><span>Paint, Fill, Erase, Pick color</span><kbd>1–9</kbd><span>Level colors</span><kbd>Del</kbd><span>Delete the selected cart</span><kbd>Arrows</kbd><span>Move the selected cart</span><kbd>R / Space</kbd><span>Play test: restart / pause</span></div>`;
     $('#fLevel').addEventListener('change',e=>{const v=Math.max(1,Math.round(+e.target.value)||lv.Level);lv.Level=v;commit();$('#lvTitle').textContent='Level '+v;});
+    $('#fName').addEventListener('change',e=>{lv.Name=e.target.value.trim();commit();refreshAllStatus();});
     $('#fDiff').addEventListener('change',e=>{lv.Difficulty=+e.target.value;commit();});
     $('#fColors').addEventListener('click',e=>{const b=e.target.closest('[data-col]');if(!b)return;const k=b.dataset.col;
       lv.Colors=lv.Colors.includes(k)?lv.Colors.replace(k,''):COLOR_KEYS.filter(x=>lv.Colors.includes(x)||x===k).join('');commit();syncTools();renderAll();});
@@ -427,13 +431,13 @@ function renderPane(){
     $('#botGo').addEventListener('click',runBot);
   }
   else if(tab==='json'){
-    p.innerHTML=`<h2>JSON</h2><p class="hint">Format v1, drafted by this tool (README has every key). Edit and press Apply, or paste a level anywhere on the page.</p>
+    p.innerHTML=`<h2>JSON</h2><p class="hint">The game's standard level format (README has every key). The level number is not in the JSON: it is the sheet row. Edit and press Apply, or paste a level anywhere on the page.</p>
       <textarea class="code" id="jText" spellcheck="false" aria-label="Level JSON"></textarea>
       <div class="btns"><button class="btn primary" id="jApply" type="button">Apply</button><button class="btn" id="jCopy" type="button">Copy</button><button class="btn" id="jRow" type="button">Copy as sheet row</button>${inFrame?'':'<button class="btn" id="jDl" type="button">Download .json</button>'}</div><div class="msg" id="jMsg"></div>`;
     $('#jText').value=serialize(lv);
     $('#jApply').addEventListener('click',()=>{const got=parseLevels($('#jText').value),m=$('#jMsg');
-      if(got.length!==1){m.className='msg bad';m.textContent='Paste exactly one level (an object with WallRows and Columns).';return;}
-      levels[cur]=got[0];fixSel();commit();renderAll();m.className='msg ok';m.textContent='Applied.';});
+      if(got.length!==1){m.className='msg bad';m.textContent='Paste exactly one level (an object with picture and columns).';return;}
+      got[0].Level=lv.Level;got[0].Difficulty=lv.Difficulty;levels[cur]=got[0];fixSel();commit();renderAll();m.className='msg ok';m.textContent='Applied.';});
     $('#jCopy').addEventListener('click',()=>copyText(serialize(lv),'Level JSON copied.',$('#jText')));
     $('#jRow').addEventListener('click',()=>copyText(sheetRows([lv]),`Copied Level ${lv.Level} as a sheet row.`,$('#jText')));
     if($('#jDl'))$('#jDl').addEventListener('click',()=>download(fileName(lv),serialize(lv)));
@@ -568,7 +572,7 @@ $('#dlgX').addEventListener('click',closeModal);
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
 function addLevels(got,replace){
   let a=0,r=0;
-  got.forEach(lv=>{const i=replace?levels.findIndex(x=>x.Level===lv.Level):-1;
+  got.forEach(lv=>{if(lv.Level==null)lv.Level=nextLevelNo();const i=replace?levels.findIndex(x=>x.Level===lv.Level):-1;
     if(i>=0){levels[i]=lv;r++;}else{if(levels.some(x=>x.Level===lv.Level))lv.Level=nextLevelNo();levels.push(lv);a++;}});
   levels.sort((x,y)=>x.Level-y.Level);
   refreshAllStatus();persist();const i=levels.indexOf(got[0]);selectLevel(i>=0?i:cur);
@@ -585,7 +589,7 @@ $('#btnImport').addEventListener('click',()=>{
   $('#impFile').addEventListener('change',e=>{const fs=[...e.target.files];if(!fs.length)return;Promise.all(fs.map(f=>f.text())).then(t=>{$('#impText').value=t.join('\n');});});
   $('#impGo').addEventListener('click',()=>{
     const got=parseLevels($('#impText').value),m=$('#impMsg');
-    if(!got.length){m.className='msg bad';m.textContent='No level found. A level needs WallRows and Columns.';return;}
+    if(!got.length){m.className='msg bad';m.textContent='No level found. A level needs picture and columns.';return;}
     const {a,r}=addLevels(got,$('#impReplace').checked);closeModal();
     toast(`Imported ${got.length} level${got.length>1?'s':''}: ${r} replaced, ${a} added.`);
   });

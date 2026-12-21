@@ -1,11 +1,31 @@
 import {describe,it,expect} from 'vitest';
-import LEVELS from '../src/data/levels.json';
-import {normalize,serialize,serializeAll,parseLevels,check,reachable,genCarts,brickCounts,minerCounts,blankLevel,KEYS} from '../src/format.js';
+import STD from '../src/data/levels.json';
+import {readFileSync,readdirSync} from 'node:fs';
+import {normalize,serialize,serializeAll,parseLevels,check,reachable,genCarts,brickCounts,minerCounts,blankLevel,KEYS,fromStandard,toStandard} from '../src/format.js';
+const LEVELS=STD.map((o,i)=>fromStandard(o,i+1));
+const SAMPLES=readdirSync(new URL('./samples/',import.meta.url)).map(f=>[f,readFileSync(new URL('./samples/'+f,import.meta.url),'utf8')]);
 import {rng} from '../src/engine.js';
 
 describe('format',()=>{
   it('writes every level back byte for byte',()=>{
     for(const lv of LEVELS){const s=serialize(lv);expect(serialize(parseLevels(s)[0])).toBe(s);}
+  });
+  it('reads the team sample files and writes them back byte for byte',()=>{
+    for(const [f,t] of SAMPLES){const got=parseLevels(t);expect(got.length,f).toBe(1);expect(serialize(got[0]),f).toBe(t);}
+  });
+  it('built-in levels are stored in the standard format',()=>{
+    for(const o of STD){expect(Object.keys(o)).toEqual(['name','slots','picture','columns','slotLocks','blocker']);
+      o.columns.flat().forEach(c=>expect(Object.keys(c)).toEqual(['color','miners','hidden','link','lock']));}
+    expect(toStandard(LEVELS[0])).toEqual(STD[0]);
+  });
+  it('sample elements read as the tool expects',()=>{
+    const by=Object.fromEntries(SAMPLES.map(([f,t])=>[f,parseLevels(t)[0]]));
+    expect(by['linked.json'].Columns[0][1].Link).toBe(by['linked.json'].Columns[1][1].Link);
+    expect(by['locked-cart.json'].Columns[0][2].Lock).toBe(3);
+    expect(by['hidden.json'].Columns[0][1].Hidden).toBe(true);
+    expect(by['locked-slot.json'].SlotLocks).toEqual([0,0,0,0,0,3]);
+    expect(by['blocker.json'].BlockedQueue).toEqual({Columns:[0,1],Count:2});
+    for(const [f] of SAMPLES)expect(check(by[f]).filter(i=>i.lvl==='bad'),f).toEqual([]);
   });
   it('keeps keys in order and unknown keys at the end',()=>{
     const lv=normalize({...blankLevel(3),Extra:1});

@@ -162,7 +162,7 @@ PLAN.forEach((p,i)=>{
     const q=stages[Math.floor(n/25)],seed=n+1;
     if(best&&Math.abs(best.rate-p.want)<0.07)break;
     const r=rng(seed*101+i*7);
-    const lv=normalize({Level:i+1,Difficulty:p.diff||0,Colors:colorsOf(rows),SlotCount:q.slots,SlotLocks:[],WallRows:rows,Columns:[],BlockedQueue:null});
+    const lv=normalize({Level:i+1,Name:p.art.replace(/([A-Z])/g,' $1').replace(/^./,ch=>ch.toUpperCase()),Difficulty:p.diff||0,Colors:colorsOf(rows),SlotCount:q.slots,SlotLocks:[],WallRows:rows,Columns:[],BlockedQueue:null});
     lv.Columns=genCarts(lv,{columns:q.cols,min:q.min,max:q.max,step:q.step,mix:q.mix,rand:r});
     placeElements(lv,p,r);
     if(check(lv).length)continue;

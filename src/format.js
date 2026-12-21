@@ -1,26 +1,27 @@
-/* Miner Flow level format, v1 (drafted by this tool; the game has no official level file yet).
+/* Miner Flow level format: the game's standard format (sample files from the team, 2026-12-21).
    One level is one JSON object with these keys, in this order:
 
-   Level         level number (1, 2, 3 ...), also the row in the Level Data sheet
-   Difficulty    0 Normal, 1 Hard, 2 Super hard
-   Colors        color letters used in the level, e.g. "BCW"
-   SlotCount     slots at the start (GDD: set per level; RV Slot can add up to 6 in total)
-   SlotLocks     one number per slot: Locked Slot counter, 0 = open
-   WallRows      the brick wall, one string per row, top row first. A color letter is a brick, "." is no brick.
-   Columns       mine cart columns, left to right (1–5). Each column is a list of carts, front cart first.
-                 A cart: {"Color":"B","Miners":20} plus optional element keys:
-                   "Hidden":true   Hidden Cart: color and number show only when it is the front cart
-                   "Lock":3        Locked Cart: counter, starts when it is the front cart
-                   "Link":1        Linked Carts: the two carts with the same Link number are chained;
-                                   they must sit in two columns side by side
-   BlockedQueue  null, or {"Columns":[0,1],"Count":3}: Blocked Queue. The blocker starts on the first column
-                 listed (columns counted from 0), moves to the other one when the counter hits 0, and the
-                 counter resets.
+   name        level name, e.g. "Heart"
+   slots       slots at the start (RV Slot can add up to 6 in total)
+   picture     the brick wall, one string per row, top row first. A color letter is a brick, "." is no brick.
+   columns     mine cart columns, left to right (1-5). Each column is a list of carts, front cart first.
+               A cart: {"color":5,"miners":18,"hidden":false,"link":-1,"lock":0}
+                 color   color number (see STD_COLOR: the picture uses the letter, carts use the number)
+                 hidden  Hidden Cart
+                 link    -1 = no link; two carts with the same number are Linked Carts
+                 lock    Locked Cart counter, 0 = not locked
+   slotLocks   one number per slot: Locked Slot counter, 0 = open
+   blocker     null, or {"first":0,"second":1,"count":2}: Blocked Queue between two columns (counted from 0)
 
-   Rules the checks use: every color has as many miners in its carts as bricks on the wall. */
+   The level number is not in the JSON: it is the row in the Level Data sheet (column A).
+   Inside the tool a level is kept in an internal shape (Level, Name, Difficulty, Colors, SlotCount, SlotLocks,
+   WallRows, Columns with Color letters, BlockedQueue). toStandard / fromStandard convert. Difficulty and Colors
+   are tool-only and are not written to the file.
+
+   Rule the checks use: every color has as many miners in its carts as bricks on the wall. */
 
 export const VERSION=1;
-export const KEYS=['Level','Difficulty','Colors','SlotCount','SlotLocks','WallRows','Columns','BlockedQueue'];
+export const KEYS=['Level','Name','Difficulty','Colors','SlotCount','SlotLocks','WallRows','Columns','BlockedQueue'];
 export const CART_KEYS=['Color','Miners','Hidden','Lock','Link'];
 
 /* Color letters. None are confirmed by the game yet; the hex values are picked to read well in the tool. */
@@ -40,6 +41,11 @@ export const PALETTE=[
   {k:'D',name:'Black',hex:'#2B2F3A'},
 ];
 export const COLOR_KEYS=PALETTE.map(p=>p.k);
+/* Letter -> color number in the standard file. L 2, Y 4, P 5, N 7, W 10 come from the sample files;
+   the other numbers are a guess until the game's full color list is known. */
+export const STD_COLOR={R:0,O:1,L:2,G:3,Y:4,P:5,C:6,N:7,B:8,K:9,W:10,A:11,D:12};
+export const STD_CONFIRMED='LYPNW';
+const STD_LETTER=Object.fromEntries(Object.entries(STD_COLOR).map(([k,v])=>[v,k]));
 export const LIGHT=new Set(['W','Y','L','C']);
 export const colorHex=k=>(PALETTE.find(p=>p.k===k)||{hex:'#888'}).hex;
 export const colorName=k=>(PALETTE.find(p=>p.k===k)||{name:k}).name;
@@ -73,7 +79,8 @@ export function normCart(c){
 export function normalize(src){
   src=src&&typeof src==='object'?src:{};
   const out={};
-  out.Level=Number.isFinite(+src.Level)&&src.Level!==''&&src.Level!=null?+src.Level:1;
+  out.Level=src.Level===null?null:Number.isFinite(+src.Level)&&src.Level!==''&&src.Level!=null?+src.Level:1;
+  out.Name=typeof src.Name==='string'?src.Name:'';
   out.Difficulty=Number.isFinite(+src.Difficulty)?+src.Difficulty:0;
   out.Colors=typeof src.Colors==='string'?src.Colors:inferColors(src);
   out.SlotCount=+src.SlotCount>0?Math.round(+src.SlotCount):5;
@@ -92,51 +99,50 @@ function inferColors(src){
   return COLOR_KEYS.filter(k=>s.has(k)).join('')+[...s].filter(k=>!COLOR_KEYS.includes(k)).join('');
 }
 
-/* Written layout: 2-space indent, one wall row per line, one cart per line. Easy to read in the sheet and in a diff. */
-export function serialize(lv){
+/* Internal level -> standard object, keys in the standard order. */
+export function toStandard(lv){
   lv=normalize(lv);
-  const j=v=>JSON.stringify(v);
-  const lines=['{'];
-  const keys=Object.keys(lv);
-  keys.forEach((k,i)=>{
-    const end=i<keys.length-1?',':'';
-    const v=lv[k];
-    if(k==='WallRows'){
-      lines.push(`  "WallRows": [`);
-      v.forEach((r,ri)=>lines.push(`    ${j(r)}${ri<v.length-1?',':''}`));
-      lines.push(`  ]${end}`);
-    }else if(k==='Columns'){
-      lines.push(`  "Columns": [`);
-      v.forEach((col,ci)=>{
-        if(!col.length){lines.push(`    []${ci<v.length-1?',':''}`);return;}
-        lines.push('    [');
-        col.forEach((c,i2)=>lines.push(`      ${cartJson(c)}${i2<col.length-1?',':''}`));
-        lines.push(`    ]${ci<v.length-1?',':''}`);
-      });
-      lines.push(`  ]${end}`);
-    }else if(k==='SlotLocks'){
-      lines.push(`  "SlotLocks": [${v.join(', ')}]${end}`);
-    }else if(k==='BlockedQueue'&&v){
-      lines.push(`  "BlockedQueue": {"Columns": [${v.Columns.join(', ')}], "Count": ${v.Count}}${end}`);
-    }else{
-      lines.push(`  ${j(k)}: ${JSON.stringify(v,null,2).replace(/\n/g,'\n  ')}${end}`);
-    }
-  });
-  lines.push('}');
-  return lines.join('\n');
+  const bq=lv.BlockedQueue;
+  return {
+    name:lv.Name||'',
+    slots:lv.SlotCount,
+    picture:[...lv.WallRows],
+    columns:lv.Columns.map(col=>col.map(c=>({color:c.Color in STD_COLOR?STD_COLOR[c.Color]:-1,miners:c.Miners,hidden:!!c.Hidden,link:c.Link>0?c.Link:-1,lock:c.Lock>0?c.Lock:0}))),
+    slotLocks:[...lv.SlotLocks],
+    blocker:bq?{first:bq.Columns[0],second:bq.Columns[1],count:bq.Count}:null,
+  };
 }
-const cartJson=c=>'{'+Object.keys(c).map(k=>`${JSON.stringify(k)}: ${JSON.stringify(c[k])}`).join(', ')+'}';
-export const serializeAll=list=>'[\n'+list.map(lv=>serialize(lv).replace(/^/gm,'  ')).join(',\n')+'\n]';
+/* Standard object -> internal level. level = the level number (from the sheet row or list position), or null. */
+export function fromStandard(o,level=null){
+  const cols=Array.isArray(o.columns)?o.columns:[];
+  let top=0;cols.forEach(col=>(col||[]).forEach(c=>{if(+c.link>top)top=+c.link;}));
+  const zero=cols.some(col=>(col||[]).some(c=>c&&c.link===0))?top+1:0; // link 0 is a real group in the file; inside the tool groups start at 1
+  const rows=Array.isArray(o.picture)?o.picture.map(String):[];
+  return normalize({Level:level,Name:typeof o.name==='string'?o.name:'',Difficulty:0,Colors:undefined,
+    SlotCount:+o.slots>0?+o.slots:5,SlotLocks:Array.isArray(o.slotLocks)?o.slotLocks:[],WallRows:rows,
+    Columns:cols.map(col=>(col||[]).map(c=>({Color:STD_LETTER[c.color]||'?',Miners:+c.miners||0,Hidden:!!c.hidden,
+      Lock:+c.lock||0,Link:c.link===0?zero:+c.link>0?+c.link:0}))),
+    BlockedQueue:o.blocker?{Columns:[+o.blocker.first||0,+o.blocker.second||0],Count:+o.blocker.count||1}:null});
+}
+const isStd=o=>!!(o&&typeof o==='object'&&!Array.isArray(o)&&Array.isArray(o.picture)&&Array.isArray(o.columns));
+const isOld=o=>!!(o&&typeof o==='object'&&!Array.isArray(o)&&Array.isArray(o.WallRows)&&Array.isArray(o.Columns));
+export const looksLikeLevel=o=>isStd(o)||isOld(o);
+/* Any accepted object -> internal level. Old tool files (format v1) still load. */
+const toInternal=(o,level)=>isStd(o)?fromStandard(o,level??null):normalize({...o,Level:o.Level??level??null});
 
-export function looksLikeLevel(o){return !!(o&&typeof o==='object'&&!Array.isArray(o)&&Array.isArray(o.WallRows)&&Array.isArray(o.Columns));}
+/* Written layout: the standard file's layout, JSON with a 2-space indent. */
+export const serialize=lv=>JSON.stringify(toStandard(lv),null,2);
+export const serializeAll=list=>JSON.stringify(list.map(toStandard),null,2);
+
 /* Reads one level, a list, {levels:[...]}, objects pasted one after another, or rows copied from the sheet
-   (Level number, tab, the JSON cell; quotes doubled the way the sheet copies them). */
+   (Level number, tab, the JSON cell; quotes doubled the way the sheet copies them).
+   A level from a list gets its place in the list as its number; a level on its own gets null (the caller picks). */
 export function parseLevels(text){
   text=String(text||'').trim();if(!text)return [];
   if(/\t"\{/.test(text)||/^"\{/.test(text)){
     const got=[];
     for(const m of text.matchAll(/(?:^|\n)\s*(\d*)\s*\t?"((?:[^"]|"")*)"/g)){
-      try{const x=JSON.parse(m[2].replace(/""/g,'"'));if(looksLikeLevel(x)){if(m[1]&&x.Level==null)x.Level=+m[1];got.push(normalize(x));}}catch(e){}
+      try{const x=JSON.parse(m[2].replace(/""/g,'"'));if(looksLikeLevel(x))got.push(toInternal(x,m[1]?+m[1]:null));}catch(e){}
     }
     if(got.length)return got;
   }
@@ -146,13 +152,12 @@ export function parseLevels(text){
     for(let i=0;i<text.length;i++){const ch=text[i];
       if(q){if(es)es=false;else if(ch==='\\')es=true;else if(ch==='"')q=false;continue;}
       if(ch==='"')q=true;else if(ch==='{'){if(!depth)start=i;depth++;}else if(ch==='}'){depth--;if(!depth&&start>=0){parts.push(text.slice(start,i+1));start=-1;}}}
-    const got=[];parts.forEach(p=>{try{const x=JSON.parse(p);if(looksLikeLevel(x))got.push(normalize(x));}catch(e2){}});
+    const got=[];parts.forEach(p=>{try{const x=JSON.parse(p);if(looksLikeLevel(x))got.push(toInternal(x,null));}catch(e2){}});
     return got;
   }
-  if(Array.isArray(o))return o.filter(looksLikeLevel).map(normalize);
-  if(looksLikeLevel(o))return [normalize(o)];
-  if(o&&Array.isArray(o.levels))return o.levels.filter(looksLikeLevel).map(normalize);
-  if(o&&Array.isArray(o.Levels))return o.Levels.filter(looksLikeLevel).map(normalize);
+  const list=Array.isArray(o)?o:o&&Array.isArray(o.levels)?o.levels:o&&Array.isArray(o.Levels)?o.Levels:null;
+  if(list)return list.map((x,i)=>looksLikeLevel(x)?toInternal(x,i+1):null).filter(Boolean);
+  if(looksLikeLevel(o))return [toInternal(o,null)];
   return [];
 }
 

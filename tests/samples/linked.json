@@ -1,0 +1,97 @@
+{
+  "name": "Heart",
+  "slots": 5,
+  "picture": [
+    "..PPP...PPP..",
+    ".PPLLP.PLLPP.",
+    "PPLLLLPLLLLPP",
+    "PLLYYLLLYYLLP",
+    "PLLYYYLYYYLLP",
+    "PLLLYYYYYLLLP",
+    ".PLLLYYYLLLP.",
+    "..PLLLYLLLP..",
+    "...PLLLLLP...",
+    "....PLLLP....",
+    ".....PLP.....",
+    "......P......"
+  ],
+  "columns": [
+    [
+      {
+        "color": 5,
+        "miners": 8,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 2,
+        "miners": 14,
+        "hidden": false,
+        "link": 2,
+        "lock": 0
+      },
+      {
+        "color": 2,
+        "miners": 8,
+        "hidden": false,
+        "link": 1,
+        "lock": 0
+      }
+    ],
+    [
+      {
+        "color": 5,
+        "miners": 15,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 2,
+        "miners": 17,
+        "hidden": false,
+        "link": 2,
+        "lock": 0
+      },
+      {
+        "color": 4,
+        "miners": 11,
+        "hidden": false,
+        "link": 1,
+        "lock": 0
+      }
+    ],
+    [
+      {
+        "color": 2,
+        "miners": 12,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 5,
+        "miners": 11,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      },
+      {
+        "color": 4,
+        "miners": 8,
+        "hidden": false,
+        "link": -1,
+        "lock": 0
+      }
+    ]
+  ],
+  "slotLocks": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "blocker": null
+}
