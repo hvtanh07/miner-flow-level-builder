@@ -18,6 +18,9 @@ export function canvas(W,H,bg,sc){const s=sc||SCALE,RW=Math.round(W*s),RH=Math.r
   const api={W:RW,H:RH,s,g,
     px(x,y,k){const x0=Math.round(x*s),x1=Math.round((x+1)*s),y0=Math.round(y*s),y1=Math.round((y+1)*s);
       for(let j=y0;j<Math.max(y1,y0+1);j++)for(let i=x0;i<Math.max(x1,x0+1);i++)if(inb(i,j))g[j][i]=k;return api;},
+    // one real cell at a logical point (finer than px when s > 1), and a 1-cell-wide line between logical points
+    dot(x,y,k){const i=Math.floor(x*s),j=Math.floor(y*s);if(inb(i,j))g[j][i]=k;return api;},
+    line(x0,y0,x1,y1,k){const n=Math.ceil(Math.max(Math.abs(x1-x0),Math.abs(y1-y0))*s*2)+1;for(let t=0;t<=n;t++)api.dot(x0+(x1-x0)*t/n,y0+(y1-y0)*t/n,k);return api;},
     rect(x,y,w,h,k){for(let j=0;j<RH;j++){const ly=L(j);if(ly<y||ly>=y+h)continue;for(let i=0;i<RW;i++){const lx=L(i);if(lx>=x&&lx<x+w)g[j][i]=k;}}return api;},
     ell(cx,cy,rx,ry,k,only){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){const dx=(L(x)-cx)/rx,dy=(L(y)-cy)/ry;if(dx*dx+dy*dy<=1&&(!only||g[y][x]===only))g[y][x]=k;}return api;},
     ring(cx,cy,rx,ry,t,k){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){const dx=(L(x)-cx)/rx,dy=(L(y)-cy)/ry,d=dx*dx+dy*dy;const dx2=(L(x)-cx)/(rx-t),dy2=(L(y)-cy)/(ry-t);if(d<=1&&dx2*dx2+dy2*dy2>1)g[y][x]=k;}return api;},
@@ -28,6 +31,15 @@ export function canvas(W,H,bg,sc){const s=sc||SCALE,RW=Math.round(W*s),RH=Math.r
     map(fn){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++)g[y][x]=fn(g[y][x],L(x)-0.5,L(y)-0.5,x,y);return api;},
     outline(k,of){const c=g.map(r=>r.slice());for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){if(c[y][x]!==EMPTY&&(!of||of.includes(c[y][x])))continue;
       const n=[[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>inb(x+a,y+b)&&c[y+b][x+a]!==EMPTY&&(!of||of.includes(c[y+b][x+a])));if(n&&c[y][x]===EMPTY)g[y][x]=k;}return api;},
+    // Light from the top left: cells of color k whose neighbor d cells down-right (dx,dy) is not k turn dark; whose
+    // neighbor up-left is not k turn light (o.vs: only neighbors of these colors count). Works on the real cells, on a copy, so it doesn't cascade. Edge = same.
+    shade(k,dark,light,o={}){const dx=o.dx??1,dy=o.dy??1,dd=o.depth??1,ld=o.lightDepth??1,c=g.map(r=>r.slice());
+      const vs=o.vs,is=(x,y)=>!inb(x,y)||c[y][x]===k||(vs&&!vs.includes(c[y][x]));
+      for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){if(c[y][x]!==k)continue;
+        let done=false;if(dark)for(let t=1;t<=dd&&!done;t++)if(!is(x+dx*t,y+dy*t)){g[y][x]=dark;done=true;}
+        if(!done&&light)for(let t=1;t<=ld;t++)if(!is(x-dx*t,y-dy*t)){g[y][x]=light;break;}}return api;},
+    // scatter n single cells of color k on cells of color on (seeded)
+    speck(on,k,n,seed=1){const r=rng(seed);let t=0;for(let i=0;i<n*40&&t<n;i++){const x=Math.floor(r()*RW),y=Math.floor(r()*RH);if(g[y][x]===on){g[y][x]=k;t++;}}return api;},
     mirror(){for(let y=0;y<RH;y++)for(let x=0;x<RW/2;x++)g[y][RW-1-x]=g[y][x];return api;},
     out(){return g.map(r=>r.join(''));}};
   return api;}
@@ -106,7 +118,7 @@ export function buildLevels(PLAN,ART,first=1,only=0){
       const lv=normalize({Level:i+1,Name:p.name||title(p.art),Difficulty:p.diff||0,Colors:colorsOf(rows),SlotCount:slots,SlotLocks:locks,WallRows:rows,Columns:[],BlockedQueue:null});
       lv.Columns=genCarts(lv,{columns:q.cols,min:q.min,max:q.max,step:q.step,mix:q.mix,rand:r});
       placeElements(lv,p,r);
-      recolor(lv,p.remap);
+      if(!p.raw)recolor(lv,p.remap);
       if(check(lv).length)continue;
       const s=simulate(lv,{runs:16,think:0.5,seed:7});
       const rate=s.wins/s.runs,score=-Math.abs(rate-p.want);

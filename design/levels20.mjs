@@ -4,9 +4,10 @@
 // first, then 16–22 cell pictures, some on a full background, carts of 5–40 miners in 3–4 columns, 5 slots.
 import {EMPTY} from '../src/format.js';
 import {canvas,rng,buildLevels,writeLevels,onlyArg} from './kit.mjs';
+import {ART2} from './art2.mjs';
 
 /* ---------- the 20 walls ---------- */
-const ART={
+const ART0={
   // 1–7: small, 2–3 colors
   heart:()=>canvas(9,8).rows([
     '.RR...RR.',
@@ -81,6 +82,9 @@ const ART={
     c.rect(8,12,4,5,'N');c.ell(10,12,2,1.3,'N');c.rect(2,9,2,2,'D').rect(16,9,2,2,'D');c.rect(0,17,20,1,'G');return c.out();}
 };
 
+// Levels 15–40 use the detailed pictures of design/art2.mjs (drawn in the 11 colors: raw, no recolor).
+const ART={...ART0,...ART2};
+
 /* ---------- plan ----------
    GDD unlock levels inside 1–20: Hidden Cart 7, Pick Up 9, Linked Carts 12, Remove 13, Tornado 16, Locked Cart 17.
    want = target bot win rate (greedy bot, no boosters). Hard levels: 10, 15, 20. */
@@ -99,12 +103,12 @@ const PLAN=[
   {art:'balloons',  cols:4,slots:5,min:8, max:30,step:1,mix:0.3,want:0.85,linked:1},
   {art:'sailboat',  cols:4,slots:5,min:10,max:35,step:1,mix:0.4,want:0.75,hidden:2,linked:1},
   {art:'flowerPot', cols:4,slots:5,min:8, max:30,step:1,mix:0.4,want:0.75,hidden:3,linked:1},
-  {art:'patchwork', cols:4,slots:3,min:10,max:25,step:1,mix:0.9,want:0.45,hidden:3,linked:2,diff:1,scale:1.4,remap:{A:'H',N:'O'}},
-  {art:'owl',       cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.7,hidden:3,linked:1,scale:1.4,outline:1},
-  {art:'strawberry',cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,locked:1,hidden:2,scale:1.4},
-  {art:'lighthouse',cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:3,linked:1,scale:1.4},
-  {art:'planet',    cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:2,linked:1,scale:1.4},
-  {art:'castle',    cols:4,slots:4,min:10,max:40,step:1,mix:0.7,want:0.4,locked:2,hidden:4,linked:2,diff:1,scale:1.4,remap:{A:'H',N:'O'}}
+  {art:'patchwork', cols:4,slots:3,min:10,max:25,step:1,mix:0.9,want:0.45,hidden:3,linked:2,diff:1,scale:1.4,raw:1},
+  {art:'owl',       cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.7,hidden:3,linked:1,scale:1.4,outline:1,raw:1},
+  {art:'strawberry',cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,locked:1,hidden:2,scale:1.4,raw:1},
+  {art:'lighthouse',cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:3,linked:1,scale:1.4,raw:1},
+  {art:'planet',    cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:2,linked:1,scale:1.4,raw:1},
+  {art:'castle',    cols:4,slots:4,min:10,max:40,step:1,mix:0.7,want:0.4,locked:2,hidden:4,linked:2,diff:1,scale:1.4,raw:1}
 ];
 
 export {ART,PLAN};

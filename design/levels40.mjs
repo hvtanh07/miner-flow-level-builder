@@ -2,8 +2,9 @@
 // Same method as design/levels20.mjs: own pixel-art pictures, carts from genCarts, elements by plan, difficulty tuned
 // with the bot. Elements follow the GDD unlock levels: Locked Slot from 22, Blocked Queue from 27.
 import {canvas,rng,buildLevels,writeLevels,onlyArg} from './kit.mjs';
+import {ART2} from './art2.mjs';
 
-const ART={
+const ART0={
   cat:()=>{const c=canvas(16,16);c.ell(8,9.5,7,6,'O');c.poly([[1.5,7],[2.5,0.5],[7,4]],'O');c.poly([[14.5,7],[13.5,0.5],[9,4]],'O');
     c.poly([[2.6,5],[3.1,2],[5.5,4]],'K');c.poly([[13.4,5],[12.9,2],[10.5,4]],'K');
     c.ell(5,8.5,1.4,1.6,'G').ell(11,8.5,1.4,1.6,'G').rect(5,8,1,2,'D').rect(10,8,1,2,'D');c.poly([[7,11],[9,11],[8,12.4]],'K');
@@ -60,31 +61,34 @@ const ART={
     c.ell(11,2.2,4,1.6,'Y');c.px(9,2,'R').px(13,2,'G').px(11,1,'B');c.rect(0,16,22,2,'Y');return c.out();},
 };
 
+// Levels 15–40 use the detailed pictures of design/art2.mjs (drawn in the 11 colors: raw, no recolor).
+const ART={...ART0,...ART2};
+
 /* ---------- plan ----------
    GDD unlock levels: Locked Slot 22, Blocked Queue 27 (Hidden, Linked, Locked Cart are already in).
    Hard levels: 25, 30, 35, 40 (every 5th, as 10, 15, 20). want = target bot win rate (greedy bot, no boosters).
    slotLock = a 6th slot that starts locked with this counter; blocker = Blocked Queue counter. */
 const PLAN=[
-  {art:'cat',          cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,hidden:3,linked:1,locked:1,scale:1.6,outline:1},
-  {art:'apple',        cols:4,slots:5,min:8, max:22,step:1,mix:0.4, want:0.85,hidden:2,slotLock:3,scale:1.6,outline:1},
-  {art:'penguin',      cols:4,slots:3,min:8, max:22,step:1,mix:0.9,want:0.75,hidden:2,linked:1,slotLock:4,scale:1.6},
-  {art:'car',          cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,locked:1,slotLock:3,scale:1.6,outline:1},
-  {art:'butterfly',    cols:4,slots:4,min:10,max:35,step:1,mix:0.7, want:0.4, hidden:3,linked:2,locked:2,slotLock:4,diff:1,scale:1.6},
-  {art:'cherries',     cols:4,slots:5,min:6, max:14,step:1,mix:0.45,want:0.75,hidden:3,linked:1,slotLock:4,scale:1.6,outline:1},
-  {art:'frog',         cols:4,slots:5,min:10,max:35,step:1,mix:0.4, want:0.85,hidden:2,blocker:3,scale:1.6,outline:1},
-  {art:'umbrella',     cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.75,hidden:3,linked:1,blocker:3,scale:1.6},
-  {art:'snowman',      cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,locked:1,slotLock:4,blocker:2,scale:1.6},
-  {art:'parrot',       cols:4,slots:4,min:10,max:40,step:1,mix:0.7, want:0.4, hidden:4,linked:2,locked:2,slotLock:3,blocker:2,diff:1,scale:1.6},
-  {art:'cactus',       cols:4,slots:5,min:8, max:18,step:1,mix:0.5, want:0.75,hidden:3,linked:1,locked:1,scale:1.75,outline:1},
-  {art:'crown',        cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,slotLock:3,blocker:3,scale:1.75},
-  {art:'turtle',       cols:4,slots:5,min:8, max:22,step:1,mix:0.55,want:0.7, hidden:3,linked:2,locked:2,scale:1.75,outline:1},
-  {art:'hotAirBalloon',cols:5,slots:5,min:10,max:40,step:1,mix:0.55,want:0.65,hidden:3,linked:1,slotLock:4,blocker:3,name:'Hot Air Balloon',scale:1.75},
-  {art:'robot',        cols:4,slots:4,min:10,max:40,step:1,mix:0.75,want:0.4, hidden:4,linked:2,locked:2,slotLock:3,blocker:2,diff:1,scale:1.75},
-  {art:'whale',        cols:5,slots:5,min:10,max:40,step:1,mix:0.55,want:0.65,hidden:4,linked:1,locked:2,scale:1.75},
-  {art:'pumpkin',      cols:5,slots:5,min:10,max:40,step:1,mix:0.6, want:0.65,hidden:3,locked:1,slotLock:3,blocker:3,scale:1.75},
-  {art:'truck',        cols:5,slots:5,min:8, max:28,step:1,mix:0.6, want:0.6, hidden:4,linked:2,locked:2,slotLock:4,scale:1.75},
-  {art:'bee',          cols:5,slots:5,min:10,max:40,step:1,mix:0.6, want:0.6, hidden:4,linked:2,locked:2,blocker:2,scale:1.75},
-  {art:'treasureChest',cols:5,slots:4,min:10,max:40,step:1,mix:0.8, want:0.35,hidden:5,linked:2,locked:3,slotLock:4,blocker:2,diff:1,name:'Treasure Chest',scale:1.75},
+  {art:'cat',          cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,hidden:3,linked:1,locked:1,scale:1.6,outline:1,raw:1},
+  {art:'apple',        cols:4,slots:5,min:8, max:22,step:1,mix:0.4, want:0.85,hidden:2,slotLock:3,scale:1.6,outline:1,raw:1},
+  {art:'penguin',      cols:4,slots:3,min:8, max:22,step:1,mix:0.9,want:0.75,hidden:2,linked:1,slotLock:4,scale:1.6,raw:1},
+  {art:'car',          cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,locked:1,slotLock:3,scale:1.6,outline:1,raw:1},
+  {art:'butterfly',    cols:4,slots:4,min:10,max:35,step:1,mix:0.7, want:0.4, hidden:3,linked:2,locked:2,slotLock:4,diff:1,scale:1.6,raw:1},
+  {art:'cherries',     cols:4,slots:5,min:6, max:14,step:1,mix:0.45,want:0.75,hidden:3,linked:1,slotLock:4,scale:1.6,outline:1,raw:1},
+  {art:'frog',         cols:4,slots:5,min:10,max:35,step:1,mix:0.4, want:0.85,hidden:2,blocker:3,scale:1.6,outline:1,raw:1},
+  {art:'umbrella',     cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.75,hidden:3,linked:1,blocker:3,scale:1.6,raw:1},
+  {art:'snowman',      cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,locked:1,slotLock:4,blocker:2,scale:1.6,raw:1},
+  {art:'parrot',       cols:4,slots:4,min:10,max:40,step:1,mix:0.7, want:0.4, hidden:4,linked:2,locked:2,slotLock:3,blocker:2,diff:1,scale:1.6,raw:1},
+  {art:'cactus',       cols:4,slots:5,min:8, max:18,step:1,mix:0.5, want:0.75,hidden:3,linked:1,locked:1,scale:1.75,outline:1,raw:1},
+  {art:'crown',        cols:4,slots:5,min:10,max:35,step:1,mix:0.5, want:0.7, hidden:3,slotLock:3,blocker:3,scale:1.75,raw:1},
+  {art:'turtle',       cols:4,slots:5,min:8, max:22,step:1,mix:0.55,want:0.7, hidden:3,linked:2,locked:2,scale:1.75,outline:1,raw:1},
+  {art:'hotAirBalloon',cols:5,slots:5,min:10,max:40,step:1,mix:0.55,want:0.65,hidden:3,linked:1,slotLock:4,blocker:3,name:'Hot Air Balloon',scale:1.75,raw:1},
+  {art:'robot',        cols:4,slots:4,min:10,max:40,step:1,mix:0.75,want:0.4, hidden:4,linked:2,locked:2,slotLock:3,blocker:2,diff:1,scale:1.75,raw:1},
+  {art:'whale',        cols:5,slots:5,min:10,max:40,step:1,mix:0.55,want:0.65,hidden:4,linked:1,locked:2,scale:1.75,raw:1},
+  {art:'pumpkin',      cols:5,slots:5,min:10,max:40,step:1,mix:0.6, want:0.65,hidden:3,locked:1,slotLock:3,blocker:3,scale:1.75,raw:1},
+  {art:'truck',        cols:5,slots:5,min:8, max:28,step:1,mix:0.6, want:0.6, hidden:4,linked:2,locked:2,slotLock:4,scale:1.75,raw:1},
+  {art:'bee',          cols:5,slots:5,min:10,max:40,step:1,mix:0.6, want:0.6, hidden:4,linked:2,locked:2,blocker:2,scale:1.75,raw:1},
+  {art:'treasureChest',cols:5,slots:4,min:10,max:40,step:1,mix:0.8, want:0.35,hidden:5,linked:2,locked:3,slotLock:4,blocker:2,diff:1,name:'Treasure Chest',scale:1.75,raw:1},
 ];
 
 export {ART,PLAN};
