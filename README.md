@@ -1,6 +1,6 @@
 # Miner Flow Level Builder
 
-A level builder for Miner Flow, built on the rules in the [Miner Flow GDD](https://hvtanh07.github.io/gdd-miner-flow/). Levels 1–40 are preloaded, drawn for this tool with the reference screenshots of similar games as a guide (`design/levels20.mjs`, `design/levels40.mjs`, shared code in `design/kit.mjs`). Levels 1–7 are small 2–3 color shapes to teach the game. Elements start at their GDD unlock levels: Hidden Cart 7, Linked Carts 12, Locked Cart 17, Locked Slot 22 (a 6th slot that starts locked, as in the team's sample files), Blocked Queue 27. 10, 15, 20, 25, 30, 35 and 40 were built as Hard (the standard format has no difficulty key, so the tool does not mark them).
+A level builder for Miner Flow, built on the rules in the [Miner Flow GDD](https://hvtanh07.github.io/gdd-miner-flow/). Levels 1–40 are preloaded, drawn for this tool with the reference screenshots of similar games as a guide (`design/levels20.mjs`, `design/levels40.mjs`, shared code in `design/kit.mjs`). Levels 1–7 are small 2–3 color shapes to teach the game. Elements start at their GDD unlock levels: Hidden Cart 7, Linked Carts 12, Locked Cart 17, Locked Slot 22 (a 6th slot that starts locked, as in the team's sample files), Blocked Queue 27. From level 15 the walls are bigger, with more and smaller bricks (the same pictures drawn 1.4 times wider for 15–20, 1.6 for 21–30, 1.75 for 31–40). 10, 15, 20, 25, 30, 35 and 40 were built as Hard (the standard format has no difficulty key, so the tool does not mark them).
 
 Level data lives in the [Miner Flow – Level Data](https://docs.google.com/spreadsheets/d/1pt5CedPTNwWk6kuUXW-Ks_0mnfgxQMjzOBYGcoxYtCo/edit) sheet: column A is the level number, column B the level JSON.
 
@@ -75,7 +75,7 @@ The game's standard format, taken from the team's sample files (copies in `tests
 
 The level number is not in the JSON: it is the row of the level in the sheet (column A). Difficulty is tool-only and is not written to the file.
 
-Colors: the GDD's color list, 8 colors. The color number is the place in that list counted from 0, which matches every number in the team's sample files. Letters L, Y, P, N come from the sample files; R, B, G, O are the tool's own.
+Colors: the GDD's whole color list, 11 colors (the user added Brown, Dark blue and White to the main 8 on 2026-12-23). The color number is the place in that list counted from 0, which matches every number in the team's sample files. Letters L, Y, P, N, W come from the sample files; the others are the tool's own.
 
 | Number | Letter | Color |
 | --- | --- | --- |
@@ -87,8 +87,9 @@ Colors: the GDD's color list, 8 colors. The color number is the place in that li
 | 5 | P | Pink |
 | 6 | O | Orange |
 | 7 | N | Purple |
-
-The GDD also lists Brown (8, H), Dark blue (9, D) and White (10, W) from the references. The tool reads them so a team file that uses one loads as it is, but they are not in the palette and the checks flag them.
+| 8 | H | Brown |
+| 9 | D | Dark blue |
+| 10 | W | White |
 
 The tool still reads its old draft format (v1, keys `WallRows`, `Columns`, ...) on import, and writes only the standard format.
 

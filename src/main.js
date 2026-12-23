@@ -295,7 +295,7 @@ function renderPane(){
       </div>
       <h3>Colors <code>Colors</code></h3>
       <div class="swatches" id="fColors">${PALETTE.map(c=>`<button type="button" class="sw big" data-col="${c.k}" style="background:${c.hex};color:${LIGHT.has(c.k)?'#2B2F3A':'#fff'}" aria-pressed="${lv.Colors.includes(c.k)}" title="${c.name}">${c.k}</button>`).join('')}</div>
-      <p class="hint">In this level: <code>${esc(lv.Colors)||'none'}</code>. The 8 colors are the GDD's color list. In the file, carts use the color number (its place in that list, from 0): ${[...lv.Colors].map(k=>`${k} = ${STD_COLOR[k]}`).join(', ')}. Painting with a new color adds it here.</p>
+      <p class="hint">In this level: <code>${esc(lv.Colors)||'none'}</code>. The 11 colors are the GDD's color list. In the file, carts use the color number (its place in that list, from 0): ${[...lv.Colors].map(k=>`${k} = ${STD_COLOR[k]}`).join(', ')}. Painting with a new color adds it here.</p>
       <h3>Slots</h3>
       <div class="fields">${fld('Slots at start','SlotCount',num('fSlots',lv.SlotCount,`min="1" max="${LIMITS.maxSlots}"`))}</div>
       <p class="hint">Locked Slot <code>SlotLocks</code>: carts to send before it opens. 0 = open. Carts skip a locked slot. You can also click a slot in the design view (+1, Shift −1).</p>

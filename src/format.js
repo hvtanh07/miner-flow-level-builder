@@ -24,10 +24,10 @@ export const VERSION=1;
 export const KEYS=['Level','Name','Difficulty','Colors','SlotCount','SlotLocks','WallRows','Columns','BlockedQueue'];
 export const CART_KEYS=['Color','Miners','Hidden','Lock','Link'];
 
-/* The 8 colors of the GDD's color list (Core game object concept), in the GDD's order. The color number in the
-   level file is the place in that list counted from 0: it matches every number in the team's sample files
-   (L 2, Y 4, P 5, N 7, W 10). Hex values are the GDD's. Letters L, Y, P, N come from the sample files; R, B, G, O
-   are the tool's own until the game says otherwise. */
+/* The tool's 11 colors are the GDD's whole color list (Core game object concept), in the GDD's order: the 8 main
+   colors, then Brown, Dark blue and White, which the user added on 2026-12-23 so pictures can look right. The color
+   number in the level file is the place in that list counted from 0: it matches every number in the team's sample
+   files (L 2, Y 4, P 5, N 7, W 10). Letters L, Y, P, N, W come from the sample files; the others are the tool's own. */
 export const PALETTE=[
   {k:'R',n:0,name:'Red',hex:'#D9363E'},
   {k:'B',n:1,name:'Blue',hex:'#2563EB'},
@@ -37,14 +37,11 @@ export const PALETTE=[
   {k:'P',n:5,name:'Pink',hex:'#F472B6'},
   {k:'O',n:6,name:'Orange',hex:'#F58220'},
   {k:'N',n:7,name:'Purple',hex:'#7C4DDB'},
-];
-/* Colors the GDD lists after the 8 (seen in the references only). The tool reads them so a team file that uses one
-   loads without losing it, but they are not in the palette and the checks flag them. */
-export const EXTRA_COLORS=[
   {k:'H',n:8,name:'Brown',hex:'#9A5B2E'},
   {k:'D',n:9,name:'Dark blue',hex:'#1E2A8A'},
   {k:'W',n:10,name:'White',hex:'#F3F1EA'},
 ];
+export const EXTRA_COLORS=[];
 export const COLOR_KEYS=PALETTE.map(p=>p.k);
 const ALL_COLORS=[...PALETTE,...EXTRA_COLORS];
 export const STD_COLOR=Object.fromEntries(ALL_COLORS.map(p=>[p.k,p.n]));
@@ -223,7 +220,7 @@ export function check(lv){
   const colors=String(lv.Colors||'');
   if(!colors.length)bad('Colors is empty.');
   [...colors].forEach(k=>{if(COLOR_KEYS.includes(k))return;
-    if(k in STD_COLOR)warn(`Colors has "${k}" (${colorName(k)}), which is not one of the GDD's 8 colors.`);
+    if(k in STD_COLOR)warn(`Colors has "${k}" (${colorName(k)}), which is not in the tool's palette.`);
     else bad(`Colors has "${k}", which is not a known color letter.`);});
   if(new Set(colors).size!==colors.length)warn('Colors lists a color twice.');
   // wall

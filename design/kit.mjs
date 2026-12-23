@@ -5,21 +5,30 @@ import {normalize,genCarts,check,toStandard,fromStandard,EMPTY,COLOR_KEYS} from 
 import {simulate,rng} from '../src/engine.js';
 export {rng};
 
-/* ---------- a tiny raster ---------- */
-export function canvas(W,H,bg){const g=Array.from({length:H},()=>Array(W).fill(bg||EMPTY));
-  const inb=(x,y)=>x>=0&&y>=0&&x<W&&y<H;
-  const api={W,H,g,
-    px(x,y,k){if(inb(x,y))g[y][x]=k;return api;},
-    rect(x,y,w,h,k){for(let j=y;j<y+h;j++)for(let i=x;i<x+w;i++)api.px(i,j,k);return api;},
-    ell(cx,cy,rx,ry,k,only){for(let y=0;y<H;y++)for(let x=0;x<W;x++){const dx=(x+0.5-cx)/rx,dy=(y+0.5-cy)/ry;if(dx*dx+dy*dy<=1&&(!only||g[y][x]===only))g[y][x]=k;}return api;},
-    ring(cx,cy,rx,ry,t,k){for(let y=0;y<H;y++)for(let x=0;x<W;x++){const dx=(x+0.5-cx)/rx,dy=(y+0.5-cy)/ry,d=dx*dx+dy*dy;const dx2=(x+0.5-cx)/(rx-t),dy2=(y+0.5-cy)/(ry-t);if(d<=1&&dx2*dx2+dy2*dy2>1)g[y][x]=k;}return api;},
-    poly(pts,k){for(let y=0;y<H;y++)for(let x=0;x<W;x++){const px=x+0.5,py=y+0.5;let inside=false;
+/* ---------- a tiny raster ----------
+   Pictures are drawn in "logical" cells. With a scale s > 1 (set per level with setScale) the grid has round(W*s) x
+   round(H*s) real cells and every shape is drawn at the real resolution, so curves and edges get finer: the same
+   picture with more, smaller bricks. At s = 1 it draws exactly as before. map(fn) changes cells one by one:
+   fn(letter, x, y, realX, realY) where x, y are the logical position of the cell's center. */
+let SCALE=1;
+export const setScale=s=>{SCALE=s||1;};
+export function canvas(W,H,bg,sc){const s=sc||SCALE,RW=Math.round(W*s),RH=Math.round(H*s);
+  const g=Array.from({length:RH},()=>Array(RW).fill(bg||EMPTY));
+  const inb=(x,y)=>x>=0&&y>=0&&x<RW&&y<RH,L=i=>(i+0.5)/s;
+  const api={W:RW,H:RH,s,g,
+    px(x,y,k){const x0=Math.round(x*s),x1=Math.round((x+1)*s),y0=Math.round(y*s),y1=Math.round((y+1)*s);
+      for(let j=y0;j<Math.max(y1,y0+1);j++)for(let i=x0;i<Math.max(x1,x0+1);i++)if(inb(i,j))g[j][i]=k;return api;},
+    rect(x,y,w,h,k){for(let j=0;j<RH;j++){const ly=L(j);if(ly<y||ly>=y+h)continue;for(let i=0;i<RW;i++){const lx=L(i);if(lx>=x&&lx<x+w)g[j][i]=k;}}return api;},
+    ell(cx,cy,rx,ry,k,only){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){const dx=(L(x)-cx)/rx,dy=(L(y)-cy)/ry;if(dx*dx+dy*dy<=1&&(!only||g[y][x]===only))g[y][x]=k;}return api;},
+    ring(cx,cy,rx,ry,t,k){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){const dx=(L(x)-cx)/rx,dy=(L(y)-cy)/ry,d=dx*dx+dy*dy;const dx2=(L(x)-cx)/(rx-t),dy2=(L(y)-cy)/(ry-t);if(d<=1&&dx2*dx2+dy2*dy2>1)g[y][x]=k;}return api;},
+    poly(pts,k){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){const px=L(x),py=L(y);let inside=false;
       for(let i=0,j=pts.length-1;i<pts.length;j=i++){const [xi,yi]=pts[i],[xj,yj]=pts[j];if((yi>py)!==(yj>py)&&px<(xj-xi)*(py-yi)/(yj-yi)+xi)inside=!inside;}
       if(inside)g[y][x]=k;}return api;},
     rows(list,x0=0,y0=0,map){list.forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch!==' '&&ch!=='.')api.px(x0+i,y0+j,map&&map[ch]||ch);else if(ch==='.'&&map&&map['.'])api.px(x0+i,y0+j,map['.']);}));return api;},
-    outline(k,of){const c=g.map(r=>r.slice());for(let y=0;y<H;y++)for(let x=0;x<W;x++){if(c[y][x]!==EMPTY&&(!of||of.includes(c[y][x])))continue;
+    map(fn){for(let y=0;y<RH;y++)for(let x=0;x<RW;x++)g[y][x]=fn(g[y][x],L(x)-0.5,L(y)-0.5,x,y);return api;},
+    outline(k,of){const c=g.map(r=>r.slice());for(let y=0;y<RH;y++)for(let x=0;x<RW;x++){if(c[y][x]!==EMPTY&&(!of||of.includes(c[y][x])))continue;
       const n=[[1,0],[-1,0],[0,1],[0,-1]].some(([a,b])=>inb(x+a,y+b)&&c[y+b][x+a]!==EMPTY&&(!of||of.includes(c[y+b][x+a])));if(n&&c[y][x]===EMPTY)g[y][x]=k;}return api;},
-    mirror(){for(let y=0;y<H;y++)for(let x=0;x<W/2;x++)g[y][W-1-x]=g[y][x];return api;},
+    mirror(){for(let y=0;y<RH;y++)for(let x=0;x<RW/2;x++)g[y][RW-1-x]=g[y][x];return api;},
     out(){return g.map(r=>r.join(''));}};
   return api;}
 
@@ -52,20 +61,22 @@ export function placeElements(lv,p,r){
 
 
 const title=a=>a.replace(/([A-Z])/g,' $1').replace(/^./,ch=>ch.toUpperCase());
-/* The pictures are drawn with the tool's first 13-color palette. recolor() moves a level onto the GDD's 8 colors:
-   each old color takes the first free color on its list, so no two colors of one level end up the same (a level
-   has at most 8 colors). Shapes, carts and elements stay as they are. */
-const RECOLOR={R:'RPO',O:'OYR',Y:'YO',G:'GLB',B:'BLN',P:'NPB',K:'PRN',C:'LB',L:'GYL',N:'ORN',W:'LYP',A:'BNL',D:'NBG'};
+/* The pictures are drawn with the tool's first 13-color palette (old letters). recolor() moves a level onto the
+   tool's 11 colors (the GDD's list; old black becomes Dark blue): each old color takes the first free color on its list, so no two colors of one level end up the
+   same. p.remap (per level) puts other lists first. Shapes, carts and elements stay as they are.
+   Old letters: R red, O orange, Y yellow, L lime, G green, C cyan, B blue, P purple, K pink, N brown, W white,
+   A gray, D black. */
+const RECOLOR={R:'RPO',O:'OYR',Y:'YO',G:'GL',B:'BLN',P:'NPB',K:'PRN',C:'LB',N:'HO',W:'WL',D:'DNB',L:'GYL',A:'WHDL'};
 const OLD_ORDER='ROYGBPKCLNWAD';
-export function recolorMap(letters){
-  const used=new Set(),map={};
+export function recolorMap(letters,remap){
+  const used=new Set(),map={},pref={...RECOLOR,...(remap||{})};
   [...OLD_ORDER].filter(k=>letters.includes(k)).forEach(k=>{
-    const c=[...RECOLOR[k]].find(x=>!used.has(x))||COLOR_KEYS.find(x=>!used.has(x));
-    if(!c)throw new Error('more than 8 colors in one level');map[k]=c;used.add(c);});
+    const c=[...pref[k]].find(x=>!used.has(x))||COLOR_KEYS.find(x=>!used.has(x));
+    if(!c)throw new Error('more colors in one level than the palette has');map[k]=c;used.add(c);});
   return map;
 }
-export function recolor(lv){
-  const m=recolorMap([...new Set(lv.WallRows.join('').replace(/\./g,''))].join(''));
+export function recolor(lv,remap){
+  const m=recolorMap([...new Set(lv.WallRows.join('').replace(/\./g,''))].join(''),remap);
   lv.WallRows=lv.WallRows.map(r=>[...r].map(ch=>m[ch]||ch).join(''));
   lv.Columns.forEach(col=>col.forEach(c=>{c.Color=m[c.Color]||c.Color;}));
   lv.Colors=COLOR_KEYS.filter(k=>Object.values(m).includes(k)).join('');
@@ -76,10 +87,14 @@ export function recolor(lv){
    team's sample files: 5 open slots + 1 locked). */
 export function buildLevels(PLAN,ART,first=1,only=0){
   const out=[];
-  PLAN.forEach((p,k)=>{
+  PLAN.forEach((p0,k)=>{
+    // a bigger wall (scale) gets bigger carts too, so the cart count grows less than the brick count
+    const p=p0.scale>1?{...p0,min:Math.round(p0.min*1.2),max:Math.min(40,Math.round(p0.max*p0.scale))}:p0;
     const i=first-1+k;
     if(only&&only!==i+1)return;
-    const rows=foldSmallColors(ART[p.art]());
+    setScale(p.scale||1);let art=ART[p.art]();setScale(1);
+    if(p.outline){const o=canvas(art[0].length,art.length,null,1);o.rows(art);o.outline('D');art=o.out();}
+    const rows=foldSmallColors(art);
     let best=null;
     // stages: the plan as written, then more random cart order, then one slot fewer (not below 3)
     const stages=p.want>=1?[p]:[p,{...p,mix:Math.min(1,p.mix+0.2)},{...p,mix:Math.min(1,p.mix+0.4)},{...p,mix:Math.min(1,p.mix+0.4),slots:Math.max(3,p.slots-1)},{...p,mix:1,slots:Math.max(3,p.slots-1)}];
@@ -91,7 +106,7 @@ export function buildLevels(PLAN,ART,first=1,only=0){
       const lv=normalize({Level:i+1,Name:p.name||title(p.art),Difficulty:p.diff||0,Colors:colorsOf(rows),SlotCount:slots,SlotLocks:locks,WallRows:rows,Columns:[],BlockedQueue:null});
       lv.Columns=genCarts(lv,{columns:q.cols,min:q.min,max:q.max,step:q.step,mix:q.mix,rand:r});
       placeElements(lv,p,r);
-      recolor(lv);
+      recolor(lv,p.remap);
       if(check(lv).length)continue;
       const s=simulate(lv,{runs:16,think:0.5,seed:7});
       const rate=s.wins/s.runs,score=-Math.abs(rate-p.want);

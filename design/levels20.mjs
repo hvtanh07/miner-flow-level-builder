@@ -74,7 +74,7 @@ const ART={
     c.rect(0,16,16,4,'B');c.rows(['..W....W....W...','W....W....W....W'],0,17);return c.out();},
   planet:()=>{const c=canvas(18,16,'D');[[1,1],[16,2],[3,13],[14,14],[9,0],[0,8],[17,9],[12,1]].forEach(([x,y])=>c.px(x,y,'W'));
     c.ring(9,8.5,8.8,2.8,1.3,'Y');c.ell(9,8,5.4,5.4,'P');c.ell(7,6,1.6,1.2,'K');c.ell(11.5,10.5,1.2,0.8,'K');
-    const f=canvas(18,16);f.ring(9,8.5,8.8,2.8,1.3,'O');for(let y=9;y<16;y++)for(let x=0;x<18;x++)if(f.g[y][x]==='O')c.px(x,y,'Y');return c.out();},
+    const f=canvas(18,16);f.ring(9,8.5,8.8,2.8,1.3,'O');c.map((k,x,y,i,j)=>y>=8.5&&f.g[j][i]==='O'?'Y':k);return c.out();},
   castle:()=>{const c=canvas(20,18,'C');c.ell(3,3,2.4,1.1,'W').ell(16,2.5,2.6,1.1,'W');
     c.rect(1,6,5,11,'A');c.rect(14,6,5,11,'A');c.rect(5,9,10,8,'A');[1,3,5,14,16,18].forEach(x=>c.rect(x,5,1,1,'A'));[5,7,9,11,13].forEach(x=>c.rect(x,8,1,1,'A'));
     c.poly([[0.5,6],[3.5,2],[6.5,6]],'B');c.poly([[13.5,6],[16.5,2],[19.5,6]],'B');c.rect(3,0,1,2,'N').rect(16,0,1,2,'N');c.rect(4,0,2,1,'R').rect(17,0,2,1,'R');
@@ -99,14 +99,17 @@ const PLAN=[
   {art:'balloons',  cols:4,slots:5,min:8, max:30,step:1,mix:0.3,want:0.85,linked:1},
   {art:'sailboat',  cols:4,slots:5,min:10,max:35,step:1,mix:0.4,want:0.75,hidden:2,linked:1},
   {art:'flowerPot', cols:4,slots:5,min:8, max:30,step:1,mix:0.4,want:0.75,hidden:3,linked:1},
-  {art:'patchwork', cols:4,slots:4,min:10,max:25,step:1,mix:0.7,want:0.45,hidden:3,linked:2,diff:1},
-  {art:'owl',       cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.7,hidden:3,linked:1},
-  {art:'strawberry',cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,locked:1,hidden:2},
-  {art:'lighthouse',cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:3,linked:1},
-  {art:'planet',    cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:2,linked:1},
-  {art:'castle',    cols:4,slots:4,min:10,max:40,step:1,mix:0.7,want:0.4,locked:2,hidden:4,linked:2,diff:1}
+  {art:'patchwork', cols:4,slots:3,min:10,max:25,step:1,mix:0.9,want:0.45,hidden:3,linked:2,diff:1,scale:1.4,remap:{A:'H',N:'O'}},
+  {art:'owl',       cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.7,hidden:3,linked:1,scale:1.4,outline:1},
+  {art:'strawberry',cols:4,slots:5,min:10,max:35,step:1,mix:0.45,want:0.75,locked:1,hidden:2,scale:1.4},
+  {art:'lighthouse',cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:3,linked:1,scale:1.4},
+  {art:'planet',    cols:4,slots:5,min:10,max:40,step:1,mix:0.5,want:0.65,locked:2,hidden:2,linked:1,scale:1.4},
+  {art:'castle',    cols:4,slots:4,min:10,max:40,step:1,mix:0.7,want:0.4,locked:2,hidden:4,linked:2,diff:1,scale:1.4,remap:{A:'H',N:'O'}}
 ];
 
-const only=onlyArg();
-const out=buildLevels(PLAN,ART,1,only);
-if(!only)writeLevels(out);
+export {ART,PLAN};
+if(process.argv[1]&&process.argv[1].endsWith('levels20.mjs')){
+  const only=onlyArg();
+  const out=buildLevels(PLAN,ART,1,only);
+  if(!only)writeLevels(out);
+}

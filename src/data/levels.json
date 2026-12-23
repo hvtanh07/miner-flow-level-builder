@@ -182,20 +182,20 @@
     "slots": 5,
     "picture": [
       "...RRRR...",
-      ".RRLLRRRR.",
-      "RRLLLRRLRR",
-      "RRRRRRLLLR",
-      "RLLRRRRLRR",
+      ".RRWWRRRR.",
+      "RRWWWRRWRR",
+      "RRRRRRWWWR",
+      "RWWRRRRWRR",
       "RRRRRRRRRR",
-      "..LLLLLL..",
-      "..LLLLLL..",
-      "..LLLLLL..",
-      "..LLLLLL.."
+      "..WWWWWW..",
+      "..WWWWWW..",
+      "..WWWWWW..",
+      "..WWWWWW.."
     ],
     "columns": [
       [
         {
-          "color": 2,
+          "color": 10,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -209,7 +209,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 10,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -225,7 +225,7 @@
       ],
       [
         {
-          "color": 2,
+          "color": 10,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -239,7 +239,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 10,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -274,13 +274,13 @@
       "PPPPPPPPPP",
       ".PPPPPPPP.",
       ".PPPPPPPP.",
-      ".RRRRRRRR.",
-      ".RORRORRO.",
-      "..RRORRR..",
-      "..RORROR..",
-      "...RORR...",
-      "...RRRR...",
-      "....RR...."
+      ".HHHHHHHH.",
+      ".HOHHOHHO.",
+      "..HHOHHH..",
+      "..HOHHOH..",
+      "...HOHH...",
+      "...HHHH...",
+      "....HH...."
     ],
     "columns": [
       [
@@ -315,14 +315,14 @@
           "lock": 0
         },
         {
-          "color": 0,
+          "color": 8,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
+          "color": 8,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -331,7 +331,7 @@
       ],
       [
         {
-          "color": 0,
+          "color": 8,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -369,9 +369,9 @@
       "....OOO......",
       "..OOOOOOO...O",
       ".OOOOYOOOO.OO",
-      "OONNOYOOOOOOO",
-      "OONNOYOOOOOOO",
-      "OONNOYOOOOOOO",
+      "OODDOYOOOOOOO",
+      "OODDOYOOOOOOO",
+      "OODDOYOOOOOOO",
       ".OOOOYOOOO.OO",
       "..OOOOOOO...O",
       "....OOO......"
@@ -432,7 +432,7 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -462,15 +462,15 @@
       "GGGGGGGYGGG",
       ".GGGGGGGGG.",
       "...GGGGG...",
-      "....OOO....",
-      "....OOO....",
-      "....OOO....",
-      "....OOO...."
+      "....HHH....",
+      "....HHH....",
+      "....HHH....",
+      "....HHH...."
     ],
     "columns": [
       [
         {
-          "color": 6,
+          "color": 8,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -493,7 +493,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 8,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -558,11 +558,11 @@
       "PPPPPPPPPPPP",
       "PPPPPPPPPPPP",
       "PPPPPPPPPPPP",
-      ".OOOOOOOOOO.",
-      ".OOOOOOOOOO.",
-      ".OOOOOOOOOO.",
-      ".OOOOOOOOOO.",
-      ".OOOOOOOOOO."
+      ".HHHHHHHHHH.",
+      ".HHHHHHHHHH.",
+      ".HHHHHHHHHH.",
+      ".HHHHHHHHHH.",
+      ".HHHHHHHHHH."
     ],
     "columns": [
       [
@@ -574,7 +574,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -604,14 +604,14 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -627,7 +627,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 14,
           "hidden": true,
           "link": -1,
@@ -656,11 +656,11 @@
     "slots": 5,
     "picture": [
       "GYRRRRRRRRRRRRYG",
-      "GYRRNRRRNRRNRRYG",
-      "GYRRRNRRRRRRRRYG",
-      ".GYRRRNRRRNRNYG.",
+      "GYRRDRRRDRRDRRYG",
+      "GYRRRDRRRRRRRRYG",
+      ".GYRRRDRRRDRDYG.",
       ".GYYRRRRRRRRYYG.",
-      "..GYYRRRNRRYYG..",
+      "..GYYRRRDRRYYG..",
       "..GGYYYRRYYYGG..",
       "....GGYYYYGG....",
       ".....GGGGGG....."
@@ -698,7 +698,7 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -743,20 +743,20 @@
     "slots": 5,
     "picture": [
       "LLLLLLLLLLLLLLLL",
-      "LYYYYLLLLLLLLLLL",
-      "YYYYYYLRRLYYYYYL",
-      "LYYYYLRRRRYYOOYL",
-      "LLLLLRRRRRRLOOLL",
-      "LLLLRRRRRRRROOLL",
-      "LLLRRRRRRRRROOLL",
+      "LWWWWLLLLLLLLLLL",
+      "WWWWWWLRRLWWWWWL",
+      "LWWWWLRRRRWWHHWL",
+      "LLLLLRRRRRRLHHLL",
+      "LLLLRRRRRRRRHHLL",
+      "LLLRRRRRRRRRHHLL",
       "LLRRRRRRRRRRRRLL",
-      "LLYYYYYYYYYYYYLL",
-      "LLYYYYYYYYYYYYLL",
-      "LLYYBBBYYOOOYYLL",
-      "LLYYBBBYYOOOYYLL",
-      "LLYYBBBYYOOOYYLL",
-      "LLYYYYYYYOOOYYLL",
-      "LLYYYYYYYOOOYYLL",
+      "LLWWWWWWWWWWWWLL",
+      "LLWWWWWWWWWWWWLL",
+      "LLWWBBBWWHHHWWLL",
+      "LLWWBBBWWHHHWWLL",
+      "LLWWBBBWWHHHWWLL",
+      "LLWWWWWWWHHHWWLL",
+      "LLWWWWWWWHHHWWLL",
       "GGGGGGGGGGGGGGGG"
     ],
     "columns": [
@@ -776,7 +776,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 23,
           "hidden": false,
           "link": -1,
@@ -806,14 +806,14 @@
           "lock": 0
         },
         {
-          "color": 4,
+          "color": 10,
           "miners": 24,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
+          "color": 10,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -822,7 +822,7 @@
       ],
       [
         {
-          "color": 4,
+          "color": 10,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -866,7 +866,7 @@
           "lock": 0
         },
         {
-          "color": 4,
+          "color": 10,
           "miners": 23,
           "hidden": false,
           "link": -1,
@@ -895,9 +895,9 @@
       ".ROYYGBNNNNBGYYOR.",
       ".ROYGBNN..NNBGYOR.",
       "RROYGBN....NBGYORR",
-      "RLLLLN......NLLLLR",
-      "LLLLLL......LLLLLL",
-      "RLLLLN......NLLLLR"
+      "RWWWWN......NWWWWR",
+      "WWWWWW......WWWWWW",
+      "RWWWWN......NWWWWR"
     ],
     "columns": [
       [
@@ -916,7 +916,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 10,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -948,7 +948,7 @@
       ],
       [
         {
-          "color": 2,
+          "color": 10,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -990,29 +990,29 @@
     "name": "Rocket",
     "slots": 4,
     "picture": [
-      "NNNNNNNNNNNNNN",
-      "NYNNNNRRNNNNNN",
-      "NNNNNRRRNNNYNN",
-      "NNNNNPPPPNNNNN",
-      "NNNNPPPPPPNNNN",
-      "NNNNPPLLPPNNNN",
-      "NNNNPLLLLPNNNN",
-      "NNNYPLLLLPNNNN",
-      "NNNNPPLLPPNNNN",
-      "NNNNPPPPPPNNYN",
-      "NNNRPPPPPPRNNN",
-      "NNNRPPPPPPRNNN",
-      "NNRRPPPPPPRRNN",
-      "NYRNNNNNNNNRNN",
-      "NNNNNNYYNNNNNN",
-      "NNNNNNYYNNYNNN",
-      "NNNNNNNNNNNNNN",
-      "NNNNNNNNNNNNNN"
+      "DDDDDDDDDDDDDD",
+      "DYDDDDRRDDDDDD",
+      "DDDDDRRRDDDYDD",
+      "DDDDDWWWWDDDDD",
+      "DDDDWWWWWWDDDD",
+      "DDDDWWLLWWDDDD",
+      "DDDDWLLLLWDDDD",
+      "DDDYWLLLLWDDDD",
+      "DDDDWWLLWWDDDD",
+      "DDDDWWWWWWDDYD",
+      "DDDRWWWWWWRDDD",
+      "DDDRWWWWWWRDDD",
+      "DDRRWWWWWWRRDD",
+      "DYRDDDDDDDDRDD",
+      "DDDDDDYYDDDDDD",
+      "DDDDDDYYDDYDDD",
+      "DDDDDDDDDDDDDD",
+      "DDDDDDDDDDDDDD"
     ],
     "columns": [
       [
         {
-          "color": 7,
+          "color": 9,
           "miners": 17,
           "hidden": false,
           "link": -1,
@@ -1026,21 +1026,21 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -1049,14 +1049,14 @@
       ],
       [
         {
-          "color": 7,
+          "color": 9,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -1070,7 +1070,7 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 10,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -1086,21 +1086,21 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -1109,28 +1109,28 @@
       ],
       [
         {
-          "color": 7,
+          "color": 9,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 10,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 10,
           "miners": 26,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -1159,11 +1159,11 @@
       ".RRRYYYYYYYBBB.",
       "..RRYYYYYYYBB..",
       "....YYYYYYY....",
-      "....NYYYYY.N...",
-      "....N.YYY..N...",
-      "....N..N...N...",
-      ".....N.N..N....",
-      "......NN.N.....",
+      "....WYYYYY.W...",
+      "....W.YYY..W...",
+      "....W..W...W...",
+      ".....W.W..W....",
+      "......WW.W.....",
       ".....PPPPP.....",
       ".....PRPRP.....",
       ".....PPPPP....."
@@ -1194,7 +1194,7 @@
       ],
       [
         {
-          "color": 7,
+          "color": 10,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -1255,19 +1255,19 @@
     "slots": 5,
     "picture": [
       "LLLLLLLLLLLLLLLLLL",
-      "LLLLLLLLLOLLYYYYLL",
-      "LLLLLLLLPOLLYYYYLL",
-      "LLLLLLLPPOLLYYYYLL",
-      "LLLLLLPPPOPLYYYYLL",
-      "LLLLLLPPPOPPLLLLLL",
-      "LLLLLPPPPOPPLLLLLL",
-      "LLLLPPPPPOPPPLLLLL",
-      "LLLLPPPPPOPPPPLLLL",
-      "LLLPPPPPPOPPPPPLLL",
-      "LLLLLLLLLOLLLLLLLL",
-      "LLOOOOOOOOOOOOOLLL",
-      "LLLOOOOOOOOOOOLLLL",
-      "PBBPBBBPBBPBBBPBBP",
+      "LLLLLLLLLHLLYYYYLL",
+      "LLLLLLLLWHLLYYYYLL",
+      "LLLLLLLWWHLLYYYYLL",
+      "LLLLLLWWWHWLYYYYLL",
+      "LLLLLLWWWHWWLLLLLL",
+      "LLLLLWWWWHWWLLLLLL",
+      "LLLLWWWWWHWWWLLLLL",
+      "LLLLWWWWWHWWWWLLLL",
+      "LLLWWWWWWHWWWWWLLL",
+      "LLLLLLLLLHLLLLLLLL",
+      "LLHHHHHHHHHHHHHLLL",
+      "LLLHHHHHHHHHHHLLLL",
+      "WBBWBBBWBBWBBBWBBW",
       "BBBBBBBBBBBBBBBBBB",
       "BBBBBBBBBBBBBBBBBB"
     ],
@@ -1295,7 +1295,7 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 10,
           "miners": 25,
           "hidden": true,
           "link": -1,
@@ -1304,7 +1304,7 @@
       ],
       [
         {
-          "color": 5,
+          "color": 10,
           "miners": 27,
           "hidden": false,
           "link": -1,
@@ -1318,7 +1318,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 8,
           "miners": 34,
           "hidden": false,
           "link": -1,
@@ -1399,10 +1399,10 @@
       "....G...G..G....",
       "..OOOOOOOOOOOO..",
       "..OOOOOOOOOOOO..",
-      "...BBBBBBBBBB...",
-      "....BBBBBBBB....",
-      "....BBBBBBBB....",
-      "....BBBBBBBB...."
+      "...HHHHHHHHHH...",
+      "....HHHHHHHH....",
+      "....HHHHHHHH....",
+      "....HHHHHHHH...."
     ],
     "columns": [
       [
@@ -1430,7 +1430,7 @@
       ],
       [
         {
-          "color": 1,
+          "color": 8,
           "miners": 19,
           "hidden": false,
           "link": -1,
@@ -1460,7 +1460,7 @@
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 8,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -1504,67 +1504,96 @@
     "name": "Patchwork",
     "slots": 3,
     "picture": [
-      "RRRRRLLLLLNNNNNYYYYY",
-      "RRRRRLLLLLNNNNNYYYYY",
-      "RRRRRLLLLLNNNNNYYYYY",
-      "RRRRRLLLLLNNBNNYYYYY",
-      "BRRRBBLLLBNNNNBYYYYB",
-      "NNNNNRRRRRLBLLLNNNNN",
-      "NNNNNRRRRRLLLLBNNNNN",
-      "NNNNNRRRRRLLBLLNNNNN",
-      "NNNNNRRRRRLLLBLNNNNN",
-      "NNNNBRRRRBLLLLBNNNNB",
-      "YYYYYNNNNNRRRRRLLLLB",
-      "YYYYYNNNNNRRRRRLLLLL",
-      "YYYYYNNNNBRRRRRLLLLL",
-      "YYYYYNNNNNRRRRRLLLLL",
-      "YYYYBNNNNBRRRRBLLLLB",
-      "RRRRRYYYYYNNNNNRRRRR",
-      "RRRRRYYYYYNNNNNRRRRR",
-      "RRRRRYYYYYNNNNNRRRRR",
-      "RRRRRYYYYYNNNNNRRRRR",
-      "RRRRBYYYYBNNNNBRRRRB"
+      "RRRRRRRLLLLLLLNNNNNNNYYYYYYY",
+      "RRRRRRRLLLLLLLNNNNNNNYYYYYYY",
+      "RRRRRRRLLLLLLLNNNNNNNYYYYYYY",
+      "RRRRRRRLLLLLLLNNNNNNNYYYYYYY",
+      "RRRRRRRLLLLLLLNNNDNNNYYYYYYY",
+      "RRRRRRRLLLLLLLNNNDNNNYYYYYYY",
+      "DRRRRRDDLLLLLDNNNNNNDYYYYYYD",
+      "NNNNNNNRRRRRRRLDDLLLLNNNNNNN",
+      "NNNNNNNRRRRRRRLLLLLLDNNNNNNN",
+      "NNNNNNNRRRRRRRLLLLLLDNNNNNNN",
+      "NNNNNNNRRRRRRRLLLDLLLNNNNNNN",
+      "NNNNNNNRRRRRRRLLLLDDLNNNNNNN",
+      "NNNNNNNRRRRRRRLLLLDDLNNNNNNN",
+      "NNNNNNDRRRRRRDLLLLLLDNNNNNND",
+      "YYYYYYYNNNNNNNRRRRRRRLLLLLLD",
+      "YYYYYYYNNNNNNNRRRRRRRLLLLLLL",
+      "YYYYYYYNNNNNNNRRRRRRRLLLLLLL",
+      "YYYYYYYNNNNNNDRRRRRRRLLLLLLL",
+      "YYYYYYYNNNNNNNRRRRRRRLLLLLLL",
+      "YYYYYYYNNNNNNNRRRRRRRLLLLLLL",
+      "YYYYYYDNNNNNNDRRRRRRDLLLLLLD",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRRYYYYYYYNNNNNNNRRRRRRR",
+      "RRRRRRDYYYYYYDNNNNNNDRRRRRRD"
     ],
     "columns": [
       [
         {
-          "color": 0,
+          "color": 4,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
           "miners": 25,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 7,
-          "miners": 25,
+          "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 15,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 19,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 15,
+          "color": 4,
+          "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 10,
+          "miners": 28,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1572,93 +1601,128 @@
       ],
       [
         {
-          "color": 2,
-          "miners": 18,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 13,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 10,
+          "color": 7,
+          "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 11,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
           "miners": 20,
           "hidden": false,
-          "link": 2,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 16,
-          "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 2,
-          "miners": 10,
+          "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 23,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 17,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 14,
+          "color": 2,
+          "miners": 18,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
+          "color": 9,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 4,
-          "miners": 17,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 21,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 18,
+          "color": 7,
+          "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
+        {
+          "color": 0,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 25,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 24,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 7,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 0,
           "miners": 13,
@@ -1667,36 +1731,43 @@
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 23,
+          "color": 4,
+          "miners": 31,
           "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 18,
+          "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 17,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 7,
-          "miners": 16,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 25,
+          "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
-          "miners": 10,
+          "color": 7,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1712,68 +1783,154 @@
   },
   {
     "name": "Owl",
-    "slots": 5,
+    "slots": 4,
     "picture": [
-      ".R............R.",
-      ".RR..RRRRRR..RR.",
-      ".RRRRRRRRRRRRRR.",
-      ".RRRLLRRRRLLRRR.",
-      "..RLLLLRRLLLLR..",
-      ".RLLNNLLLLNNLLR.",
-      ".RLLNNLLLLNNLLR.",
-      ".RRLLLLRRLLLLRR.",
-      ".RRRLLROORLLRRR.",
-      ".RRRRRRRRRRRRRR.",
-      ".RRRRYYYYYYRRRR.",
-      ".RRRYYYYYYYYRRR.",
-      ".RRRYYRYRYRYRRR.",
-      "..RRYYYRYRYYRR..",
-      "...RYYYYYYYYR...",
-      "....RYYYYYYR....",
-      ".....OORROO....."
+      "DHD.......DDD......DHD",
+      "DHHD...DDDHHHDDD..DHHD",
+      "DHHHDDDHHHHHHHHHDDHHHD",
+      "DHHHHHHHHHHHHHHHHHHHHD",
+      "DHHHHHHHHHHHHHHHHHHHHD",
+      "DHDHHWWWWHHHHWWWWWHDD.",
+      ".DHHWWWWWWHHWWWWWWWHD.",
+      ".DHWWWDDWWWHWWDDDWWHHD",
+      "DHHWWDDDDWWHWWDDDWWHHD",
+      "DHHHWWDDWWHHWWDDDWWHHD",
+      "DHHHWWWWWWHHWWWWWWHHHH",
+      "DHHHHWWWWHOOHWWWWHHHHH",
+      "DHHHHHHHHHOOHHHHHHHHHH",
+      "DHHHHHHHHYYYYHHHHHHHHH",
+      "DHHHHHHYYYYYYYYHHHHHHH",
+      "DHHHHHYYYYYYYYYYHHHHHD",
+      "DHHHHYYYYYYYYYYYYHHHHD",
+      ".DHHHYYYHHYHHYHYYHHHHD",
+      ".DHHHYYYYYHYYHYYYHHHD.",
+      "..DHHYYYYYHYYHYYYHHD..",
+      "...DHHYYYYYYYYYYYHHD..",
+      "....DHHYYYYYYYYYHHD...",
+      ".....DHOOOYYYOOHDD....",
+      "......DOOOHHHOOD......"
     ],
     "columns": [
       [
         {
-          "color": 0,
-          "miners": 16,
+          "color": 6,
+          "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 28,
+          "color": 9,
+          "miners": 14,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 12,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 8,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
           "miners": 12,
-          "hidden": true,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 0,
-          "miners": 23,
+          "color": 10,
+          "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 27,
-          "hidden": true,
+          "color": 9,
+          "miners": 16,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 37,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 10,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 34,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 8,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 22,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1781,28 +1938,26 @@
       ],
       [
         {
-          "color": 6,
-          "miners": 6,
+          "color": 8,
+          "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 10,
+          "color": 8,
+          "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 10,
+          "color": 9,
+          "miners": 17,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 4,
           "miners": 29,
@@ -1811,23 +1966,15 @@
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 21,
+          "color": 4,
+          "miners": 16,
           "hidden": false,
           "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 8,
-          "hidden": false,
-          "link": 1,
           "lock": 0
         }
       ]
     ],
     "slotLocks": [
-      0,
       0,
       0,
       0,
@@ -1839,29 +1986,43 @@
     "name": "Strawberry",
     "slots": 5,
     "picture": [
-      "PPPPPPPPPPPPPPPP",
-      "PPPPPPGGGGPPPPPP",
-      "PPPPGGGGGGGGPPPP",
-      "PPRRGGGGGGGGRRPP",
-      "PPRRRRRGGRRRRRPP",
-      "PPRRRRRRRRRRRRPP",
-      "PPRRRRRRRRRRRRPP",
-      "PPRRLRRRLRRRLRPP",
-      "PPPRRRRRRRRRRPPP",
-      "PPPRRRLRRRLRRPPP",
-      "PPPRRRRRRRRRRPPP",
-      "PPPPLRRRLRRRLPPP",
-      "PPPPRRRRRRRRPPPP",
-      "PPPPRRLRRRLPPPPP",
-      "PPPPPRRRRRPPPPPP",
-      "PPPPPPRRLPPPPPPP",
-      "PPPPPPPRPPPPPPPP"
+      "PPPPPPPPPPHHHPPPPPPPPP",
+      "PPPPPPPPPPHHHPPPPPPPPP",
+      "PPPPPPPPGGHHHGGPPPPPPP",
+      "PPPPPRGGGGGGGGGGGPPPPP",
+      "PPPRRGGGGGGGGGGGGRRPPP",
+      "PPRRRRRGGGGGGGGRRRRRPP",
+      "PPRRRRRRRRGGRRRRRRRRPP",
+      "PPPRRRRRRRRRRRRRRRRRPP",
+      "PPPRRRRRRRRRRRRRRRRPPP",
+      "PPPRRRRRRRRRRRRRRRRPPP",
+      "PPPRRRWRRRRWWRRRRWRPPP",
+      "PPPPRRRRRRRRRRRRRRRPPP",
+      "PPPPRRRRRRRRRRRRRRPPPP",
+      "PPPPRRRRWWRRRRWRRRPPPP",
+      "PPPPPRRRRRRRRRRRRRPPPP",
+      "PPPPPRWRRRRWWRRRRWPPPP",
+      "PPPPPRWRRRRWWRRRRWPPPP",
+      "PPPPPRRRRRRRRRRRRPPPPP",
+      "PPPPPPRRWWRRRRWRPPPPPP",
+      "PPPPPPPRWWRRRRWPPPPPPP",
+      "PPPPPPPPRRRRRRPPPPPPPP",
+      "PPPPPPPPPRRWWPPPPPPPPP",
+      "PPPPPPPPPPRRPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPPPPPP"
     ],
     "columns": [
       [
         {
           "color": 5,
-          "miners": 10,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1875,50 +2036,11 @@
         },
         {
           "color": 5,
-          "miners": 17,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 5,
-          "miners": 14,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 5,
-          "miners": 15,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 11,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 25,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
           "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 5,
           "miners": 13,
@@ -1927,15 +2049,15 @@
           "lock": 0
         },
         {
-          "color": 5,
-          "miners": 21,
-          "hidden": true,
+          "color": 0,
+          "miners": 25,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 22,
+          "color": 0,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1943,7 +2065,42 @@
       ],
       [
         {
+          "color": 3,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 29,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 0,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 0,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
           "miners": 32,
           "hidden": false,
           "link": -1,
@@ -1951,14 +2108,95 @@
         },
         {
           "color": 0,
-          "miners": 25,
+          "miners": 21,
           "hidden": false,
           "link": -1,
-          "lock": 4
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 5,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         },
         {
           "color": 5,
-          "miners": 12,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 8,
+          "miners": 9,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 13,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -1978,33 +2216,171 @@
     "name": "Lighthouse",
     "slots": 5,
     "picture": [
-      "LLLLLLLRRRRLLLLL",
-      "LLLLLLLYYYYLLLLL",
-      "LPPPPLLYYYYLLLLL",
-      "LPPPPLLYYYYLLLLL",
-      "LLLLLLLLLLLLLLLL",
-      "LLLLLLPPPPPPPPPL",
-      "LLLLLLPPPPPPPPPL",
-      "LLLLLLPPPPPPLLLL",
-      "LLLLLLRRRRRRRLLL",
-      "LLLLLLRRRRRRRLLL",
-      "LLLLLLPPPPPPLLLL",
-      "LLLLLLPPPPPPLLLL",
-      "LLLLLLRRRRRRRLLL",
-      "LLLLNNRRRRRRRLLL",
-      "LLLNNNPPPPPPLLLL",
-      "LLNNNNPPPPPPLLLL",
-      "BBBBBBBBBBBBBBBB",
-      "BBPBBBBPBBBBPBBB",
-      "PBBBBPBBBBPBBBBP",
-      "BBBBBBBBBBBBBBBB"
+      "LLLLLLLLLLRRRRRLLLLLLL",
+      "LLLLLLLLLLYYYYYLLLLLLL",
+      "LLLLLLLLLLYYYYYLLLLLLL",
+      "LLWWWWWLLLYYYYYLLLLLLL",
+      "LWWWWWWLLLYYYYYLLLLLLL",
+      "LLLWWLLLLLYYYYYLLLLLLL",
+      "LLLLLLLLLLDDDDDLLLLLLL",
+      "LLLLLLLLLWWWWWWWWWWWWL",
+      "LLLLLLLLLWWWWWWWWWWWWW",
+      "LLLLLLLLLWWWWWWWWWWWWL",
+      "LLLLLLLLLWWWWWWWLLLLLL",
+      "LLLLLLLLRRRRRRRRRRLLLL",
+      "LLLLLLLLRRRRRRRRRRLLLL",
+      "LLLLLLLLRRRRRRRRRRLLLL",
+      "LLLLLLLLWWWWWWWWWLLLLL",
+      "LLLLLLLLWWWWWWWWWLLLLL",
+      "LLLLLLLLWWWWWWWWWLLLLL",
+      "LLLLLLHLRRRRRRRRRRLLLL",
+      "LLLLLLHHRRRRRRRRRRLLLL",
+      "LLLLLHHHRRRRRRRRRRLLLL",
+      "LLLLHHHHWWWWWWWWWLLLLL",
+      "LLLHHHHHWWWWWWWWWLLLLL",
+      "BBBBBBBBBBBBBBBBBBBBBB",
+      "BBBBBBBBBBBBBBBBBBBBBB",
+      "BBBWBBBBBBWBBBBBBWBBBB",
+      "WBBBBBBWBBBBBBWBBBBBBW",
+      "WBBBBBBWBBBBBBWBBBBBBW",
+      "BBBBBBBBBBBBBBBBBBBBBB"
     ],
     "columns": [
       [
         {
           "color": 2,
-          "miners": 10,
+          "miners": 30,
           "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 2,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 5,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 20,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 21,
+          "hidden": true,
           "link": -1,
           "lock": 0
         },
@@ -2016,22 +2392,8 @@
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 9,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 24,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 12,
+          "color": 10,
+          "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2039,52 +2401,22 @@
       ],
       [
         {
+          "color": 2,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 1,
-          "miners": 16,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 33,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 5,
-          "miners": 27,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 12,
-          "hidden": false,
-          "link": -1,
-          "lock": 4
-        }
-      ],
-      [
-        {
-          "color": 2,
-          "miners": 22,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 24,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 20,
+          "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2092,36 +2424,27 @@
         {
           "color": 2,
           "miners": 18,
-          "hidden": true,
+          "hidden": false,
           "link": -1,
-          "lock": 0
-        }
-      ],
-      [
+          "lock": 4
+        },
         {
-          "color": 1,
-          "miners": 17,
+          "color": 4,
+          "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 27,
+          "miners": 28,
           "hidden": false,
-          "link": -1,
-          "lock": 4
-        },
-        {
-          "color": 5,
-          "miners": 21,
-          "hidden": true,
-          "link": -1,
+          "link": 1,
           "lock": 0
         },
         {
-          "color": 5,
-          "miners": 15,
+          "color": 0,
+          "miners": 37,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2141,95 +2464,106 @@
     "name": "Planet",
     "slots": 5,
     "picture": [
-      "BBBBBBBBBLBBBBBBBB",
-      "BLBBBBBBBBBBLBBBBB",
-      "BBBBBBBBBBBBBBBBLB",
-      "BBBBBBNNNNNNBBBBBB",
-      "BBBBBNNNNNNNNBBBBB",
-      "BBBBNNNNNNNNNNBBBB",
-      "BBBYNNNNNNNNNNYBBB",
-      "BYYBNNNNNNNNNNBYYB",
-      "YBBBNNNNNNNNNNBBBY",
-      "BYYBNNNNNNNNNNBYYL",
-      "BBBYYYYYYYYYYYYBBB",
-      "BBBBBNNNNNNNNBBBBB",
-      "BBBBBBNNNNNNBBBBBB",
-      "BBBLBBBBBBBBBBBBBB",
-      "BBBBBBBBBBBBBBLBBB",
-      "BBBBBBBBBBBBBBBBBB"
+      "DDDDDDDDDDDDDWDDDDDDDDDDD",
+      "DWWDDDDDDDDDDDDDDWDDDDDDD",
+      "DWWDDDDDDDDDDDDDDWDDDDDDD",
+      "DDDDDDDDDDDDDDDDDDDDDDWWD",
+      "DDDDDDDDDNNNNNNNDDDDDDDDD",
+      "DDDDDDDDNNNNNNNNNNDDDDDDD",
+      "DDDDDDDNNNNNNNNNNNNDDDDDD",
+      "DDDDDDNNPPPPNNNNNNNDDDDDD",
+      "DDDDDDNNPPPPNNNNNNNNDDDDD",
+      "DDDYYNNNPPPNNNNNNNNNYYDDD",
+      "DYYYYNNNNNNNNNNNNNNNYYYYD",
+      "YYDDDNNNNNNNNNNNNNNNDDDYY",
+      "YYYDDNNNNNNNNNNNNNNNDDDYY",
+      "DYYYYYNNNNNNNNNNNNNYYYYYW",
+      "DDDYYYYYYYYYYYYYYYYYYYDDD",
+      "DDDDDDNNYYYYYYYYYNNDDDDDD",
+      "DDDDDDDNNNNNNNNNNNDDDDDDD",
+      "DDDDDDDDNNNNNNNNNDDDDDDDD",
+      "DDDDWWDDDDDNNNNDDDDDDDDDD",
+      "DDDDWWDDDDDDDDDDDDDDDDDDD",
+      "DDDDDDDDDDDDDDDDDDDDWDDDD",
+      "DDDDDDDDDDDDDDDDDDDDDDDDD"
     ],
     "columns": [
       [
         {
-          "color": 1,
-          "miners": 18,
+          "color": 9,
+          "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
-          "miners": 22,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 22,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 17,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 1,
-          "miners": 32,
+          "color": 9,
+          "miners": 40,
           "hidden": false,
           "link": -1,
-          "lock": 0
+          "lock": 4
         },
         {
-          "color": 1,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
+          "color": 9,
           "miners": 14,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 15,
-          "hidden": false,
-          "link": -1,
-          "lock": 3
-        }
-      ],
-      [
-        {
-          "color": 2,
-          "miners": 7,
+          "color": 9,
+          "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 24,
+          "miners": 20,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 12,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 38,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2239,27 +2573,78 @@
           "miners": 27,
           "hidden": false,
           "link": -1,
-          "lock": 3
+          "lock": 0
         }
       ],
       [
         {
-          "color": 1,
-          "miners": 34,
+          "color": 9,
+          "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 10,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
           "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         },
         {
-          "color": 1,
-          "miners": 15,
+          "color": 4,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 11,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 7,
+          "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2277,151 +2662,241 @@
   },
   {
     "name": "Castle",
-    "slots": 4,
+    "slots": 3,
     "picture": [
-      "LLLOOLLLLLLLLLLLOOLL",
-      "LLLOLLLLLLLLLLLYOLLL",
-      "LYYBYLLLLLLLLYYYBYYL",
-      "LYBBBLLLLLLLLLLBBBLL",
-      "LLBBBLLLLLLLLLLBBBLL",
-      "LBBBBBLLLLLLLLBBBBBL",
-      "LNNNNNLLLLLLLLNNNNNL",
-      "LNNNNNLLLLLLLLNNNNNL",
-      "LNNNNNLNLNLNLNNNNNNL",
-      "LNRRNNNNNNNNNNNNRRNL",
-      "LNRRNNNNNNNNNNNNRRNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "LNNNNNNNOOOONNNNNNNL",
-      "GGGGGGGGGGGGGGGGGGGG"
+      "LLLLOORRLLLLLLLLLLLLLLOORRRL",
+      "LLLLOOLLLLLLLLLLLLLLLLOOLLLL",
+      "LLLLOOLLLLLLLLLLLLLLWWOOWLLL",
+      "LWWWBWWLLLLLLLLLLLLWWWWBWWLL",
+      "LWWWBBWLLLLLLLLLLLLLWWBBWLLL",
+      "LLWBBBBLLLLLLLLLLLLLLBBBBLLL",
+      "LLBBBBBBLLLLLLLLLLLLBBBBBBLL",
+      "LBBBBBBBLLLLLLLLLLLLBBBBBBBL",
+      "LHHHHHHHLLLLLLLLLLLLHHHHHHHL",
+      "LHHHHHHHLLLLLLLLLLLLHHHHHHHL",
+      "LHHHHHHHLLLLLLLLLLLLHHHHHHHL",
+      "LHHHHHHHLLHLLHLHHLHHHHHHHHHL",
+      "LHHHHHHHLLHLLHLHHLHHHHHHHHHL",
+      "LHHDDDHHHHHHHHHHHHHHHHDDDHHL",
+      "LHHDDDHHHHHHHHHHHHHHHHDDDHHL",
+      "LHHHHHHHHHHHOOOOHHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "LHHHHHHHHHHOOOOOOHHHHHHHHHHL",
+      "GGGGGGGGGGGGGGGGGGGGGGGGGGGG"
     ],
     "columns": [
       [
         {
-          "color": 3,
-          "miners": 20,
+          "color": 8,
+          "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 13,
+          "color": 1,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 8,
+          "miners": 22,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 2,
+          "miners": 39,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 8,
+          "color": 8,
+          "miners": 25,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 17,
-          "hidden": true,
+          "color": 8,
+          "miners": 21,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 7,
+          "color": 2,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
           "miners": 17,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 27,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 8,
           "miners": 40,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 19,
+          "color": 8,
+          "miners": 13,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 28,
           "hidden": false,
-          "link": 2,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 23,
+          "hidden": true,
+          "link": -1,
           "lock": 0
         },
         {
           "color": 2,
           "miners": 12,
           "hidden": false,
-          "link": -1,
-          "lock": 2
-        }
-      ],
-      [
+          "link": 1,
+          "lock": 0
+        },
         {
-          "color": 7,
-          "miners": 35,
+          "color": 8,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 10,
-          "hidden": true,
+          "color": 8,
+          "miners": 23,
+          "hidden": false,
           "link": -1,
           "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 24,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
+        }
+      ],
+      [
         {
           "color": 2,
-          "miners": 21,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 5,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 37,
           "hidden": false,
           "link": 1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
-          "color": 7,
-          "miners": 38,
+          "color": 8,
+          "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 37,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 36,
-          "hidden": false,
-          "link": -1,
-          "lock": 3
-        },
-        {
-          "color": 2,
+          "color": 8,
           "miners": 13,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         }
       ]
     ],
     "slotLocks": [
-      0,
       0,
       0,
       0
@@ -2432,42 +2907,96 @@
     "name": "Cat",
     "slots": 5,
     "picture": [
-      "................",
-      "..OO........OO..",
-      "..OPO......OPO..",
-      "..OPPO....OPPO..",
-      "..OPOOOOOOOOPO..",
-      "..OOOOOOOOOOOO..",
-      "..LOOOOOOOOOOO..",
-      ".OOOGGOOOOGGOOO.",
-      ".OOOGGOOOOGGOOO.",
-      ".OOOGOOOOOGGOOO.",
-      ".OOOOOOOOOOOOOO.",
-      ".OOOOOOPPOOOOOO.",
-      "..OOOOLLLLOOOO..",
-      "...OLLLLLLLLO...",
-      "....LLLLLLLL....",
-      "......LLLL......"
+      "....D................D....",
+      "...DOD.............DDOD...",
+      "...DOOD...........DOOOD...",
+      "...DOOODD........DOOPOD...",
+      "..DOOPPOOD......DOOPPOD...",
+      "..DOOPPPOODDDDDDOOPPPOD...",
+      "..DOPPPPPOOOOOOOOPPPPOD...",
+      "..DOPPOOOOOOOOOOOOOOPOOD..",
+      "..DOOOOOOOOOOOOOOOOOOOOD..",
+      "..DOOOOOOOOOOOOOOOOOOOOD..",
+      "..DWWOOOOOOOOOOOOOOOOOOD..",
+      ".DOOOOOGGOOOOOOOGGGOOOOD..",
+      ".DOOOOGGGGOOOOOOGGGGOOOOD.",
+      ".DOOOOGGDDOOOOOGDDGGOOOOD.",
+      ".DOOOOGGDDOOOOOODDGGOOOOD.",
+      ".DOOOOGGDDOOOOOODDGOOOOOD.",
+      ".DOOOOOOOOOOOOOOOOOOOOOOD.",
+      ".DOOOOOOOOOOOOOOOOOOOOOOD.",
+      ".DOOOOOOOOOOPPOOOOOOOOOD..",
+      "..DOOOOOOOOOOOOOOOOOOOOD..",
+      "..DOOOOOWWWWWWWWWWOOOOD...",
+      "...DOOOWWWWWWWWWWWWOOD....",
+      "....DDWWWWWWWWWWWWWOD.....",
+      "......DWWWWWWWWWWWWD......",
+      ".......DWWWWWWWWWDD.......",
+      "........DDDDDDDDD........."
     ],
     "columns": [
       [
         {
-          "color": 6,
-          "miners": 30,
+          "color": 9,
+          "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 13,
+          "color": 6,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 6,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 6,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 29,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 25,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 10,
+          "miners": 36,
           "hidden": false,
           "link": 1,
           "lock": 0
@@ -2475,22 +3004,29 @@
       ],
       [
         {
+          "color": 9,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 6,
-          "miners": 11,
+          "miners": 36,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 5,
-          "miners": 10,
-          "hidden": true,
+          "miners": 25,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 24,
+          "miners": 32,
           "hidden": false,
           "link": 1,
           "lock": 0
@@ -2498,41 +3034,32 @@
       ],
       [
         {
-          "color": 2,
-          "miners": 12,
+          "color": 10,
+          "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 12,
+          "color": 10,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 21,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 12,
+          "miners": 36,
           "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 6,
-          "miners": 13,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 11,
-          "hidden": false,
-          "link": -1,
-          "lock": 2
         }
       ]
     ],
@@ -2549,42 +3076,73 @@
     "name": "Apple",
     "slots": 6,
     "picture": [
-      "...............",
-      ".......G.GG....",
-      ".......GGGGGG..",
-      ".....RRRRGG....",
-      "...RRRRRRRRR...",
-      "..RRORRRRRRRR..",
-      ".RROOORRRRRRRR.",
-      ".RROOORRRRRRRR.",
-      ".RRRORRRRRRRRR.",
-      "RRRRRRRRRRRRRRR",
-      ".RRRRRRRRRRRRR.",
-      ".RRRRRRRRRRRRR.",
-      ".RRRRRRRRRRRRR.",
-      "..RRRRRRRRRRR..",
-      "...RRRRRRRRR...",
-      ".....RRRRR....."
+      "........................",
+      "...........DDDDDDDD.....",
+      "..........DHHGGGGGGD....",
+      "..........DHGGGGGGGGD...",
+      "........DDDHGGGGGGGGD...",
+      "......DDRRRHHGGGGGGD....",
+      ".....DRRRRRHHRRRRRD.....",
+      "....DRRRRRRHHRRRRRRD....",
+      "...DRROORRRRRRRRRRRRD...",
+      "..DRROOOORRRRRRRRRRRRD..",
+      ".DRRROOOORRRRRRRRRRRRRD.",
+      ".DRRROOOORRRRRRRRRRRRRD.",
+      "DRRRROOOORRRRRRRRRRRRRRD",
+      "DRRRRROOORRRRRRRRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRD",
+      ".DRRRRRRRRRRRRRRRRRRRRD.",
+      ".DRRRRRRRRRRRRRRRRRRRRD.",
+      "..DRRRRRRRRRRRRRRRRRRD..",
+      "...DRRRRRRRRRRRRRRRRD...",
+      "....DRRRRRRRRRRRRRRD....",
+      ".....DDRRRRRRRRRRDD.....",
+      ".......DDDDDDDDDD......."
     ],
     "columns": [
       [
         {
           "color": 0,
-          "miners": 17,
+          "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 17,
+          "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 9,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2592,15 +3150,29 @@
       ],
       [
         {
-          "color": 3,
-          "miners": 11,
+          "color": 0,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 21,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2615,22 +3187,36 @@
       ],
       [
         {
-          "color": 0,
-          "miners": 21,
+          "color": 8,
+          "miners": 10,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 13,
-          "hidden": true,
+          "miners": 34,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 13,
+          "miners": 27,
           "hidden": true,
           "link": -1,
           "lock": 0
@@ -2638,16 +3224,37 @@
       ],
       [
         {
-          "color": 6,
-          "miners": 8,
+          "color": 0,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 8,
+          "miners": 32,
           "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 18,
+          "hidden": true,
           "link": -1,
           "lock": 0
         }
@@ -2665,76 +3272,115 @@
   },
   {
     "name": "Penguin",
-    "slots": 5,
+    "slots": 4,
     "picture": [
-      "......NN......",
-      "....NNNNNN....",
-      "...NNNNNNNN...",
-      "...NLLNNLLN...",
-      "...NLLNNLLN...",
-      "..NNNNNNNNNN..",
-      ".NNNNNOONNNNN.",
-      ".NNLLLNNLLLNN.",
-      ".NNLLLLLLLLNN.",
-      ".NNLLLLLLLLNN.",
-      ".NNLLLLLLLLNN.",
-      ".NNLLLLLLLLNN.",
-      ".NNLLLLLLLLNN.",
-      ".NNLLLLLLLLNN.",
-      "..NLLLLLLLLN..",
-      "...NLLLLLLN...",
-      "....NLLLLN....",
-      "....OONNOO...."
+      "......................",
+      ".......DDDDDDDD.......",
+      "......DDDDDDDDDD......",
+      ".....DDDDDDDDDDDD.....",
+      ".....DDDDDDDDDDDDD....",
+      "....DDDWWWDDDWWDDD....",
+      "....DDDWWWDDWWWWDD....",
+      "....DDDWWDDDDWWDDD....",
+      "...DDDDDDDDDDDDDDDD...",
+      "...DDDDDDDDDDDDDDDDD..",
+      "..DDDDDDDDOOODDDDDDD..",
+      "..DDDDWWDDDODDWWWDDD..",
+      "..DDDWWWWWWWWWWWWDDDD.",
+      ".DDDDWWWWWWWWWWWWWDDD.",
+      ".DDDDWWWWWWWWWWWWWDDD.",
+      ".DDDWWWWWWWWWWWWWWDDD.",
+      ".DDDWWWWWWWWWWWWWWDDD.",
+      ".DDDWWWWWWWWWWWWWWDDD.",
+      ".DDDWWWWWWWWWWWWWWDDD.",
+      "..DDWWWWWWWWWWWWWWDDD.",
+      "..DDWWWWWWWWWWWWWWDD..",
+      "..DDDWWWWWWWWWWWWWDD..",
+      "...DDWWWWWWWWWWWWDDD..",
+      "...DDDWWWWWWWWWWWDD...",
+      "....DDWWWWWWWWWWDD....",
+      ".....DDWWWWWWWWDD.....",
+      "......DDDWWWWWDD......",
+      "......OOOODDDOOO......",
+      "......OOOO...OOO......"
     ],
     "columns": [
       [
         {
-          "color": 2,
-          "miners": 12,
+          "color": 10,
+          "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 18,
+          "color": 10,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 12,
+          "color": 9,
+          "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 20,
+          "color": 10,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 11,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 20,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 2,
-          "miners": 9,
+          "color": 10,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 6,
+          "miners": 18,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 8,
+          "color": 9,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -2742,53 +3388,80 @@
       ],
       [
         {
-          "color": 2,
-          "miners": 15,
+          "color": 10,
+          "miners": 33,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 14,
+          "color": 10,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 17,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 9,
+          "miners": 18,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
-          "color": 2,
-          "miners": 21,
+          "color": 9,
+          "miners": 35,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 8,
+          "color": 9,
+          "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 15,
-          "hidden": true,
+          "color": 9,
+          "miners": 20,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ]
     ],
     "slotLocks": [
-      0,
       0,
       0,
       0,
@@ -2800,32 +3473,60 @@
     "name": "Car",
     "slots": 6,
     "picture": [
-      "....................",
-      ".....RRRRRRRRR......",
-      "....RRLLLRLLLLR.....",
-      "...RRLLLLRLLLLRR....",
-      "..RRLLLLLRLLLLLRR...",
-      "RRRRRRRRRRRRRRRRRRRR",
-      "RRRRRRRRRRRRRRRRRRRR",
-      "RRRNNNNRRRRRRNNNNRRR",
-      "RRRNNNNRRRRRRNNNNRRR",
-      "..NNNNNN....NNNNNN..",
-      "...NNNN......NNNN...",
-      "...NNNN......NNNN..."
+      "................................",
+      ".......DDDDDDDDDDDDDDDD.........",
+      "......DRRRRRRRRRRRRRRRRD........",
+      "......DRRLLLLLRRLLLLLLRRD.......",
+      ".....DRRRLLLLLRRLLLLLLRRRD......",
+      "....DRRRLLLLLLRRLLLLLLLRRD......",
+      "...DRRRLLLLLLLRRLLLLLLLLRRD.....",
+      "DDDDRRRLLLLLLLRRLLLLLLLLRRRDDDDD",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+      "RRRRRRDDDDRRRRRRRRRRRRDDDDRRRRRR",
+      "RRRRRDDDDDDRRRRRRRRRRDDDDDDRRRRR",
+      "RRRRDDDDDDDDRRRRRRRRDDDDDDDDRRRR",
+      "DDDDDDDWWDDDDDDDDDDDDDDWWDDDDDDD",
+      "...DDDWWWWDDD......DDDWWWWDDD...",
+      "...DDDDWWDDDD......DDDDWWDDDD...",
+      "....DDDDDDDD........DDDDDDDD....",
+      ".....DDDDDD..........DDDDDD....."
     ],
     "columns": [
       [
         {
-          "color": 0,
+          "color": 9,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 14,
+          "color": 9,
+          "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 16,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -2833,47 +3534,103 @@
       [
         {
           "color": 0,
-          "miners": 18,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 38,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 9,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 18,
+          "miners": 17,
           "hidden": false,
           "link": -1,
-          "lock": 4
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 35,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
         {
           "color": 2,
-          "miners": 25,
+          "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 30,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 0,
-          "miners": 10,
+          "color": 9,
+          "miners": 29,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 28,
-          "hidden": true,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -2893,57 +3650,139 @@
     "name": "Butterfly",
     "slots": 5,
     "picture": [
-      "....NN..G..G..NN....",
-      "..NNNNNNG..GNNNNNN..",
-      ".NNNNNNNNGGNNNNNNNN.",
-      "NNNYYPPNNGGNNPPYYNNN",
-      "NNNYYPPNNGGNNPPYYNNN",
-      "NNNPPPPNNGGNNPPPPNNN",
-      "NNNPPPPNNGGNNPPPPNNN",
-      ".NNNNNNNNGGNNNNNNNN.",
-      "..NBBBBB.GG.BBBBBN..",
-      "..BBBBBBBGGBBBBBBB..",
-      "..BBLLLBBGGBBLLLBB..",
-      ".BBBLLLBBGGBBLLLBBB.",
-      "..BBLLLBBGGBBLLLBB..",
-      "..BBBBBBBGGBBBBBBB..",
-      "...BBBBB.GG.BBBBB...",
-      ".........GG........."
+      ".............D....D.............",
+      "....NNNNNNNN.D....D.NNNNNNNN....",
+      "...NNNNNNNNNND....DNNNNNNNNNN...",
+      "..NNNNNNNNNNNNDDDDNNNNNNNNNNNN..",
+      ".NNNNNNNNNNNNNDDDDNNNNNNNNNNNNN.",
+      ".NNNNYYYPPPNNNDDDDNNNPPPYYYNNNN.",
+      "NNNNNYYYPPPNNNDDDDNNNPPPYYYNNNNN",
+      "NNNNPYYPPPPPNNDDDDNNPPPPPYYPNNNN",
+      "NNNNPPPPPPPPNNDDDDNNPPPPPPPPNNNN",
+      "NNNNNPPPPPPNNNDDDDNNNPPPPPPNNNNN",
+      ".NNNNPPPPPPNNNDDDDNNNPPPPPPNNNN.",
+      ".NNNNNNNNNNNNNDDDDNNNNNNNNNNNNN.",
+      "..NNNNNBBBNNNNDDDDNNNNBBBNNNNN..",
+      "...NNBBBBBBBB.DDDD.BBBBBBBBNN...",
+      "....BBBBBBBBBBDDDDBBBBBBBBBB....",
+      "...BBBBBBBBBBBDDDDBBBBBBBBBBB...",
+      "...BBBBLLLLBBBDDDDBBBLLLLBBBB...",
+      "..BBBBLLLLLBBBDDDDBBBLLLLLBBBB..",
+      "..BBBBLLLLLLBBDDDDBBLLLLLLBBBB..",
+      "...BBBLLLLLBBBDDDDBBBLLLLLBBB...",
+      "...BBBBLLLBBBBDDDDBBBBLLLBBBB...",
+      "...BBBBBBBBBBBDDDDBBBBBBBBBBB...",
+      "....BBBBBBBBBBDDDDBBBBBBBBBB....",
+      ".....BBBBBBB..DDDD..BBBBBBB.....",
+      "..............DDDD..............",
+      "..............DDDD.............."
     ],
     "columns": [
       [
         {
           "color": 1,
-          "miners": 18,
+          "miners": 36,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 32,
-          "hidden": true,
+          "color": 9,
+          "miners": 31,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 8,
+          "color": 7,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 9,
+          "miners": 33,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
+          "color": 1,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 7,
-          "miners": 22,
-          "hidden": true,
+          "miners": 15,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
+          "color": 4,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 9,
+          "miners": 21,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
           "color": 1,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 18,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 7,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -2951,63 +3790,82 @@
         },
         {
           "color": 1,
-          "miners": 23,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 18,
-          "hidden": false,
-          "link": 2,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 1,
-          "miners": 17,
+          "miners": 29,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 17,
+          "color": 1,
+          "miners": 33,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
           "color": 7,
-          "miners": 10,
+          "miners": 15,
           "hidden": true,
           "link": -1,
           "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 13,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
         {
           "color": 7,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 28,
+          "color": 1,
+          "miners": 22,
           "hidden": false,
-          "link": -1,
-          "lock": 4
+          "link": 1,
+          "lock": 0
         },
         {
-          "color": 5,
-          "miners": 24,
+          "color": 7,
+          "miners": 19,
           "hidden": false,
           "link": -1,
-          "lock": 2
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ]
     ],
@@ -3022,30 +3880,54 @@
   },
   {
     "name": "Cherries",
-    "slots": 6,
+    "slots": 5,
     "picture": [
-      "................",
-      "........YYYYYY..",
-      ".......GYYYYYY..",
-      ".......G.G......",
-      "......G..G......",
-      "......G...G.....",
-      ".....G....G.....",
-      ".....G....G.....",
-      "....R......RR...",
-      "..RRRRR..RRRRRR.",
-      ".RRRRRRR.RRRRRR.",
-      ".RRRRRRRRRRRRRRR",
-      ".RRRRRRRRRRRRRRR",
-      ".RRRRRRR.RRRRRR.",
-      "..RRRRR..RRRRRR.",
-      "....R......RR..."
+      "...............DDDDD......",
+      "............DDDYYYYYDD....",
+      "...........DGYYYYYYYYYD...",
+      "...........DGYYYYYYYYYD...",
+      "..........DGGDYYYYYYYD....",
+      "..........DGGDGGDDDDD.....",
+      ".........DGGD.DGD.........",
+      ".........DGGD.DGGD........",
+      ".........DGD..DGGD........",
+      "........DGGD...DGGD.......",
+      "........DGD....DGGD.......",
+      ".......DGGD.....DGD.......",
+      "......DDGD......DGGD......",
+      "....DDRRGDD.....DGRRDDD...",
+      "...DRRRRRRRD...DRRRRRRRD..",
+      "..DRRRRRRRRRD.DRRRRRRRRRD.",
+      ".DRRRWRRRRRRDDRRWWRRRRRRD.",
+      ".DRRRWRRRRRRRDRRWWRRRRRRRD",
+      "DRRRRWRRRRRRRRRRWWRRRRRRRD",
+      "DRRRRRRRRRRRRRRRRRRRRRRRRD",
+      ".DRRRRRRRRRRRDRRRRRRRRRRRD",
+      ".DRRRRRRRRRRDDRRRRRRRRRRD.",
+      ".DRRRRRRRRRRDDRRRRRRRRRRD.",
+      "..DRRRRRRRRD..DRRRRRRRRD..",
+      "...DDRRRRDD....DDRRRRDD...",
+      ".....DDDD........DDDD....."
     ],
     "columns": [
       [
         {
-          "color": 0,
-          "miners": 11,
+          "color": 4,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 9,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3053,44 +3935,26 @@
         {
           "color": 0,
           "miners": 9,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 9,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 4,
-          "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 6,
-          "hidden": true,
+          "color": 0,
+          "miners": 16,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 14,
-          "hidden": true,
+          "color": 9,
+          "miners": 7,
+          "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
-          "color": 0,
+          "color": 9,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -3098,14 +3962,7 @@
         },
         {
           "color": 0,
-          "miners": 14,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 6,
+          "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3113,7 +3970,49 @@
       ],
       [
         {
-          "color": 3,
+          "color": 0,
+          "miners": 10,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 9,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 10,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -3121,15 +4020,116 @@
         },
         {
           "color": 0,
-          "miners": 8,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 0,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 9,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 18,
           "hidden": false,
           "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 7,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 10,
+          "miners": 9,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 7,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 7,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 7,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 15,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
           "lock": 0
         }
       ]
     ],
     "slotLocks": [
-      0,
       0,
       0,
       0,
@@ -3142,46 +4142,89 @@
     "name": "Frog",
     "slots": 5,
     "picture": [
-      "....G........G....",
-      "..GGGGG....GGGGG..",
-      "..GLLLG....GLLLG..",
-      ".GGLLLGG..GGLLLGG.",
-      "..GLLLGGGGGGLLLG..",
-      "..GGGGGGGGGGGGGG..",
-      "..PPGGGGGGGGGGPP..",
-      ".GPPGGGGGGGGGGPPG.",
-      ".GGGGGGGGGGGGGGGG.",
-      ".GGGGRRRRRRRRGGGG.",
-      ".GGGGGYYYYYYGGGGG.",
-      "..GGYYYYYYYYYYGG..",
-      "...GYYYYYYYYYYG...",
-      ".....GYYYYYYG....."
+      ".....DDDDD.........DDDDD.....",
+      "....DGGGGGD.......DGGGGGD....",
+      "...DGGGGGGGD.....DGGGGGGGD...",
+      "..DGGWWWWGGGD...DGGGWWWWGGD..",
+      "..DGGWDDWWGGD...DGGWWDDWGGD..",
+      ".DGGWWDDDWGGDDDDDGGWDDDWGGD..",
+      ".DGGWWDDWWGGGGGGGGGWDDDWGGD..",
+      "..DGGWWWWGGGGGGGGGGWWWWWGGD..",
+      "..DGGGGGGGGGGGGGGGGGGGGGGD...",
+      "...DGGGGGGGGGGGGGGGGGGGGGD...",
+      "..DGPPGGGGGGGGGGGGGGGGGPPGD..",
+      ".DGGPPGGGGGGGGGGGGGGGGGPPGGD.",
+      "DGGGGGGGGGGGGGGGGGGGGGGGGGGGD",
+      "DGGGGGGGGGGGGGGGGGGGGGGGGGGGD",
+      "DGGGGGGGRRRRRRRRRRRRRGGGGGGGD",
+      "DGGGGGGGRRRRRRRRRRRRRGGGGGGGD",
+      "DGGGGGGGGGGGYYYYYGGGGGGGGGGGD",
+      ".DGGGGGGYYYYYYYYYYYYYGGGGGGD.",
+      "..DGGGGYYYYYYYYYYYYYYYGGGGD..",
+      "...DGGYYYYYYYYYYYYYYYYGGGD...",
+      "....DDGYYYYYYYYYYYYYYYGDD....",
+      "......DDGGYYYYYYYYYGGDD......"
     ],
     "columns": [
       [
         {
-          "color": 4,
-          "miners": 21,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 18,
+          "color": 3,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 3,
-          "miners": 26,
+          "miners": 30,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
+        {
+          "color": 9,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 38,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 5,
           "miners": 8,
@@ -3191,43 +4234,11 @@
         },
         {
           "color": 3,
-          "miners": 31,
+          "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
-        {
-          "color": 0,
-          "miners": 8,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 3,
-          "miners": 13,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 18,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 10,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
         {
           "color": 3,
           "miners": 12,
@@ -3236,8 +4247,82 @@
           "lock": 0
         },
         {
+          "color": 0,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
           "color": 4,
-          "miners": 11,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 3,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3252,8 +4337,8 @@
       0
     ],
     "blocker": {
-      "first": 1,
-      "second": 2,
+      "first": 2,
+      "second": 3,
       "count": 3
     }
   },
@@ -3261,94 +4346,45 @@
     "name": "Umbrella",
     "slots": 5,
     "picture": [
-      "LLLLLLLLLLLLLLLLLL",
-      "LLLLLLRRRYYYLLLLLL",
-      "LLLLYYRRRYYYRRLLLL",
-      "LLLYYYRRRYYYRRRLLL",
-      "LLRYYYRRRYYYRRRYLL",
-      "LRRYYYRRRYYYRRRYYL",
-      "LRRYYYRRRYYYRRRYYL",
-      "LRRYYYRRRYYYRRRYYL",
-      "RRRYYYRRRYYYRRRYYY",
-      "LLLLLLLLOOLLLLLLLL",
-      "LLLLLLLLOOLBBLLLLL",
-      "LLLLLLLLOOLBBLLLLL",
-      "LLBBLLLLOOLLLLLLLL",
-      "LLBBLLLLOOLLLBBLLL",
-      "LLLLLLLLOOLLLBBLLL",
-      "LLLLLOOLOOLLLLLLLL",
-      "LLLLLOOOLLLLLLLLLL",
-      "LLLLLLLLLLLLLLLLLL"
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLWRRRRWWWWWLLLLLLLLLL",
+      "LLLLLLLWWWRRRRWWWWWRRRLLLLLLL",
+      "LLLLLLWWWWRRRRWWWWWRRRRLLLLLL",
+      "LLLLLWWWWWRRRRWWWWWRRRRRLLLLL",
+      "LLLLRWWWWWRRRRWWWWWRRRRRWLLLL",
+      "LLLRRWWWWWRRRRWWWWWRRRRRWWLLL",
+      "LLRRRWWWWWRRRRWWWWWRRRRRWWWLL",
+      "LLRRRWWWWWRRRRWWWWWRRRRRWWWLL",
+      "LRRRRWWWWWRRRRWWWWWRRRRRWWWWL",
+      "LRRRRWWWWWRRRRWWWWWRRRRRWWWWL",
+      "LRRRRWWWWWRRRRWWWWWRRRRRWWWWL",
+      "LRRRRWWWWWRRRRWWWWWRRRRRWWWWL",
+      "LLLLLLLLLLLLLHHHLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLHHHLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLHHHLLBBLLLLLLLLL",
+      "LLLLLLLLLLLLLHHHLLBBLLLLLLLLL",
+      "LLLLLLLLLLLLLHHHLLBBLLLLLLLLL",
+      "LLLBBBLLLLLLLHHHLLLLLLLLLLLLL",
+      "LLLBBBLLLLLLLHHHLLLLLLBLLLLLL",
+      "LLLBBBLLLLLLLHHHLLLLLBBBLLLLL",
+      "LLLLBBLLLLLLLHHHLLLLLBBBLLLLL",
+      "LLLLLLLLLLLLLHHHLLLLLBBBLLLLL",
+      "LLLLLLLLHHHLLHHHLLLLLLBLLLLLL",
+      "LLLLLLLLHHHLLHHHLLLLLLLLLLLLL",
+      "LLLLLLLLHHHHHLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
           "color": 2,
-          "miners": 11,
+          "miners": 39,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
-        {
-          "color": 4,
-          "miners": 20,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 12,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 6,
-          "miners": 19,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 16,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 2,
-          "miners": 12,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 12,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 12,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 26,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
         {
           "color": 2,
           "miners": 15,
@@ -3357,22 +4393,50 @@
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 18,
+          "color": 10,
+          "miners": 39,
           "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 33,
-          "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 10,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3381,28 +4445,172 @@
       [
         {
           "color": 2,
-          "miners": 35,
+          "miners": 30,
           "hidden": false,
           "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 24,
-          "hidden": false,
-          "link": 1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 19,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 13,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 33,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 30,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 32,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 23,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3417,8 +4625,8 @@
       0
     ],
     "blocker": {
-      "first": 1,
-      "second": 2,
+      "first": 2,
+      "second": 3,
       "count": 3
     }
   },
@@ -3426,125 +4634,40 @@
     "name": "Snowman",
     "slots": 6,
     "picture": [
-      "BBBBBNNNNNNBBBBB",
-      "BLBBBNNNNNNBBBBB",
-      "BBBBBNNNNNNBBBLB",
-      "BBBNNNNNNNNNNBBB",
-      "BBBBBLLLLLLBBBBB",
-      "BBBBLLLLLLLLBBBB",
-      "BBBBLLLLLLLLBBBB",
-      "BBBBLLNLLNLLBBBB",
-      "BBBLLLLLLLLLBBBB",
-      "BBBBLLLLLLLLBLBB",
-      "BBBBRRRRRRRRBBBB",
-      "BBBBLLLLLRRLBBBB",
-      "BBBLLLLLLRRLLBBB",
-      "BBLLLLLLNLLLLLBB",
-      "BBLLLLLLLLLLLLBB",
-      "BLLLLLLLNLLLLLBB",
-      "BBLLLLLLLLLLLLLB",
-      "BBBLLLLLNLLLLBBB",
-      "BBBBLLLLLLLLBBBB",
-      "LLLLLLLLLLLLLLLL"
+      "BBBBBBBBDDDDDDDDDDBBBBBBBB",
+      "BBBBBBBBDDDDDDDDDDBBBBBBBB",
+      "BBWBBBBBDDDDDDDDDDBBBBBBBB",
+      "BBBBBBBBDDDDDDDDDDBBBBWWBB",
+      "BBBBBBBBDDDDDDDDDDBBBBWWBB",
+      "BBBBBDDDDDDDDDDDDDDDDBBBBB",
+      "BBBBBBBBBBWWWWWWBBBBBBBBBB",
+      "BBBBBBBBWWWWWWWWWWBBBBBBBB",
+      "BBBBBBBWWWWWWWWWWWWBBBBBBB",
+      "BBBBBBWWWWWWWWWWWWWBBBBBBB",
+      "BBBBBBWWWWWWWWWWWWWWBBBBBB",
+      "BBBBBBWWWWDWWWDDWWWWBBBBBB",
+      "BBBBBBWWWWDWWWDDWWWWBBBBBB",
+      "BBBBBWWWWWWWWWWWWWWWBBBBBB",
+      "BBBBBBWWWWWWWWWWWWWBBWBBBB",
+      "BBBBBBBWWWWWWWWWWWWBBWBBBB",
+      "BBBBBBRRRRRRRRRRRRRBBBBBBB",
+      "BBBBBBRRRRRRRRRRRRRBBBBBBB",
+      "BBBBBBWWWWWWWWRRRRWWBBBBBB",
+      "BBBBBWWWWWWWWWRRRRWWWBBBBB",
+      "BBBBWWWWWWWWWWRRRRWWWBBBBB",
+      "BBBBWWWWWWWWWDWWWWWWWWBBBB",
+      "BBBWWWWWWWWWWWWWWWWWWWBBBB",
+      "BBBWWWWWWWWWWWWWWWWWWWBBBB",
+      "BBWWWWWWWWWWWDWWWWWWWWBBBB",
+      "BBWWWWWWWWWWWDWWWWWWWWBBBB",
+      "BBBBWWWWWWWWWWWWWWWWWWWWBB",
+      "BBBBWWWWWWWWWDWWWWWWWBBBBB",
+      "BBBBBWWWWWWWWDWWWWWWWBBBBB",
+      "BBBBBBWWWWWWWWWWWWWWBBBBBB",
+      "WWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "WWWWWWWWWWWWWWWWWWWWWWWWWW"
     ],
     "columns": [
-      [
-        {
-          "color": 7,
-          "miners": 22,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 10,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 31,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 33,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 11,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 1,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 33,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 15,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 21,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 1,
-          "miners": 13,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 30,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 12,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 11,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
       [
         {
           "color": 1,
@@ -3554,21 +4677,244 @@
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 12,
+          "color": 10,
+          "miners": 20,
           "hidden": false,
           "link": -1,
-          "lock": 4
+          "lock": 2
         },
         {
-          "color": 2,
+          "color": 1,
+          "miners": 13,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 15,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 0,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 40,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 1,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 1,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -3585,8 +4931,8 @@
       4
     ],
     "blocker": {
-      "first": 1,
-      "second": 2,
+      "first": 2,
+      "second": 3,
       "count": 2
     }
   },
@@ -3594,69 +4940,44 @@
     "name": "Parrot",
     "slots": 5,
     "picture": [
-      "LLLLLLLLLLLLLLLLLL",
-      "LLLLLLLRRRRLLLLLLL",
-      "LLLLLLRRRRRRLLLLLL",
-      "LLLLLRRRRRRRYLLLLL",
-      "LLLLLRRRRRRRYYYLLL",
-      "LLLLLRRRRRRRYYLLLL",
-      "LLLLLBBBRRRRYLLLLL",
-      "LLLLLBBBRRRORLLLLL",
-      "LLLLBBBBBROOOLLLLL",
-      "LLLLBBGBBROOORLLLL",
-      "LLLLBGGGBROOORLLLL",
-      "LLLLBGGGBROOOLLLLL",
-      "LLLLBGGGBRRORLLLLL",
-      "LLLLLGGGRRRRRLLLLL",
-      "LLLLLGGGRRRRRLLLLL",
-      "LLLLLLGYYYYRLLLLLL",
-      "NNNNNNNYYYYNNNNNNN",
-      "LLLLLLLYYYLLLLLLLL",
-      "LLLLLLLLYYLLLLLLLL",
-      "LLLLLLLLYYLLLLLLLL"
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLRRRLLLLLLLLLLLLL",
+      "LLLLLLLLLLLRRRRRRRLLLLLLLLLLL",
+      "LLLLLLLLLLRRRRRRRRRLLLLLLLLLL",
+      "LLLLLLLLLRRRRRWWRRRRLLLLLLLLL",
+      "LLLLLLLLLRRRRRDDWRYYLLLLLLLLL",
+      "LLLLLLLLLRRRRRWWRRRYYYLLLLLLL",
+      "LLLLLLLLLRRRRRRRRRRYYYYYLLLLL",
+      "LLLLLLLLLRRRRRRRRRRYYYYLLLLLL",
+      "LLLLLLLLRRBRRRRRRRRYYYLLLLLLL",
+      "LLLLLLLLBBBBBRRRRRRYYLLLLLLLL",
+      "LLLLLLLLBBBBBRRRRROYRLLLLLLLL",
+      "LLLLLLLBBBBBBBRRROOORLLLLLLLL",
+      "LLLLLLLBBBBBBBRROOOORRLLLLLLL",
+      "LLLLLLBBBBBBBBRROOOOORLLLLLLL",
+      "LLLLLLBBBGGBBBRROOOOORLLLLLLL",
+      "LLLLLLBBGGGGBBBROOOOORLLLLLLL",
+      "LLLLLLBBGGGGGBBROOOOORLLLLLLL",
+      "LLLLLLBBGGGGGBRROOOORRLLLLLLL",
+      "LLLLLLLBGGGGGBRRROOORLLLLLLLL",
+      "LLLLLLLBGGGGGBRRRRORRLLLLLLLL",
+      "LLLLLLLBGGGGGBRRRRRRRLLLLLLLL",
+      "LLLLLLLLGGGGGRRRRRRRLLLLLLLLL",
+      "LLLLLLLLGGGGRRRRRRRRLLLLLLLLL",
+      "LLLLLLLLLGGYYYYYYRRLLLLLLLLLL",
+      "LLLLLLLLLLLYYYYYYRLLLLLLLLLLL",
+      "HHHHHHHHHHHHYDYYDDHHHHHHHHHHH",
+      "LLLLLLLLLLLLYYYYYLLLLLLLLLLLL",
+      "LLLLLLLLLLLLYYYYYLLLLLLLLLLLL",
+      "LLLLLLLLLLLLYYYYLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLYYYYLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLYYYLLLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
-          "color": 7,
-          "miners": 14,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 13,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 38,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
           "color": 2,
           "miners": 14,
-          "hidden": false,
-          "link": -1,
-          "lock": 4
-        },
-        {
-          "color": 0,
-          "miners": 25,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 2,
-          "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3665,74 +4986,114 @@
           "color": 2,
           "miners": 19,
           "hidden": false,
-          "link": 2,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 17,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 2
-        },
-        {
-          "color": 6,
-          "miners": 14,
-          "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 2,
-          "miners": 21,
+          "miners": 36,
           "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 26,
+          "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 22,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 34,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 17,
+          "miners": 27,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 39,
-          "hidden": true,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 26,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 1,
-          "miners": 11,
+          "color": 10,
+          "miners": 5,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 24,
+          "miners": 29,
           "hidden": false,
           "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 9,
+          "miners": 5,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 2,
+          "miners": 29,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 29,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
           "lock": 0
         },
         {
@@ -3743,9 +5104,160 @@
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 21,
+          "color": 3,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 14,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 0,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 16,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 16,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -3759,8 +5271,8 @@
       3
     ],
     "blocker": {
-      "first": 0,
-      "second": 1,
+      "first": 2,
+      "second": 3,
       "count": 2
     }
   },
@@ -3768,67 +5280,86 @@
     "name": "Cactus",
     "slots": 5,
     "picture": [
-      "......GGGG......",
-      "......GGGG......",
-      "......GGGG......",
-      "......GGGG..GG..",
-      "..GG..GGGG..GG..",
-      "..GG..GGGG..GG..",
-      "..GG..GGGG..GG..",
-      "..GG..GGGG..GG..",
-      "..GG..GGGGGGGG..",
-      "..GGGGGGGGGGGG..",
-      "..GGGGGGGG......",
-      "......GGGG......",
-      "......GGGG......",
-      "...OOOOOOOOOO...",
-      "...OOOOOOOOOO...",
-      "....RRRRRRRR....",
-      "....RRRRRRR.....",
-      ".....RRRRRR....."
+      "...........DPPPPD...........",
+      "..........DGPPPPGD..........",
+      ".........DGGGPPGGD..........",
+      ".........DGGGGGGGD..........",
+      ".........DGGGGGGGD....DD....",
+      ".........DGGYYGGGD...DGGD...",
+      "....DD...DGGYYGGGD..DGGGD...",
+      "...DGGD..DGGGGGGGD..DGGGD...",
+      "...DGGGD.DGGGGGGGD..DGGGD...",
+      "..DGGGGD.DGGGGGGGD..DGGGD...",
+      "..DGGGGD.DGGGGGGGD..DGGGD...",
+      "..DGGGGD.DGGGGYYGD..DGGGD...",
+      "..DGGGGD.DGGGGGGGD..DGGGD...",
+      "..DGGGGD.DGGGGGGGDDDDGGGD...",
+      "..DGGGGD.DGGGGGGGGGGGGGGD...",
+      "..DGGGGDDDGGGGGGGGGGGGGGD...",
+      "..DGGGGGGGGGYYGGGGGGGGGGD...",
+      "..DGGGGGGGGGYYGGGDDDDDDD....",
+      "..DGGGGGGGGGGGGGGD..........",
+      "...DDDDDDDGGGGYYGD..........",
+      ".........DGGGGYYGD..........",
+      ".........DGGGGGGGD..........",
+      ".....DDDDDGGGGGGGDDDDDD.....",
+      "....DOOOOOOOOOOOOOOOOOOD....",
+      "....DOOOOOOOOOOOOOOOOOOD....",
+      "....DOOOOOOOOOOOOOOOOOOD....",
+      ".....DDHHHHHHHHHHHHHHDD.....",
+      "......DHHHHHHHHHHHHHHD......",
+      ".......DHHHHHHHHHHHHD.......",
+      ".......DHHHHHHHHHHHHD.......",
+      ".......DHHHHHHHHHHHHD.......",
+      "........DDDDDDDDDDDD........"
     ],
     "columns": [
       [
         {
           "color": 3,
-          "miners": 17,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 12,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 2
         },
         {
-          "color": 6,
-          "miners": 8,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 3,
-          "miners": 13,
+          "color": 9,
+          "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 13,
-          "hidden": true,
+          "color": 8,
+          "miners": 24,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 8,
+          "color": 3,
+          "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3836,28 +5367,40 @@
       ],
       [
         {
-          "color": 3,
-          "miners": 9,
+          "color": 9,
+          "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 11,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 14,
+          "color": 5,
+          "miners": 10,
           "hidden": true,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
+        {
+          "color": 9,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 3,
           "miners": 10,
@@ -3867,9 +5410,111 @@
         },
         {
           "color": 3,
+          "miners": 22,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 3,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
           "miners": 14,
           "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 10,
+          "hidden": false,
           "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 19,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 6,
+          "miners": 11,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 11,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
           "lock": 0
         }
       ]
@@ -3887,37 +5532,34 @@
     "name": "Crown",
     "slots": 6,
     "picture": [
-      "NNNNNNNNNLLNNNNNNNNN",
-      "NNNNNNNNNLLNNNNNNNNN",
-      "NNNNNNNNNYYNNNNNNNNN",
-      "LLNNNNNNNYYNNNNNNNLL",
-      "LLNNNNNNYYYYNNNNNNLL",
-      "NYNNNNNYYRRYYNNNNNYN",
-      "NYYNNNNYRRRRYNNNNYYN",
-      "NYYYNNYYRRRRYYNNYYYN",
-      "NNYYBBYYYRRYYYBBYYNN",
-      "NNYYBBYYYYYYYYBBYYNN",
-      "NNYYYYYYYYYYYYYYYYNN",
-      "NNOOOOOOOOOOOOOOOONN",
-      "NNOROOROOROOROOROONN",
-      "NNNNNNNNNNNNNNNNNNNN"
+      "NNNNNNNNNNNNNNNNWWWNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNNNNWWWNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNNNNWWWNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNNNNNWNNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNNNNYYYNNNNNNNNNNNNNNNN",
+      "NWWNNNNNNNNNNNNYYYYYNNNNNNNNNNNNWWN",
+      "WWWNNNNNNNNNNNNYYYYYNNNNNNNNNNNNWWW",
+      "WWWNNNNNNNNNNNYYYYYYYNNNNNNNNNNNWWW",
+      "NWWNNNNNNNNNNNYYYYYYYNNNNNNNNNNNWWN",
+      "NNYYNNNNNNNNNYYYYRYYYYNNNNNNNNNYYNN",
+      "NNYYYNNNNNNNNYYRRRRRYYNNNNNNNNYYYNN",
+      "NNYYYYNNNNNNYYYRRRRRYYYNNNNNNYYYYNN",
+      "NNYYYYYNNNNYYYYRRRRRYYYYNNNNYYYYYNN",
+      "NNNYYYYYNNNYYYYRRRRRYYYYNNNYYYYYNNN",
+      "NNNYYYYBBBYYYYYYRRRYYYYYYBBBYYYYNNN",
+      "NNNYYYYBBBBYYYYYYYYYYYYYBBBBYYYYNNN",
+      "NNNYYYYBBBBYYYYYYYYYYYYYBBBBYYYYNNN",
+      "NNNYYYYYBBYYYYYYYYYYYYYYYBBYYYYYNNN",
+      "NNNYYYYYYYYYYYYYYYYYYYYYYYYYYYYYNNN",
+      "NNNOOOOOOOOOOOOOOOOOOOOOOOOOOOOYNNN",
+      "NNNOOOOOOOOOOOOOOOOOOOOOOOOOOOOYNNN",
+      "NNNOORROOOOROOOORROOORROOORROOONNNN",
+      "NNNOORROOOOROOOORROOORROOORROOONNNN",
+      "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN"
     ],
     "columns": [
       [
-        {
-          "color": 7,
-          "miners": 11,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 17,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
         {
           "color": 7,
           "miners": 26,
@@ -3926,25 +5568,16 @@
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 27,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
           "color": 7,
-          "miners": 19,
-          "hidden": false,
+          "miners": 37,
+          "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 35,
-          "hidden": true,
+          "color": 6,
+          "miners": 39,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
@@ -3956,31 +5589,43 @@
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 16,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 7,
-          "miners": 30,
-          "hidden": false,
+          "color": 0,
+          "miners": 15,
+          "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 25,
+          "color": 7,
+          "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 1,
-          "miners": 8,
+          "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -3988,23 +5633,195 @@
       ],
       [
         {
-          "color": 2,
-          "miners": 12,
+          "color": 7,
+          "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 7,
-          "miners": 12,
+          "miners": 21,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 27,
-          "hidden": true,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 7,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 10,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 7,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 12,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -4019,8 +5836,8 @@
       3
     ],
     "blocker": {
-      "first": 2,
-      "second": 3,
+      "first": 0,
+      "second": 1,
       "count": 3
     }
   },
@@ -4028,94 +5845,94 @@
     "name": "Turtle",
     "slots": 5,
     "picture": [
-      "....................",
-      "...YY........YY.....",
-      "..YYYYOGGGOGYYYY....",
-      "...YYOGGGOGGGYY.....",
-      "..GGOGGYYYYGOGGG....",
-      "..GOGGYYYYYYGGGOYYY.",
-      "..OGGYYYYYYYYGOYYYYY",
-      "..GGGYYYYYYYYOGYYYYY",
-      "..GGOGYYYYYYOGGGYYY.",
-      "..GOGGGYYYYOGGGO....",
-      "...YYGOGGGOGGYY.....",
-      "..YYYYGGGOGGYYYY....",
-      "...YY........YY.....",
-      "...................."
+      "...................................",
+      ".....DDDD..............DDD.........",
+      "....DYYYYDDDDDDDDDDDD.DYYYD........",
+      "...DYYYYYYHHGGGGGHHGGDYYYYYD.......",
+      "...DYYYYYYHHGGGGGHHGGGYYYYYD.......",
+      "....DYYYYHGGGGGGHGGGGGYYYYYD.......",
+      "....DGYYGHGGGGGGHGGGGGGYYYD........",
+      "...DGGGHHGGGGYYYYYYGGHHGGGGD.......",
+      "...DGGGHHGGYYYYYYYYYYHHGGGGGDDDDD..",
+      "..DGGHHGGGYYYYYYYYYYYYGGGGHHYYYYYD.",
+      "..DHHGGGGYYYYYYYYYYYYYGGHHGYYYYYYYD",
+      ".DYHHGGGGYYYYYYYYYYYYYYGHHGYYYYYDYY",
+      "DYYGGGGGGYYYYYYYYYYYYYYHGGYYYYYYYYY",
+      ".DDGGGGGGYYYYYYYYYYYYYYHGGGYYYYYYYY",
+      "..DGGGGHHYYYYYYYYYYYYYHGGGGYYYYYYYD",
+      "..DGGGGHHGYYYYYYYYYYYHHGGGGGDYYYDD.",
+      "...DGHHGGGGGYYYYYYYYHGGGGGHHDDDD...",
+      "....DGGGGGHHGGGGGHHGGGGGHHGD.......",
+      "....DYYYYGHHGGGGGHHGGGYYYYYD.......",
+      "...DYYYYYYGGGGGGHGGGGGYYYYYD.......",
+      "...DYYYYYYGGGGGGHGGGGGYYYYYD.......",
+      "....DYYYYDDDGGHHGGGDDDYYYYYD.......",
+      ".....DYYD...DDDDDDD...DDYDD........",
+      "......DD................D..........",
+      "..................................."
     ],
     "columns": [
       [
         {
-          "color": 3,
-          "miners": 15,
+          "color": 9,
+          "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 9,
+          "miners": 33,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 17,
+          "miners": 36,
           "hidden": false,
           "link": -1,
-          "lock": 3
-        }
-      ],
-      [
+          "lock": 2
+        },
         {
-          "color": 6,
-          "miners": 19,
+          "color": 9,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 8,
-          "hidden": false,
-          "link": 2,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 19,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 4,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 8,
+          "miners": 22,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 8,
+          "miners": 21,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 23,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 4,
+          "color": 3,
+          "miners": 11,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -4123,17 +5940,126 @@
         },
         {
           "color": 3,
-          "miners": 13,
-          "hidden": true,
+          "miners": 23,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 20,
+          "miners": 32,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 10,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 33,
           "hidden": false,
           "link": -1,
-          "lock": 3
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 16,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 4,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 4,
+          "miners": 12,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 3,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ]
     ],
@@ -4150,53 +6076,168 @@
     "name": "Hot Air Balloon",
     "slots": 6,
     "picture": [
-      "LLLLLLYOOOYYLLLLLL",
-      "LLLLLYYOOOYYRLLLLL",
-      "LLLLRYYOOOYYRRLLLL",
-      "LLLRRYYOOOYYRRYPPL",
-      "LLRRRYYOOOYYRRYYPL",
-      "LLRRRYYOOOYYRRYYLL",
-      "LLRRRYYOOOYYRRYYLL",
-      "LLRRRYYOOOYYRRYYLL",
-      "LLRRRYYOOOYYRRYYLL",
-      "LLRRRYYOOOYYRRYYLL",
-      "LLLRRYYOOOYYRRYLLL",
-      "LLLLRYYOOOYYRRLLLL",
-      "LLLLRRRRRRRRRLLLLL",
-      "LLLLLRRRRRRRLLLLLL",
-      "LPPPPPRRRRRLLLLLLL",
-      "LPPPPPPLNLNLLLLLLL",
-      "LLLLLLLLNLNLLLLLLL",
-      "LLLLLLLNNNNNLLLLLL",
-      "LLLLLLLNNNNNLLLLLL",
-      "LLLLLLLNNNNNLLLLLL"
+      "LLLLLLLLLLLLOOOOOYYLLLLLLLLLLLLL",
+      "LLLLLLLLLLYYOOOOOYYYYRLLLLLLLLLL",
+      "LLLLLLLLRYYYOOOOOYYYYRRLLLLLLLLL",
+      "LLLLLLLRRYYYOOOOOYYYYRRRLLLLLLLL",
+      "LLLLLLRRRYYYOOOOOYYYYRRRYLLLLLLL",
+      "LLLLLLRRRYYYOOOOOYYYYRRRYYWWWLLL",
+      "LLLLLRRRRYYYOOOOOYYYYRRRYYYWWWWL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYWWWWL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYWWLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYYLLLL",
+      "LLLLRRRRRYYYOOOOOYYYYRRRYYYLLLLL",
+      "LLLLLRRRRYYYOOOOOYYYYRRRYYYLLLLL",
+      "LLLLLRRRRYYYOOOOOYYYYRRRYYLLLLLL",
+      "LLLLLLRRRYYYOOOOOYYYYRRRYYLLLLLL",
+      "LLLLLLLRRYYYOOOOOYYYYRRRYLLLLLLL",
+      "LLLLLLLLRRRRRRRRRRRRRRRRLLLLLLLL",
+      "LLLLLLLLLRRRRRRRRRRRRRRLLLLLLLLL",
+      "LLLLLLLLLRRRRRRRRRRRRRLLLLLLLLLL",
+      "LLLLWWWWWWRRRRRRRRRRRLLLLLLLLLLL",
+      "LLWWWWWWWWWRRRRRRRRRLLLLLLLLLLLL",
+      "LLWWWWWWWWWWLLHHLHHLLLLLLLLLLLLL",
+      "LLLWWWWWWWWLLLHHLHHLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLHHLHHLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLHHLHHLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLHHHHHHHHHLLLLLLLLLLL",
+      "LLLLLLLLLLLLHHHHHHHHHLLLLLLLLLLL",
+      "LLLLLLLLLLLLHHHHHHHHHLLLLLLLLLLL",
+      "LLLLLLLLLLLLHHHHHHHHHLLLLLLLLLLL",
+      "LLLLLLLLLLLLHHHHHHHHHLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
-          "color": 7,
-          "miners": 19,
+          "color": 6,
+          "miners": 37,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 19,
+          "color": 2,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 33,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 14,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 20,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 14,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 11,
+          "color": 4,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 17,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 40,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -4212,34 +6253,62 @@
         },
         {
           "color": 2,
-          "miners": 33,
-          "hidden": true,
+          "miners": 35,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
+          "color": 8,
+          "miners": 32,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
           "color": 2,
-          "miners": 18,
+          "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
           "miners": 26,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
-        {
-          "color": 5,
-          "miners": 14,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
         {
           "color": 2,
           "miners": 32,
@@ -4248,54 +6317,122 @@
           "lock": 0
         },
         {
-          "color": 6,
-          "miners": 25,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 0,
-          "miners": 13,
+          "color": 4,
+          "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 12,
+          "color": 0,
+          "miners": 28,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 33,
+          "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 2,
           "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 16,
+          "miners": 21,
           "hidden": false,
-          "link": 1,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 4,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 16,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 0,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -4320,150 +6457,347 @@
     "name": "Robot",
     "slots": 5,
     "picture": [
-      "PPPPPPPPPPPPPPPPPP",
-      "PPPPPPPPGGPPPPPPPP",
-      "PPPPPPPPGGPPPPPPPP",
-      "PPPPNNNNNNNNNNPPPP",
-      "PPGGNNNNNNNNNNGGPP",
-      "PPGGNNLLNNLLNNGGPP",
-      "PPGGNNLLNNLLNNGGPP",
-      "PPPPNNNNNNNNNNPPPP",
-      "PPPPNNGGGGGGNNPPPP",
-      "PPPPNNNNNNNNNNPPPP",
-      "PPPPPPPPPPPPPPPPPP",
-      "NNNBBBBBBBBBBBBNNN",
-      "NNNBBBNNNNNNBBBNNN",
-      "NNPBBBNNNNNNBBBPNN",
-      "NNPBBBNNNNNNBBBPNN",
-      "NNPBBBBBBBBBBBBPNN",
-      "PPPBBBBBBBBBBBBPPP",
-      "PPPPPGGGPPGGGPPPPP",
-      "PPPPPGGGPPGGGPPPPP",
-      "PPPPPGGGPPGGGPPPPP"
+      "PPPPPPPPPPPPPPRRRRPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPRRRRPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPDDDPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPDDDPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPDDDPPPPPPPPPPPPPPP",
+      "PPPPPPPWWWWWWWWWWWWWWWWWPPPPPPPP",
+      "PPPPPPPWWWWWWWWWWWWWWWWWPPPPPPPP",
+      "PPPDDDDWWWWWWWWWWWWWWWWWDDDDPPPP",
+      "PPPDDDDWWWWWWWWWWWWWWWWWDDDDPPPP",
+      "PPPDDDDWWWLLLLWWWLLLLWWWDDDDPPPP",
+      "PPPDDDDWWWLLLLWWWLLLLWWWDDDDPPPP",
+      "PPPDDDDWWWLLLLWWWLLLLWWWDDDDPPPP",
+      "PPPPPPPWWWWWWWWWWWWWWWWWPPPPPPPP",
+      "PPPPPPPWWWWWWWWWWWWWWWWWPPPPPPPP",
+      "PPPPPPPWWWDDDDDDDDDDDWWWPPPPPPPP",
+      "PPPPPPPWWWDDDDDDDDDDDWWWPPPPPPPP",
+      "PPPPPPPWWWWWWWWWWWWWWWWWPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP",
+      "WWWWWBBBBBBBBBBBBBBBBBBBBBWWWWWP",
+      "WWWWWBBBBBBBBBBBBBBBBBBBBBWWWWWP",
+      "WWWWWBBBBBWWWWWWWWWWWBBBBBWWWWWP",
+      "WWWWWBBBBBWWWWWWWWWWWBBBBBWWWWWP",
+      "WWWPPBBBBBWWRRWWWWWWWBBBBBPPWWWP",
+      "WWWPPBBBBBWWRRWWWWWWWBBBBBPPWWWP",
+      "WWWPPBBBBBWWWWWWWWWWWBBBBBPPWWWP",
+      "WWWPPBBBBBBBBBBBBBBBBBBBBBPPWWWP",
+      "WWWPPBBBBBBBBBBBBBBBBBBBBBPPWWWP",
+      "PPPPPBBBBBBBBBBBBBBBBBBBBBPPPPPP",
+      "PPPPPBBBBBBBBBBBBBBBBBBBBBPPPPPP",
+      "PPPPPPPPPDDDDDPPPDDDDDDPPPPPPPPP",
+      "PPPPPPPPPDDDDDPPPDDDDDDPPPPPPPPP",
+      "PPPPPPPPPDDDDDPPPDDDDDDPPPPPPPPP",
+      "PPPPPPPPPDDDDDPPPDDDDDDPPPPPPPPP",
+      "PPPPPPPPPDDDDDPPPDDDDDDPPPPPPPPP"
     ],
     "columns": [
       [
         {
-          "color": 7,
-          "miners": 37,
+          "color": 10,
+          "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 5,
-          "miners": 21,
+          "miners": 29,
           "hidden": false,
           "link": -1,
-          "lock": 0
+          "lock": 2
         },
         {
-          "color": 7,
-          "miners": 37,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 5,
-          "miners": 28,
+          "color": 1,
+          "miners": 34,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 5,
-          "miners": 14,
-          "hidden": true,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 35,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
         {
-          "color": 1,
+          "color": 5,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
           "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 9,
+          "miners": 32,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 2,
-          "miners": 8,
-          "hidden": false,
-          "link": 2,
+          "miners": 24,
+          "hidden": true,
+          "link": -1,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 13,
+          "color": 1,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 12,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 33,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 0,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 30,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
           "color": 5,
-          "miners": 10,
-          "hidden": true,
+          "miners": 21,
+          "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
-          "color": 7,
+          "color": 10,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
           "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
-          "miners": 23,
-          "hidden": false,
-          "link": 2,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 27,
-          "hidden": false,
-          "link": -1,
-          "lock": 4
-        },
-        {
-          "color": 5,
-          "miners": 26,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 5,
-          "miners": 17,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 4
-        },
-        {
           "color": 1,
-          "miners": 32,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 30,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
           "color": 5,
-          "miners": 21,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 28,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 10,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 5,
+          "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -4478,8 +6812,8 @@
       3
     ],
     "blocker": {
-      "first": 2,
-      "second": 3,
+      "first": 0,
+      "second": 1,
       "count": 2
     }
   },
@@ -4487,40 +6821,86 @@
     "name": "Whale",
     "slots": 5,
     "picture": [
-      "LLLYLLLYLLLLLLLLLLLLLL",
-      "LLLLLYLLLLLLLLLLLLLLLL",
-      "LLLLLYLLLLLLLLLLLLLLLL",
-      "LLLLLBBBBBBBBBBLLLLLLB",
-      "LLLBBBBBBBBBBBBBBLLLBB",
-      "LLBBBBBBBBBBBBBBBBLBBB",
-      "LBBBNNBBBBBBBBBBBBBBBB",
-      "LBBBBBBBBBBBBBBBBBBBBB",
-      "LBBBBBBBBBBBBBBBBBBBBB",
-      "LBYYYYYYYYYYYYYYYYBBBL",
-      "LLYYYYYYYYYYYYYYYYLLBB",
-      "LLLYYYYYYYYYYYYYYLLLLB",
-      "LLLLLYYYYYYYYYYLLLLLLL",
-      "NNNNNNNNNNNNNNNNNNNNNN"
+      "LLLLLWWLLLLLWWLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLWWLLLLLWWLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLWLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLWLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLWLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLBBBBBBBBBBBLLLLLLLLLLLLLLBL",
+      "LLLLLLLLBBBBBBBBBBBBBBBBBBBLLLLLLLLLBBL",
+      "LLLLLLBBBBBBBBBBBBBBBBBBBBBBBLLLLLLBBBL",
+      "LLLLBBBBBBBBBBBBBBBBBBBBBBBBBBBLLLBBBBL",
+      "LLLBBBBBBBBBBBBBBBBBBBBBBBBBBBBBLLBBBBL",
+      "LLBBBBBBDDBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LLBBBBBDDDBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LBBBBBBBDDBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBL",
+      "LLBWWWWWWWWWWWWWWWWWWWWWWWWWWWWBBBBBBLL",
+      "LLBWWWWWWWWWWWWWWWWWWWWWWWWWWWWBBLBBBBL",
+      "LLLWWWWWWWWWWWWWWWWWWWWWWWWWWWWBLLLBBBL",
+      "LLLLWWWWWWWWWWWWWWWWWWWWWWWWWWWLLLLLBBL",
+      "LLLLLLWWWWWWWWWWWWWWWWWWWWWWWLLLLLLLLBL",
+      "LLLLLLLLWWWWWWWWWWWWWWWWWWWLLLLLLLLLLLL",
+      "LLLLLLLLLLLLWWWWWWWWWWWLLLLLLLLLLLLLLLL",
+      "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDL",
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
-          "color": 4,
-          "miners": 16,
+          "color": 2,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 1,
-          "miners": 16,
+          "miners": 27,
           "hidden": false,
           "link": -1,
-          "lock": 4
+          "lock": 0
         },
         {
-          "color": 2,
-          "miners": 18,
+          "color": 1,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 1,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 19,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 12,
           "hidden": true,
           "link": -1,
           "lock": 0
@@ -4529,30 +6909,79 @@
       [
         {
           "color": 2,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 26,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 30,
-          "hidden": false,
-          "link": -1,
-          "lock": 2
-        }
-      ],
-      [
-        {
-          "color": 7,
           "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 33,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 36,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 19,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -4561,18 +6990,46 @@
           "color": 2,
           "miners": 31,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 17,
-          "hidden": true,
+          "color": 1,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 14,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
       ],
       [
+        {
+          "color": 2,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 1,
           "miners": 14,
@@ -4582,9 +7039,9 @@
         },
         {
           "color": 2,
-          "miners": 30,
+          "miners": 27,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         },
         {
@@ -4593,20 +7050,62 @@
           "hidden": false,
           "link": -1,
           "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
         {
           "color": 2,
-          "miners": 21,
+          "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 27,
+          "color": 2,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 10,
+          "miners": 32,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 37,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -4625,57 +7124,46 @@
     "name": "Pumpkin",
     "slots": 6,
     "picture": [
-      "NNNNNNNNNNNNNNNNNNNN",
-      "NNNNNNNNNGGYYYYNNNNN",
-      "NNNNNNNNNGGYYYYNNNNN",
-      "NNNNNNNOOGGOONNNNNNN",
-      "NNNNOROOOOROOOORNNNN",
-      "NNNOORNOOOROONORONNN",
-      "NNOOONNNOORONNNROONN",
-      "NOOOOROOOOROOOOROOON",
-      "NOOOOROOOOROOOOROOON",
-      "OOOOOROOOOROOOOROOOO",
-      "NOOOOROOOOROOOOROOON",
-      "NOOOONNONNNNONNROOON",
-      "NNOOONNNNNNNNNNROONN",
-      "NNNOOROOOOROOOORONNN",
-      "NNNNOROOOOROOOORNNNN",
-      "NNNNNNNOOOROONNNNNNN"
+      "DDDDDDDWWDDDDDDDDDDDDDDDDDDDDDDDDDD",
+      "DDDDDDDWWDDDDDDDDDDDDDDDDDDDDDDDDDD",
+      "DDWWDDDDDDDDDDDDGGGYYYYYYYDDDDDDDDD",
+      "DDWWDDDDDDDDDDDDGGGYYYYYYYYDDDDDDDD",
+      "DDDDDDDDDDDDDDDDGGGYYYYYYYDDDDDDWDD",
+      "DDDDDDDDDDDDDDDDGGGDDDDDDDDDDDDDDDD",
+      "DDDDDDDDOHDOOOOOGGGOOOOODOHDDDDDDDD",
+      "DDDDDDOOOHOOOOOOOOHOOOOOOOHHODDDDDD",
+      "DDDDDDOOOHOOOOOOOOHOOOOOOOHHODDDDDD",
+      "DDDDDOOOOHODOOOOOOHOOOODOOHHOODDDDD",
+      "DDDDOOOOOHDDDOOOOOHOOODDDOHHOOODDDD",
+      "DDDOOOOOODDDDOOOOOHOOODDDDHHOOOODDD",
+      "DDOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOODD",
+      "DDOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOODD",
+      "DOOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOOOD",
+      "DOOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOOOD",
+      "DOOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOOOD",
+      "DOOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOOOD",
+      "DOOOOOOOOHOOOOOOOOHOOOOOOOHHOOOOOOD",
+      "DOOOOOOOODDDOODDDDDDDOODDDHHOOOOOOD",
+      "DDOOOOOOODDDOODDDDDDDOODDDHHOOOOODD",
+      "DDDOOOOOODDDDDDDDDDDDDDDDDHHOOOODDD",
+      "DDDOOOOOODDDDDDDDDDDDDDDDDHHOOOODDD",
+      "DDDDDOOOOHOOOOOOOOHOOOOOOOHHOODDDDD",
+      "DDDDDDOOOHOOOOOOOOHOOOOOOOHHODDDDDD",
+      "DDDDDDOOOHOOOOOOOOHOOOOOOOHHODDDDDD",
+      "DDDDDDDOOHOOOOOOOOHOOOOOOOHHDDDDDDD",
+      "DDDDDDDDDDDDDDDOOOOODDDDDDDDDDDDDDD"
     ],
     "columns": [
       [
         {
-          "color": 0,
-          "miners": 29,
+          "color": 9,
+          "miners": 37,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
-          "miners": 31,
-          "hidden": false,
-          "link": -1,
-          "lock": 3
-        },
-        {
-          "color": 6,
-          "miners": 14,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 7,
-          "miners": 10,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": -1,
@@ -4683,59 +7171,141 @@
         },
         {
           "color": 6,
-          "miners": 16,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 7,
-          "miners": 38,
+          "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 27,
+          "color": 9,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 28,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 6,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 18,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
           "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 38,
           "hidden": true,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
-          "color": 3,
-          "miners": 6,
+          "color": 9,
+          "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 24,
+          "color": 9,
+          "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
-        {
-          "color": 7,
-          "miners": 25,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
         {
           "color": 6,
           "miners": 35,
@@ -4744,16 +7314,118 @@
           "lock": 0
         },
         {
+          "color": 9,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
           "color": 6,
-          "miners": 14,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 4,
-          "miners": 8,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 9,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 40,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 6,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 3
+        },
+        {
+          "color": 6,
+          "miners": 33,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 32,
           "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 13,
+          "hidden": false,
           "link": -1,
           "lock": 0
         }
@@ -4768,8 +7440,8 @@
       3
     ],
     "blocker": {
-      "first": 3,
-      "second": 4,
+      "first": 0,
+      "second": 1,
       "count": 3
     }
   },
@@ -4777,42 +7449,177 @@
     "name": "Truck",
     "slots": 6,
     "picture": [
-      "......................",
-      "BBBBBBBBBBBBB.........",
-      "BBBBBBBBBBBBB.........",
-      "BBYYYYYYYYYBBRRRRRR...",
-      "BBYYYYYYYYYBBRLLLRR...",
-      "BBYYYYYYYYYBBRLLLRRR..",
-      "BBYYYYYYYYYBBRRRRRRRR.",
-      "BBBBBBBBBBBBBRRRRRRRRR",
-      "BBBGGBBBBBBBBRRGGRRRR.",
-      "NNGGGGNNNNNNNNGGGGNNNN",
-      "..GNNG........GNNG....",
-      "..GGGG........GGGG....",
-      "...GG..........GG....."
+      ".......................................",
+      ".......................................",
+      "BBBBBBBBBBBBBBBBBBBBBBB................",
+      "BBBBBBBBBBBBBBBBBBBBBBB................",
+      "BBBBBBBBBBBBBBBBBBBBBBB................",
+      "BBBWWWWWWWWWWWWWWWWBBBBRRRRRRRRRR......",
+      "BBBWWWWWWWWWWWWWWWWBBBBRRRRRRRRRR......",
+      "BBBWWWWWWWWWWWWWWWWBBBBRLLLLLLRRRR.....",
+      "BBBWWWWWWWWWWWWWWWWBBBBRLLLLLLRRRRR....",
+      "BBBWWWWWWWWWWWWWWWWBBBBRLLLLLLRRRRRR...",
+      "BBBWWWWWWWWWWWWWWWWBBBBRRRRRRRRRRRRRR..",
+      "BBBWWWWWWWWWWWWWWWWBBBBRRRRRRRRRRRRRR..",
+      "BBBBBBBBBBBBBBBBBBBBBBBRRRRRRRRRRRRRRRR",
+      "BBBBBBBBBBBBBBBBBBBBBBBRRRRRRRRRRRRRRRR",
+      "BBBBBDDDDBBBBBBBBBBBBBBRRRDDDDRRRRRRR..",
+      "BBBBDDDDDDBBBBBBBBBBBBBRRDDDDDDRRRRRR..",
+      "HHHDDDDDDDDHHHHHHHHHHHHHDDDDDDDDHHHHHH.",
+      "...DDDHHDDD.............DDDHHDDD.......",
+      "...DDHHHHDD.............DDHHHHDD.......",
+      "...DDDHHDDD.............DDDHHDDD.......",
+      "...DDDDDDDD.............DDDDDDDD.......",
+      "....DDDDDD...............DDDDDD........",
+      "......DD...................DD.........."
     ],
     "columns": [
       [
         {
-          "color": 1,
+          "color": 9,
           "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 14,
+          "color": 8,
+          "miners": 23,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 18,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 1,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 22,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 21,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 8,
+          "color": 0,
+          "miners": 33,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 21,
           "hidden": false,
           "link": -1,
-          "lock": 2
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 8,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 36,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 18,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 10,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 1,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 10,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
@@ -4824,71 +7631,30 @@
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 9,
-          "hidden": false,
-          "link": 2,
+          "color": 9,
+          "miners": 35,
+          "hidden": true,
+          "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 13,
+          "color": 0,
+          "miners": 37,
           "hidden": false,
           "link": -1,
-          "lock": 4
-        }
-      ],
-      [
+          "lock": 2
+        },
         {
-          "color": 1,
-          "miners": 10,
+          "color": 0,
+          "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
           "color": 0,
-          "miners": 20,
+          "miners": 16,
           "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 1,
-          "miners": 12,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 2,
-          "miners": 6,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 3,
-          "miners": 20,
-          "hidden": false,
-          "link": 1,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 1,
-          "miners": 19,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 7,
-          "miners": 18,
-          "hidden": true,
           "link": -1,
           "lock": 0
         }
@@ -4908,24 +7674,210 @@
     "name": "Bee",
     "slots": 5,
     "picture": [
-      "GGGGGGGGGGGGGGGGGGGG",
-      "GGGGLLLLGGGLLLLGGGGG",
-      "GGGLLLLLLGLLLLLLGGGG",
-      "GGLLLLLLLLLLLLLLLGGG",
-      "GGLLLLLLLLLLLLLLLGGG",
-      "GGGLLLLYYYNYYLLLGGGG",
-      "GNGNYYNYYYNYYYNYGGGG",
-      "GNGNYYNYYYNYYYNYYGGG",
-      "GNNNYYNYYYNYYYNYYYGG",
-      "GNLNYYNYYYNYYYNYYYNG",
-      "GNNNYYNYYYNYYYNYYYNG",
-      "GNNNYYNYYYNYYYNYYYGG",
-      "GGGYYYNYYYNYYYNYYGGG",
-      "GGGGYYNYYYNYYYNYGGGG",
-      "GGGGGGGYYYNYYGGGGGGG",
-      "GGGGGGGGGGGGGGGGGGGG"
+      "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+      "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+      "GGGGGGGWWWWWWWGGGGGWWWWWWWGGGGGGGGG",
+      "GGGGGWWWWWWWWWWWGGWWWWWWWWWWGGGGGGG",
+      "GGGGWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGG",
+      "GGGGWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGG",
+      "GGGGWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGG",
+      "GGGGWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGG",
+      "GGGGWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGG",
+      "GGGGWWWWWWWWYYYYYDDYYYYWWWWWWGGGGGG",
+      "GGDGGDDWWYDDYYYYYDDYYYYYDDWWGGGGGGG",
+      "GGDGGDDYYYDDYYYYYDDYYYYYDDYYGGGGGGG",
+      "GGDGGDDYYYDDYYYYYDDYYYYYDDYYYGGGGGG",
+      "GGDGGDDYYYDDYYYYYDDYYYYYDDYYYYGGGGG",
+      "GGGDDDYYYYDDYYYYYDDYYYYYDDYYYYYGGGG",
+      "GGDDDDDYYYDDYYYYYDDYYYYYDDYYYYYGGGG",
+      "GDDDWDDDYYDDYYYYYDDYYYYYDDYYYYYDDGG",
+      "GDDDWDDDYYDDYYYYYDDYYYYYDDYYYYYDDDD",
+      "GDDDDDDDYYDDYYYYYDDYYYYYDDYYYYYDDGG",
+      "GGDDDDDYYYDDYYYYYDDYYYYYDDYYYYYGGGG",
+      "GGGDDDYYYYDDYYYYYDDYYYYYDDYYYYYGGGG",
+      "GGGGGYYYYYDDYYYYYDDYYYYYDDYYYYGGGGG",
+      "GGGGGGYYYYDDYYYYYDDYYYYYDDYYYGGGGGG",
+      "GGGGGGGYYYDDYYYYYDDYYYYYDDYYGGGGGGG",
+      "GGGGGGGGGYDDYYYYYDDYYYYYDDGGGGGGGGG",
+      "GGGGGGGGGGGGYYYYYDDYYYYGGGGGGGGGGGG",
+      "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+      "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
     ],
     "columns": [
+      [
+        {
+          "color": 4,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 14,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 31,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 12,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 3,
+          "miners": 31,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 35,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 13,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 9,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 18,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 3,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 36,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 3,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
       [
         {
           "color": 3,
@@ -4935,101 +7887,95 @@
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 10,
+          "color": 9,
+          "miners": 25,
           "hidden": false,
-          "link": 1,
+          "link": -1,
+          "lock": 4
+        },
+        {
+          "color": 4,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
           "lock": 0
         },
         {
-          "color": 3,
-          "miners": 16,
+          "color": 10,
+          "miners": 38,
           "hidden": false,
           "link": -1,
-          "lock": 2
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 32,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 29,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
-        {
-          "color": 2,
-          "miners": 30,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
         {
           "color": 3,
           "miners": 37,
           "hidden": false,
-          "link": 1,
+          "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 33,
+          "color": 4,
+          "miners": 25,
           "hidden": false,
-          "link": 2,
+          "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 3,
-          "miners": 30,
+          "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
-          "miners": 10,
+          "color": 10,
+          "miners": 20,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
-          "miners": 28,
-          "hidden": false,
-          "link": 2,
+          "color": 9,
+          "miners": 40,
+          "hidden": true,
+          "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
         {
           "color": 3,
-          "miners": 21,
+          "miners": 32,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 17,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 29,
+          "color": 3,
+          "miners": 40,
           "hidden": false,
-          "link": -1,
-          "lock": 4
-        }
-      ],
-      [
-        {
-          "color": 4,
-          "miners": 36,
-          "hidden": false,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 4,
-          "miners": 11,
-          "hidden": true,
           "link": -1,
           "lock": 0
         }
@@ -5043,8 +7989,8 @@
       0
     ],
     "blocker": {
-      "first": 2,
-      "second": 3,
+      "first": 3,
+      "second": 4,
       "count": 2
     }
   },
@@ -5052,26 +7998,112 @@
     "name": "Treasure Chest",
     "slots": 5,
     "picture": [
-      "LLLLLLLLLLLLLLLLLLLLLL",
-      "LLLLLLLYYYYYYYYLLLLLLL",
-      "LLLLLLLYYYYYYYYLLLLLLL",
-      "LLLLLLLRRYYYYRRLLLLLLL",
-      "LLLRORRRRRRRRRRRRORLLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLRRORRRRRBBRRRRRORRLL",
-      "LLOOOOOOOOBBOOOOOOOOLL",
-      "LLRRORRRRRBBRRRRRORRLL",
-      "LLRRORRRRRBBRRRRRORRLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLRRORRRRRRRRRRRRORRLL",
-      "LLOOOOOOOOOOOOOOOOOOLL",
-      "YYYYYYYYYYYYYYYYYYYYYY",
-      "YYYYYYYYYYYYYYYYYYYYYY"
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLYYYYYYYYLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLYYYYYYYYYYYYLLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLYYYYYYYYYYYYYYLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLYYYYYYYYYYYYYYLLLLLLLLLLLLL",
+      "LLLLLLLLLLLLLLYYYYYYYYYYYLLLLLLLLLLLLLL",
+      "LLLLLLLLLLHHHHHHHYYYYYHHHHHHLLLLLLLLLLL",
+      "LLLLLLHOOHHHHHHHHHHHHHHHHHHHHHOHLLLLLLL",
+      "LLLLHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHLLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHWWWWHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHWWWWHHHHHHHHHOHHHHLLLL",
+      "LLLOOOOOOOOOOOOOOWWWWOOOOOOOOOOOOOOLLLL",
+      "LLLOOOOOOOOOOOOOOWWWWOOOOOOOOOOOOOOLLLL",
+      "LLLHHHHOOHHHHHHHHWDDDHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHWDDDHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHWWWWHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLHHHHOOHHHHHHHHHHHHHHHHHHHHHOHHHHLLLL",
+      "LLLOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOLLLL",
+      "LLLOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOLLLL",
+      "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYL",
+      "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYL",
+      "YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYL",
+      "LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL"
     ],
     "columns": [
+      [
+        {
+          "color": 2,
+          "miners": 38,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 22,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 37,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 21,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
       [
         {
           "color": 2,
@@ -5082,27 +8114,32 @@
         },
         {
           "color": 2,
-          "miners": 11,
-          "hidden": true,
+          "miners": 20,
+          "hidden": false,
           "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 18,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
+          "lock": 4
         },
         {
           "color": 6,
-          "miners": 19,
-          "hidden": true,
+          "miners": 32,
+          "hidden": false,
           "link": -1,
           "lock": 0
-        }
-      ],
-      [
+        },
+        {
+          "color": 8,
+          "miners": 20,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 21,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
         {
           "color": 4,
           "miners": 20,
@@ -5111,54 +8148,224 @@
           "lock": 0
         },
         {
-          "color": 1,
-          "miners": 8,
-          "hidden": false,
+          "color": 8,
+          "miners": 39,
+          "hidden": true,
           "link": -1,
-          "lock": 3
+          "lock": 0
+        },
+        {
+          "color": 10,
+          "miners": 22,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
         },
         {
           "color": 6,
-          "miners": 35,
-          "hidden": true,
+          "miners": 40,
+          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 24,
+          "color": 8,
+          "miners": 22,
           "hidden": false,
           "link": -1,
-          "lock": 2
+          "lock": 0
         }
       ],
       [
         {
-          "color": 2,
-          "miners": 26,
+          "color": 6,
+          "miners": 29,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 0,
-          "miners": 38,
-          "hidden": true,
-          "link": -1,
-          "lock": 0
-        },
-        {
-          "color": 2,
-          "miners": 15,
+          "color": 8,
+          "miners": 32,
           "hidden": false,
           "link": -1,
           "lock": 3
+        },
+        {
+          "color": 8,
+          "miners": 39,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 32,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 37,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 6,
+          "miners": 33,
+          "hidden": true,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 17,
+          "hidden": false,
+          "link": 1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 35,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 27,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
         }
       ],
       [
         {
-          "color": 0,
+          "color": 8,
+          "miners": 28,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 24,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 30,
+          "hidden": false,
+          "link": -1,
+          "lock": 2
+        },
+        {
+          "color": 4,
+          "miners": 17,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 9,
+          "miners": 6,
+          "hidden": false,
+          "link": 2,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 15,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 12,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 36,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 19,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 34,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        }
+      ],
+      [
+        {
+          "color": 2,
           "miners": 22,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 16,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 8,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 13,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 23,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 2,
+          "miners": 25,
+          "hidden": false,
+          "link": -1,
+          "lock": 0
+        },
+        {
+          "color": 4,
+          "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
@@ -5167,37 +8374,14 @@
           "color": 2,
           "miners": 23,
           "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 28,
-          "hidden": false,
-          "link": 2,
-          "lock": 0
-        }
-      ],
-      [
-        {
-          "color": 4,
-          "miners": 32,
-          "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 4,
-          "miners": 12,
+          "color": 8,
+          "miners": 27,
           "hidden": false,
-          "link": 1,
-          "lock": 0
-        },
-        {
-          "color": 0,
-          "miners": 26,
-          "hidden": false,
-          "link": 2,
+          "link": -1,
           "lock": 0
         }
       ]
@@ -5210,8 +8394,8 @@
       4
     ],
     "blocker": {
-      "first": 2,
-      "second": 3,
+      "first": 0,
+      "second": 1,
       "count": 2
     }
   }
