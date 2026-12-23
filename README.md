@@ -1,6 +1,6 @@
 # Miner Flow Level Builder
 
-A level builder for Miner Flow, built on the rules in the [Miner Flow GDD](https://hvtanh07.github.io/gdd-miner-flow/). Levels 1–20 are preloaded: the first 20 levels, drawn for this tool (`design/levels20.mjs`) with the reference screenshots of similar games as a guide. Levels 1–7 are small 2–3 color shapes to teach the game; Hidden Cart starts at 7, Linked Carts at 12, Locked Cart at 17 (GDD unlock levels); 10, 15 and 20 were built as Hard (the standard format has no difficulty key, so the tool does not mark them).
+A level builder for Miner Flow, built on the rules in the [Miner Flow GDD](https://hvtanh07.github.io/gdd-miner-flow/). Levels 1–40 are preloaded, drawn for this tool with the reference screenshots of similar games as a guide (`design/levels20.mjs`, `design/levels40.mjs`, shared code in `design/kit.mjs`). Levels 1–7 are small 2–3 color shapes to teach the game. Elements start at their GDD unlock levels: Hidden Cart 7, Linked Carts 12, Locked Cart 17, Locked Slot 22 (a 6th slot that starts locked, as in the team's sample files), Blocked Queue 27. 10, 15, 20, 25, 30, 35 and 40 were built as Hard (the standard format has no difficulty key, so the tool does not mark them).
 
 Level data lives in the [Miner Flow – Level Data](https://docs.google.com/spreadsheets/d/1pt5CedPTNwWk6kuUXW-Ks_0mnfgxQMjzOBYGcoxYtCo/edit) sheet: column A is the level number, column B the level JSON.
 
@@ -13,7 +13,8 @@ npm install
 npm run dev      # opens the builder at http://localhost:5173
 npm test         # format round trip and game rules
 npm run build    # writes dist/index.html, one file that opens without a server
-node design/levels20.mjs # rebuilds the 20 built-in levels in src/data/levels.json
+node design/levels20.mjs # rebuilds levels 1–20 in src/data/levels.json
+node design/levels40.mjs # rebuilds levels 21–40
 ```
 
 Every push to `main` runs the tests, builds, and publishes `dist/` to the `gh-pages` branch, which GitHub Pages serves.
