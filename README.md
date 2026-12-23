@@ -75,8 +75,20 @@ The game's standard format, taken from the team's sample files (copies in `tests
 
 The level number is not in the JSON: it is the row of the level in the sheet (column A). Difficulty is tool-only and is not written to the file.
 
-Color letters and numbers. Numbers marked * come from the sample files; the rest are a guess until the game's full color list is known (`STD_COLOR` in `src/format.js`):
-L Lime 2*, Y Yellow 4*, P Purple 5*, N Brown 7*, W White 10*, R Red 0, O Orange 1, G Green 3, C Cyan 6, B Blue 8, K Pink 9, A Gray 11, D Black 12.
+Colors: the GDD's color list, 8 colors. The color number is the place in that list counted from 0, which matches every number in the team's sample files. Letters L, Y, P, N come from the sample files; R, B, G, O are the tool's own.
+
+| Number | Letter | Color |
+| --- | --- | --- |
+| 0 | R | Red |
+| 1 | B | Blue |
+| 2 | L | Light blue |
+| 3 | G | Green |
+| 4 | Y | Yellow |
+| 5 | P | Pink |
+| 6 | O | Orange |
+| 7 | N | Purple |
+
+The GDD also lists Brown (8, H), Dark blue (9, D) and White (10, W) from the references. The tool reads them so a team file that uses one loads as it is, but they are not in the palette and the checks flag them.
 
 The tool still reads its old draft format (v1, keys `WallRows`, `Columns`, ...) on import, and writes only the standard format.
 

@@ -4,10 +4,10 @@
     "slots": 5,
     "picture": [
       ".RR...RR.",
-      "RKKR.RRRR",
-      "RKRRRRRRR",
-      "RKRRRRRRR",
-      ".RKRRRRR.",
+      "RPPR.RRRR",
+      "RPRRRRRRR",
+      "RPRRRRRRR",
+      ".RPRRRRR.",
       "..RRRRR..",
       "...RRR...",
       "....R...."
@@ -45,7 +45,7 @@
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 5,
           "hidden": false,
           "link": -1,
@@ -88,21 +88,21 @@
     "columns": [
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 7,
           "hidden": false,
           "link": -1,
@@ -132,21 +132,21 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -182,20 +182,20 @@
     "slots": 5,
     "picture": [
       "...RRRR...",
-      ".RRWWRRRR.",
-      "RRWWWRRWRR",
-      "RRRRRRWWWR",
-      "RWWRRRRWRR",
+      ".RRLLRRRR.",
+      "RRLLLRRLRR",
+      "RRRRRRLLLR",
+      "RLLRRRRLRR",
       "RRRRRRRRRR",
-      "..WWWWWW..",
-      "..WWWWWW..",
-      "..WWWWWW..",
-      "..WWWWWW.."
+      "..LLLLLL..",
+      "..LLLLLL..",
+      "..LLLLLL..",
+      "..LLLLLL.."
     ],
     "columns": [
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -209,7 +209,7 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -225,7 +225,7 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -239,7 +239,7 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -267,39 +267,39 @@
     "name": "Ice Cream",
     "slots": 5,
     "picture": [
-      "...KKKK...",
-      ".KKKKKKKK.",
-      ".KKKKKKKK.",
-      "KKKKKKKKKK",
-      "KKKKKKKKKK",
-      ".KKKKKKKK.",
-      ".KKKKKKKK.",
-      ".NNNNNNNN.",
-      ".NONNONNO.",
-      "..NNONNN..",
-      "..NONNON..",
-      "...NONN...",
-      "...NNNN...",
-      "....NN...."
+      "...PPPP...",
+      ".PPPPPPPP.",
+      ".PPPPPPPP.",
+      "PPPPPPPPPP",
+      "PPPPPPPPPP",
+      ".PPPPPPPP.",
+      ".PPPPPPPP.",
+      ".RRRRRRRR.",
+      ".RORRORRO.",
+      "..RRORRR..",
+      "..RORROR..",
+      "...RORR...",
+      "...RRRR...",
+      "....RR...."
     ],
     "columns": [
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 7,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -308,21 +308,21 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -331,21 +331,21 @@
       ],
       [
         {
-          "color": 7,
+          "color": 0,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -369,9 +369,9 @@
       "....OOO......",
       "..OOOOOOO...O",
       ".OOOOYOOOO.OO",
-      "OODDOYOOOOOOO",
-      "OODDOYOOOOOOO",
-      "OODDOYOOOOOOO",
+      "OONNOYOOOOOOO",
+      "OONNOYOOOOOOO",
+      "OONNOYOOOOOOO",
       ".OOOOYOOOO.OO",
       "..OOOOOOO...O",
       "....OOO......"
@@ -379,21 +379,21 @@
     "columns": [
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -402,14 +402,14 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -425,14 +425,14 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -455,22 +455,22 @@
     "picture": [
       "...GGGGG...",
       ".GGGGGGGGG.",
-      "GGLLLGGGGGG",
-      "GGLLLGGGGGG",
-      "GGGGGGGLGGG",
-      "GGGGGGLLLGG",
-      "GGGGGGGLGGG",
+      "GGYYYGGGGGG",
+      "GGYYYGGGGGG",
+      "GGGGGGGYGGG",
+      "GGGGGGYYYGG",
+      "GGGGGGGYGGG",
       ".GGGGGGGGG.",
       "...GGGGG...",
-      "....NNN....",
-      "....NNN....",
-      "....NNN....",
-      "....NNN...."
+      "....OOO....",
+      "....OOO....",
+      "....OOO....",
+      "....OOO...."
     ],
     "columns": [
       [
         {
-          "color": 7,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -493,7 +493,7 @@
       ],
       [
         {
-          "color": 7,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -523,7 +523,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -553,42 +553,42 @@
     "picture": [
       ".....RR.....",
       ".....RR.....",
-      "....KRRK....",
-      ".KKKKKKKKKK.",
-      "KKKKKKKKKKKK",
-      "KKKKKKKKKKKK",
-      "KKKKKKKKKKKK",
-      ".NNNNNNNNNN.",
-      ".NNNNNNNNNN.",
-      ".NNNNNNNNNN.",
-      ".NNNNNNNNNN.",
-      ".NNNNNNNNNN."
+      "....PRRP....",
+      ".PPPPPPPPPP.",
+      "PPPPPPPPPPPP",
+      "PPPPPPPPPPPP",
+      "PPPPPPPPPPPP",
+      ".OOOOOOOOOO.",
+      ".OOOOOOOOOO.",
+      ".OOOOOOOOOO.",
+      ".OOOOOOOOOO.",
+      ".OOOOOOOOOO."
     ],
     "columns": [
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 6,
           "hidden": false,
           "link": -1,
@@ -597,21 +597,21 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -627,14 +627,14 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 14,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 16,
           "hidden": true,
           "link": -1,
@@ -655,14 +655,14 @@
     "name": "Watermelon",
     "slots": 5,
     "picture": [
-      "GLRRRRRRRRRRRRLG",
-      "GLRRDRRRDRRDRRLG",
-      "GLRRRDRRRRRRRRLG",
-      ".GLRRRDRRRDRDLG.",
-      ".GLLRRRRRRRRLLG.",
-      "..GLLRRRDRRLLG..",
-      "..GGLLLRRLLLGG..",
-      "....GGLLLLGG....",
+      "GYRRRRRRRRRRRRYG",
+      "GYRRNRRRNRRNRRYG",
+      "GYRRRNRRRRRRRRYG",
+      ".GYRRRNRRRNRNYG.",
+      ".GYYRRRRRRRRYYG.",
+      "..GYYRRRNRRYYG..",
+      "..GGYYYRRYYYGG..",
+      "....GGYYYYGG....",
       ".....GGGGGG....."
     ],
     "columns": [
@@ -691,14 +691,14 @@
       ],
       [
         {
-          "color": 2,
+          "color": 4,
           "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -721,7 +721,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -742,48 +742,48 @@
     "name": "House",
     "slots": 5,
     "picture": [
-      "CCCCCCCCCCCCCCCC",
-      "CWWWWCCCCCCCCCCC",
-      "WWWWWWCRRCWWWWWC",
-      "CWWWWCRRRRWWNNWC",
-      "CCCCCRRRRRRCNNCC",
-      "CCCCRRRRRRRRNNCC",
-      "CCCRRRRRRRRRNNCC",
-      "CCRRRRRRRRRRRRCC",
-      "CCWWWWWWWWWWWWCC",
-      "CCWWWWWWWWWWWWCC",
-      "CCWWBBBWWNNNWWCC",
-      "CCWWBBBWWNNNWWCC",
-      "CCWWBBBWWNNNWWCC",
-      "CCWWWWWWWNNNWWCC",
-      "CCWWWWWWWNNNWWCC",
+      "LLLLLLLLLLLLLLLL",
+      "LYYYYLLLLLLLLLLL",
+      "YYYYYYLRRLYYYYYL",
+      "LYYYYLRRRRYYOOYL",
+      "LLLLLRRRRRRLOOLL",
+      "LLLLRRRRRRRROOLL",
+      "LLLRRRRRRRRROOLL",
+      "LLRRRRRRRRRRRRLL",
+      "LLYYYYYYYYYYYYLL",
+      "LLYYYYYYYYYYYYLL",
+      "LLYYBBBYYOOOYYLL",
+      "LLYYBBBYYOOOYYLL",
+      "LLYYBBBYYOOOYYLL",
+      "LLYYYYYYYOOOYYLL",
+      "LLYYYYYYYOOOYYLL",
       "GGGGGGGGGGGGGGGG"
     ],
     "columns": [
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 9,
           "hidden": false,
           "link": -1,
@@ -792,7 +792,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -806,14 +806,14 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 24,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -822,14 +822,14 @@
       ],
       [
         {
-          "color": 10,
+          "color": 4,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 26,
           "hidden": false,
           "link": -1,
@@ -852,7 +852,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -866,7 +866,7 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 23,
           "hidden": false,
           "link": -1,
@@ -892,12 +892,12 @@
       "...RROOYYYYOORR...",
       "..RROYYGGGGYYORR..",
       "..ROYYGBBBBGYYOR..",
-      ".ROYYGBPPPPBGYYOR.",
-      ".ROYGBPP..PPBGYOR.",
-      "RROYGBP....PBGYORR",
-      "RWWWWP......PWWWWR",
-      "WWWWWW......WWWWWW",
-      "RWWWWP......PWWWWR"
+      ".ROYYGBNNNNBGYYOR.",
+      ".ROYGBNN..NNBGYOR.",
+      "RROYGBN....NBGYORR",
+      "RLLLLN......NLLLLR",
+      "LLLLLL......LLLLLL",
+      "RLLLLN......NLLLLR"
     ],
     "columns": [
       [
@@ -916,7 +916,7 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -925,7 +925,7 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -939,7 +939,7 @@
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -948,7 +948,7 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -964,7 +964,7 @@
       ],
       [
         {
-          "color": 5,
+          "color": 7,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -990,29 +990,29 @@
     "name": "Rocket",
     "slots": 4,
     "picture": [
-      "DDDDDDDDDDDDDD",
-      "DYDDDDRRDDDDDD",
-      "DDDDDRRRDDDYDD",
-      "DDDDDWWWWDDDDD",
-      "DDDDWWWWWWDDDD",
-      "DDDDWWCCWWDDDD",
-      "DDDDWCCCCWDDDD",
-      "DDDYWCCCCWDDDD",
-      "DDDDWWCCWWDDDD",
-      "DDDDWWWWWWDDYD",
-      "DDDRWWWWWWRDDD",
-      "DDDRWWWWWWRDDD",
-      "DDRRWWWWWWRRDD",
-      "DYRDDDDDDDDRDD",
-      "DDDDDDYYDDDDDD",
-      "DDDDDDYYDDYDDD",
-      "DDDDDDDDDDDDDD",
-      "DDDDDDDDDDDDDD"
+      "NNNNNNNNNNNNNN",
+      "NYNNNNRRNNNNNN",
+      "NNNNNRRRNNNYNN",
+      "NNNNNPPPPNNNNN",
+      "NNNNPPPPPPNNNN",
+      "NNNNPPLLPPNNNN",
+      "NNNNPLLLLPNNNN",
+      "NNNYPLLLLPNNNN",
+      "NNNNPPLLPPNNNN",
+      "NNNNPPPPPPNNYN",
+      "NNNRPPPPPPRNNN",
+      "NNNRPPPPPPRNNN",
+      "NNRRPPPPPPRRNN",
+      "NYRNNNNNNNNRNN",
+      "NNNNNNYYNNNNNN",
+      "NNNNNNYYNNYNNN",
+      "NNNNNNNNNNNNNN",
+      "NNNNNNNNNNNNNN"
     ],
     "columns": [
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 17,
           "hidden": false,
           "link": -1,
@@ -1026,21 +1026,21 @@
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -1049,14 +1049,14 @@
       ],
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -1070,7 +1070,7 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -1079,28 +1079,28 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -1109,28 +1109,28 @@
       ],
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 26,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -1159,14 +1159,14 @@
       ".RRRYYYYYYYBBB.",
       "..RRYYYYYYYBB..",
       "....YYYYYYY....",
-      "....AYYYYY.A...",
-      "....A.YYY..A...",
-      "....A..A...A...",
-      ".....A.A..A....",
-      "......AA.A.....",
-      ".....KKKKK.....",
-      ".....KRKRK.....",
-      ".....KKKKK....."
+      "....NYYYYY.N...",
+      "....N.YYY..N...",
+      "....N..N...N...",
+      ".....N.N..N....",
+      "......NN.N.....",
+      ".....PPPPP.....",
+      ".....PRPRP.....",
+      ".....PPPPP....."
     ],
     "columns": [
       [
@@ -1178,7 +1178,7 @@
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 17,
           "hidden": false,
           "link": -1,
@@ -1194,14 +1194,14 @@
       ],
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -1210,7 +1210,7 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -1254,27 +1254,27 @@
     "name": "Sailboat",
     "slots": 5,
     "picture": [
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCCCCNCCYYYYCC",
-      "CCCCCCCCWNCCYYYYCC",
-      "CCCCCCCWWNCCYYYYCC",
-      "CCCCCCWWWNWCYYYYCC",
-      "CCCCCCWWWNWWCCCCCC",
-      "CCCCCWWWWNWWCCCCCC",
-      "CCCCWWWWWNWWWCCCCC",
-      "CCCCWWWWWNWWWWCCCC",
-      "CCCWWWWWWNWWWWWCCC",
-      "CCCCCCCCCNCCCCCCCC",
-      "CCNNNNNNNNNNNNNCCC",
-      "CCCNNNNNNNNNNNCCCC",
-      "WBBWBBBWBBWBBBWBBW",
+      "LLLLLLLLLLLLLLLLLL",
+      "LLLLLLLLLOLLYYYYLL",
+      "LLLLLLLLPOLLYYYYLL",
+      "LLLLLLLPPOLLYYYYLL",
+      "LLLLLLPPPOPLYYYYLL",
+      "LLLLLLPPPOPPLLLLLL",
+      "LLLLLPPPPOPPLLLLLL",
+      "LLLLPPPPPOPPPLLLLL",
+      "LLLLPPPPPOPPPPLLLL",
+      "LLLPPPPPPOPPPPPLLL",
+      "LLLLLLLLLOLLLLLLLL",
+      "LLOOOOOOOOOOOOOLLL",
+      "LLLOOOOOOOOOOOLLLL",
+      "PBBPBBBPBBPBBBPBBP",
       "BBBBBBBBBBBBBBBBBB",
       "BBBBBBBBBBBBBBBBBB"
     ],
     "columns": [
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -1288,14 +1288,14 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 32,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 25,
           "hidden": true,
           "link": -1,
@@ -1304,21 +1304,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 5,
           "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 34,
           "hidden": false,
           "link": -1,
@@ -1327,21 +1327,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 11,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 29,
           "hidden": false,
           "link": 1,
@@ -1350,21 +1350,21 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 34,
           "hidden": false,
           "link": 1,
@@ -1385,13 +1385,13 @@
     "name": "Flower Pot",
     "slots": 5,
     "picture": [
-      "..........PP....",
-      "...KK....PPPP...",
-      "..KKKK..PPYYPP..",
-      ".KKYYKK.PPYYPP..",
-      ".KKYYKK..PPPP...",
-      "..KKKK.RR.PP....",
-      "...KK.RRRR.G....",
+      "..........NN....",
+      "...PP....NNNN...",
+      "..PPPP..NNYYNN..",
+      ".PPYYPP.NNYYNN..",
+      ".PPYYPP..NNNN...",
+      "..PPPP.RR.NN....",
+      "...PP.RRRR.G....",
       "....GRRYYRRG....",
       "....GRRYYRRGLL..",
       "....GLLRRR.GLL..",
@@ -1399,29 +1399,29 @@
       "....G...G..G....",
       "..OOOOOOOOOOOO..",
       "..OOOOOOOOOOOO..",
-      "...NNNNNNNNNN...",
-      "....NNNNNNNN....",
-      "....NNNNNNNN....",
-      "....NNNNNNNN...."
+      "...BBBBBBBBBB...",
+      "....BBBBBBBB....",
+      "....BBBBBBBB....",
+      "....BBBBBBBB...."
     ],
     "columns": [
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 11,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 20,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 12,
           "hidden": false,
           "link": 1,
@@ -1430,21 +1430,21 @@
       ],
       [
         {
-          "color": 7,
+          "color": 1,
           "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 8,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 13,
           "hidden": false,
           "link": 1,
@@ -1460,7 +1460,7 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -1504,26 +1504,26 @@
     "name": "Patchwork",
     "slots": 3,
     "picture": [
-      "RRRRRCCCCCPPPPPYYYYY",
-      "RRRRRCCCCCPPPPPYYYYY",
-      "RRRRRCCCCCPPPPPYYYYY",
-      "RRRRRCCCCCPPDPPYYYYY",
-      "DRRRDDCCCDPPPPDYYYYD",
-      "PPPPPRRRRRCDCCCPPPPP",
-      "PPPPPRRRRRCCCCDPPPPP",
-      "PPPPPRRRRRCCDCCPPPPP",
-      "PPPPPRRRRRCCCDCPPPPP",
-      "PPPPDRRRRDCCCCDPPPPD",
-      "YYYYYPPPPPRRRRRCCCCD",
-      "YYYYYPPPPPRRRRRCCCCC",
-      "YYYYYPPPPDRRRRRCCCCC",
-      "YYYYYPPPPPRRRRRCCCCC",
-      "YYYYDPPPPDRRRRDCCCCD",
-      "RRRRRYYYYYPPPPPRRRRR",
-      "RRRRRYYYYYPPPPPRRRRR",
-      "RRRRRYYYYYPPPPPRRRRR",
-      "RRRRRYYYYYPPPPPRRRRR",
-      "RRRRDYYYYDPPPPDRRRRD"
+      "RRRRRLLLLLNNNNNYYYYY",
+      "RRRRRLLLLLNNNNNYYYYY",
+      "RRRRRLLLLLNNNNNYYYYY",
+      "RRRRRLLLLLNNBNNYYYYY",
+      "BRRRBBLLLBNNNNBYYYYB",
+      "NNNNNRRRRRLBLLLNNNNN",
+      "NNNNNRRRRRLLLLBNNNNN",
+      "NNNNNRRRRRLLBLLNNNNN",
+      "NNNNNRRRRRLLLBLNNNNN",
+      "NNNNBRRRRBLLLLBNNNNB",
+      "YYYYYNNNNNRRRRRLLLLB",
+      "YYYYYNNNNNRRRRRLLLLL",
+      "YYYYYNNNNBRRRRRLLLLL",
+      "YYYYYNNNNNRRRRRLLLLL",
+      "YYYYBNNNNBRRRRBLLLLB",
+      "RRRRRYYYYYNNNNNRRRRR",
+      "RRRRRYYYYYNNNNNRRRRR",
+      "RRRRRYYYYYNNNNNRRRRR",
+      "RRRRRYYYYYNNNNNRRRRR",
+      "RRRRBYYYYBNNNNBRRRRB"
     ],
     "columns": [
       [
@@ -1535,14 +1535,14 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -1556,14 +1556,14 @@
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -1572,7 +1572,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -1593,7 +1593,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 11,
           "hidden": true,
           "link": -1,
@@ -1607,7 +1607,7 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -1616,14 +1616,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 23,
           "hidden": true,
           "link": -1,
@@ -1667,21 +1667,21 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 16,
           "hidden": false,
           "link": 1,
@@ -1695,7 +1695,7 @@
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -1714,42 +1714,42 @@
     "name": "Owl",
     "slots": 5,
     "picture": [
-      ".N............N.",
-      ".NN..NNNNNN..NN.",
-      ".NNNNNNNNNNNNNN.",
-      ".NNNWWNNNNWWNNN.",
-      "..NWWWWNNWWWWN..",
-      ".NWWDDWWWWDDWWN.",
-      ".NWWDDWWWWDDWWN.",
-      ".NNWWWWNNWWWWNN.",
-      ".NNNWWNOONWWNNN.",
-      ".NNNNNNNNNNNNNN.",
-      ".NNNNYYYYYYNNNN.",
-      ".NNNYYYYYYYYNNN.",
-      ".NNNYYNYNYNYNNN.",
-      "..NNYYYNYNYYNN..",
-      "...NYYYYYYYYN...",
-      "....NYYYYYYN....",
-      ".....OONNOO....."
+      ".R............R.",
+      ".RR..RRRRRR..RR.",
+      ".RRRRRRRRRRRRRR.",
+      ".RRRLLRRRRLLRRR.",
+      "..RLLLLRRLLLLR..",
+      ".RLLNNLLLLNNLLR.",
+      ".RLLNNLLLLNNLLR.",
+      ".RRLLLLRRLLLLRR.",
+      ".RRRLLROORLLRRR.",
+      ".RRRRRRRRRRRRRR.",
+      ".RRRRYYYYYYRRRR.",
+      ".RRRYYYYYYYYRRR.",
+      ".RRRYYRYRYRYRRR.",
+      "..RRYYYRYRYYRR..",
+      "...RYYYYYYYYR...",
+      "....RYYYYYYR....",
+      ".....OORROO....."
     ],
     "columns": [
       [
         {
-          "color": 7,
+          "color": 0,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 28,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": true,
           "link": -1,
@@ -1758,14 +1758,14 @@
       ],
       [
         {
-          "color": 7,
+          "color": 0,
           "miners": 23,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 27,
           "hidden": true,
           "link": -1,
@@ -1781,21 +1781,21 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 10,
           "hidden": false,
           "link": 1,
@@ -1811,14 +1811,14 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 8,
           "hidden": false,
           "link": 1,
@@ -1839,49 +1839,49 @@
     "name": "Strawberry",
     "slots": 5,
     "picture": [
-      "KKKKKKKKKKKKKKKK",
-      "KKKKKKGGGGKKKKKK",
-      "KKKKGGGGGGGGKKKK",
-      "KKRRGGGGGGGGRRKK",
-      "KKRRRRRGGRRRRRKK",
-      "KKRRRRRRRRRRRRKK",
-      "KKRRRRRRRRRRRRKK",
-      "KKRRWRRRWRRRWRKK",
-      "KKKRRRRRRRRRRKKK",
-      "KKKRRRWRRRWRRKKK",
-      "KKKRRRRRRRRRRKKK",
-      "KKKKWRRRWRRRWKKK",
-      "KKKKRRRRRRRRKKKK",
-      "KKKKRRWRRRWKKKKK",
-      "KKKKKRRRRRKKKKKK",
-      "KKKKKKRRWKKKKKKK",
-      "KKKKKKKRKKKKKKKK"
+      "PPPPPPPPPPPPPPPP",
+      "PPPPPPGGGGPPPPPP",
+      "PPPPGGGGGGGGPPPP",
+      "PPRRGGGGGGGGRRPP",
+      "PPRRRRRGGRRRRRPP",
+      "PPRRRRRRRRRRRRPP",
+      "PPRRRRRRRRRRRRPP",
+      "PPRRLRRRLRRRLRPP",
+      "PPPRRRRRRRRRRPPP",
+      "PPPRRRLRRRLRRPPP",
+      "PPPRRRRRRRRRRPPP",
+      "PPPPLRRRLRRRLPPP",
+      "PPPPRRRRRRRRPPPP",
+      "PPPPRRLRRRLPPPPP",
+      "PPPPPRRRRRPPPPPP",
+      "PPPPPPRRLPPPPPPP",
+      "PPPPPPPRPPPPPPPP"
     ],
     "columns": [
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 35,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 14,
           "hidden": true,
           "link": -1,
@@ -1890,14 +1890,14 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -1920,14 +1920,14 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 21,
           "hidden": true,
           "link": -1,
@@ -1957,7 +1957,7 @@
           "lock": 4
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -1978,52 +1978,52 @@
     "name": "Lighthouse",
     "slots": 5,
     "picture": [
-      "CCCCCCCRRRRCCCCC",
-      "CCCCCCCYYYYCCCCC",
-      "CWWWWCCYYYYCCCCC",
-      "CWWWWCCYYYYCCCCC",
-      "CCCCCCCCCCCCCCCC",
-      "CCCCCCWWWWWWWWWC",
-      "CCCCCCWWWWWWWWWC",
-      "CCCCCCWWWWWWCCCC",
-      "CCCCCCRRRRRRRCCC",
-      "CCCCCCRRRRRRRCCC",
-      "CCCCCCWWWWWWCCCC",
-      "CCCCCCWWWWWWCCCC",
-      "CCCCCCRRRRRRRCCC",
-      "CCCCAARRRRRRRCCC",
-      "CCCAAAWWWWWWCCCC",
-      "CCAAAAWWWWWWCCCC",
+      "LLLLLLLRRRRLLLLL",
+      "LLLLLLLYYYYLLLLL",
+      "LPPPPLLYYYYLLLLL",
+      "LPPPPLLYYYYLLLLL",
+      "LLLLLLLLLLLLLLLL",
+      "LLLLLLPPPPPPPPPL",
+      "LLLLLLPPPPPPPPPL",
+      "LLLLLLPPPPPPLLLL",
+      "LLLLLLRRRRRRRLLL",
+      "LLLLLLRRRRRRRLLL",
+      "LLLLLLPPPPPPLLLL",
+      "LLLLLLPPPPPPLLLL",
+      "LLLLLLRRRRRRRLLL",
+      "LLLLNNRRRRRRRLLL",
+      "LLLNNNPPPPPPLLLL",
+      "LLNNNNPPPPPPLLLL",
       "BBBBBBBBBBBBBBBB",
-      "BBWBBBBWBBBBWBBB",
-      "WBBBBWBBBBWBBBBW",
+      "BBPBBBBPBBBBPBBB",
+      "PBBBBPBBBBPBBBBP",
       "BBBBBBBBBBBBBBBB"
     ],
     "columns": [
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 13,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 24,
           "hidden": false,
           "link": -1,
@@ -2039,21 +2039,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 33,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 27,
           "hidden": true,
           "link": -1,
@@ -2069,14 +2069,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 24,
           "hidden": false,
           "link": -1,
@@ -2090,7 +2090,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": true,
           "link": -1,
@@ -2099,28 +2099,28 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 4
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 21,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 5,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -2141,48 +2141,48 @@
     "name": "Planet",
     "slots": 5,
     "picture": [
-      "DDDDDDDDDWDDDDDDDD",
-      "DWDDDDDDDDDDWDDDDD",
-      "DDDDDDDDDDDDDDDDWD",
-      "DDDDDDPPPPPPDDDDDD",
-      "DDDDDPPPPPPPPDDDDD",
-      "DDDDPPPPPPPPPPDDDD",
-      "DDDYPPPPPPPPPPYDDD",
-      "DYYDPPPPPPPPPPDYYD",
-      "YDDDPPPPPPPPPPDDDY",
-      "DYYDPPPPPPPPPPDYYW",
-      "DDDYYYYYYYYYYYYDDD",
-      "DDDDDPPPPPPPPDDDDD",
-      "DDDDDDPPPPPPDDDDDD",
-      "DDDWDDDDDDDDDDDDDD",
-      "DDDDDDDDDDDDDDWDDD",
-      "DDDDDDDDDDDDDDDDDD"
+      "BBBBBBBBBLBBBBBBBB",
+      "BLBBBBBBBBBBLBBBBB",
+      "BBBBBBBBBBBBBBBBLB",
+      "BBBBBBNNNNNNBBBBBB",
+      "BBBBBNNNNNNNNBBBBB",
+      "BBBBNNNNNNNNNNBBBB",
+      "BBBYNNNNNNNNNNYBBB",
+      "BYYBNNNNNNNNNNBYYB",
+      "YBBBNNNNNNNNNNBBBY",
+      "BYYBNNNNNNNNNNBYYL",
+      "BBBYYYYYYYYYYYYBBB",
+      "BBBBBNNNNNNNNBBBBB",
+      "BBBBBBNNNNNNBBBBBB",
+      "BBBLBBBBBBBBBBBBBB",
+      "BBBBBBBBBBBBBBLBBB",
+      "BBBBBBBBBBBBBBBBBB"
     ],
     "columns": [
       [
         {
-          "color": 12,
+          "color": 1,
           "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 22,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 17,
           "hidden": true,
           "link": -1,
@@ -2191,28 +2191,28 @@
       ],
       [
         {
-          "color": 12,
+          "color": 1,
           "miners": 32,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 14,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -2221,7 +2221,7 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 7,
           "hidden": false,
           "link": -1,
@@ -2235,7 +2235,7 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 27,
           "hidden": false,
           "link": -1,
@@ -2244,21 +2244,21 @@
       ],
       [
         {
-          "color": 12,
+          "color": 1,
           "miners": 34,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -2279,23 +2279,23 @@
     "name": "Castle",
     "slots": 4,
     "picture": [
-      "CCCNNCCCCCCCCCCCNNCC",
-      "CCCNCCCCCCCCCCCWNCCC",
-      "CWWBWCCCCCCCCWWWBWWC",
-      "CWBBBCCCCCCCCCCBBBCC",
-      "CCBBBCCCCCCCCCCBBBCC",
-      "CBBBBBCCCCCCCCBBBBBC",
-      "CAAAAACCCCCCCCAAAAAC",
-      "CAAAAACCCCCCCCAAAAAC",
-      "CAAAAACACACACAAAAAAC",
-      "CADDAAAAAAAAAAAADDAC",
-      "CADDAAAAAAAAAAAADDAC",
-      "CAAAAAAANNNNAAAAAAAC",
-      "CAAAAAAANNNNAAAAAAAC",
-      "CAAAAAAANNNNAAAAAAAC",
-      "CAAAAAAANNNNAAAAAAAC",
-      "CAAAAAAANNNNAAAAAAAC",
-      "CAAAAAAANNNNAAAAAAAC",
+      "LLLOOLLLLLLLLLLLOOLL",
+      "LLLOLLLLLLLLLLLYOLLL",
+      "LYYBYLLLLLLLLYYYBYYL",
+      "LYBBBLLLLLLLLLLBBBLL",
+      "LLBBBLLLLLLLLLLBBBLL",
+      "LBBBBBLLLLLLLLBBBBBL",
+      "LNNNNNLLLLLLLLNNNNNL",
+      "LNNNNNLLLLLLLLNNNNNL",
+      "LNNNNNLNLNLNLNNNNNNL",
+      "LNRRNNNNNNNNNNNNRRNL",
+      "LNRRNNNNNNNNNNNNRRNL",
+      "LNNNNNNNOOOONNNNNNNL",
+      "LNNNNNNNOOOONNNNNNNL",
+      "LNNNNNNNOOOONNNNNNNL",
+      "LNNNNNNNOOOONNNNNNNL",
+      "LNNNNNNNOOOONNNNNNNL",
+      "LNNNNNNNOOOONNNNNNNL",
       "GGGGGGGGGGGGGGGGGGGG"
     ],
     "columns": [
@@ -2308,21 +2308,21 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 0,
           "miners": 8,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 17,
           "hidden": true,
           "link": -1,
@@ -2331,28 +2331,28 @@
       ],
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 40,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 19,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -2361,28 +2361,28 @@
       ],
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 35,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 10,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 24,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": 1,
@@ -2391,28 +2391,28 @@
       ],
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 38,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 37,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 36,
           "hidden": false,
           "link": -1,
           "lock": 3
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 13,
           "hidden": false,
           "link": 1,
@@ -2434,39 +2434,39 @@
     "picture": [
       "................",
       "..OO........OO..",
-      "..OKO......OKO..",
-      "..OKKO....OKKO..",
-      "..OKOOOOOOOOKO..",
+      "..OPO......OPO..",
+      "..OPPO....OPPO..",
+      "..OPOOOOOOOOPO..",
       "..OOOOOOOOOOOO..",
-      "..WOOOOOOOOOOO..",
+      "..LOOOOOOOOOOO..",
       ".OOOGGOOOOGGOOO.",
       ".OOOGGOOOOGGOOO.",
       ".OOOGOOOOOGGOOO.",
       ".OOOOOOOOOOOOOO.",
-      ".OOOOOOKKOOOOOO.",
-      "..OOOOWWWWOOOO..",
-      "...OWWWWWWWWO...",
-      "....WWWWWWWW....",
-      "......WWWW......"
+      ".OOOOOOPPOOOOOO.",
+      "..OOOOLLLLOOOO..",
+      "...OLLLLLLLLO...",
+      "....LLLLLLLL....",
+      "......LLLL......"
     ],
     "columns": [
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 13,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 10,
           "hidden": false,
           "link": 1,
@@ -2475,21 +2475,21 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 11,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 10,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 24,
           "hidden": false,
           "link": 1,
@@ -2498,21 +2498,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 12,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -2521,7 +2521,7 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -2638,7 +2638,7 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -2667,50 +2667,50 @@
     "name": "Penguin",
     "slots": 5,
     "picture": [
-      "......DD......",
-      "....DDDDDD....",
-      "...DDDDDDDD...",
-      "...DWWDDWWD...",
-      "...DWWDDWWD...",
-      "..DDDDDDDDDD..",
-      ".DDDDDOODDDDD.",
-      ".DDWWWDDWWWDD.",
-      ".DDWWWWWWWWDD.",
-      ".DDWWWWWWWWDD.",
-      ".DDWWWWWWWWDD.",
-      ".DDWWWWWWWWDD.",
-      ".DDWWWWWWWWDD.",
-      ".DDWWWWWWWWDD.",
-      "..DWWWWWWWWD..",
-      "...DWWWWWWD...",
-      "....DWWWWD....",
-      "....OODDOO...."
+      "......NN......",
+      "....NNNNNN....",
+      "...NNNNNNNN...",
+      "...NLLNNLLN...",
+      "...NLLNNLLN...",
+      "..NNNNNNNNNN..",
+      ".NNNNNOONNNNN.",
+      ".NNLLLNNLLLNN.",
+      ".NNLLLLLLLLNN.",
+      ".NNLLLLLLLLNN.",
+      ".NNLLLLLLLLNN.",
+      ".NNLLLLLLLLNN.",
+      ".NNLLLLLLLLNN.",
+      ".NNLLLLLLLLNN.",
+      "..NLLLLLLLLN..",
+      "...NLLLLLLN...",
+      "....NLLLLN....",
+      "....OONNOO...."
     ],
     "columns": [
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 20,
           "hidden": true,
           "link": -1,
@@ -2719,21 +2719,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 9,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 6,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -2742,21 +2742,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 14,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -2765,21 +2765,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 15,
           "hidden": true,
           "link": -1,
@@ -2802,16 +2802,16 @@
     "picture": [
       "....................",
       ".....RRRRRRRRR......",
-      "....RRCCCRCCCCR.....",
-      "...RRCCCCRCCCCRR....",
-      "..RRCCCCCRCCCCCRR...",
+      "....RRLLLRLLLLR.....",
+      "...RRLLLLRLLLLRR....",
+      "..RRLLLLLRLLLLLRR...",
       "RRRRRRRRRRRRRRRRRRRR",
       "RRRRRRRRRRRRRRRRRRRR",
-      "RRRDDDDRRRRRRDDDDRRR",
-      "RRRDDDDRRRRRRDDDDRRR",
-      "..DDDDDD....DDDDDD..",
-      "...DDDD......DDDD...",
-      "...DDDD......DDDD..."
+      "RRRNNNNRRRRRRNNNNRRR",
+      "RRRNNNNRRRRRRNNNNRRR",
+      "..NNNNNN....NNNNNN..",
+      "...NNNN......NNNN...",
+      "...NNNN......NNNN..."
     ],
     "columns": [
       [
@@ -2823,7 +2823,7 @@
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 14,
           "hidden": true,
           "link": -1,
@@ -2848,14 +2848,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 30,
           "hidden": true,
           "link": -1,
@@ -2893,34 +2893,34 @@
     "name": "Butterfly",
     "slots": 5,
     "picture": [
-      "....PP..D..D..PP....",
-      "..PPPPPPD..DPPPPPP..",
-      ".PPPPPPPPDDPPPPPPPP.",
-      "PPPYYKKPPDDPPKKYYPPP",
-      "PPPYYKKPPDDPPKKYYPPP",
-      "PPPKKKKPPDDPPKKKKPPP",
-      "PPPKKKKPPDDPPKKKKPPP",
-      ".PPPPPPPPDDPPPPPPPP.",
-      "..PBBBBB.DD.BBBBBP..",
-      "..BBBBBBBDDBBBBBBB..",
-      "..BBCCCBBDDBBCCCBB..",
-      ".BBBCCCBBDDBBCCCBBB.",
-      "..BBCCCBBDDBBCCCBB..",
-      "..BBBBBBBDDBBBBBBB..",
-      "...BBBBB.DD.BBBBB...",
-      ".........DD........."
+      "....NN..G..G..NN....",
+      "..NNNNNNG..GNNNNNN..",
+      ".NNNNNNNNGGNNNNNNNN.",
+      "NNNYYPPNNGGNNPPYYNNN",
+      "NNNYYPPNNGGNNPPYYNNN",
+      "NNNPPPPNNGGNNPPPPNNN",
+      "NNNPPPPNNGGNNPPPPNNN",
+      ".NNNNNNNNGGNNNNNNNN.",
+      "..NBBBBB.GG.BBBBBN..",
+      "..BBBBBBBGGBBBBBBB..",
+      "..BBLLLBBGGBBLLLBB..",
+      ".BBBLLLBBGGBBLLLBBB.",
+      "..BBLLLBBGGBBLLLBB..",
+      "..BBBBBBBGGBBBBBBB..",
+      "...BBBBB.GG.BBBBB...",
+      ".........GG........."
     ],
     "columns": [
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 18,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 3,
           "miners": 32,
           "hidden": true,
           "link": -1,
@@ -2934,7 +2934,7 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 22,
           "hidden": true,
           "link": -1,
@@ -2943,21 +2943,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 23,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": false,
           "link": 2,
@@ -2966,21 +2966,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 17,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 10,
           "hidden": true,
           "link": -1,
@@ -2989,21 +2989,21 @@
       ],
       [
         {
-          "color": 5,
+          "color": 7,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 28,
           "hidden": false,
           "link": -1,
           "lock": 4
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 24,
           "hidden": false,
           "link": -1,
@@ -3025,8 +3025,8 @@
     "slots": 6,
     "picture": [
       "................",
-      "........LLLLLL..",
-      ".......GLLLLLL..",
+      "........YYYYYY..",
+      ".......GYYYYYY..",
       ".......G.G......",
       "......G..G......",
       "......G...G.....",
@@ -3067,14 +3067,14 @@
       ],
       [
         {
-          "color": 2,
+          "color": 4,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 6,
           "hidden": true,
           "link": -1,
@@ -3144,30 +3144,30 @@
     "picture": [
       "....G........G....",
       "..GGGGG....GGGGG..",
-      "..GWWWG....GWWWG..",
-      ".GGWWWGG..GGWWWGG.",
-      "..GWWWGGGGGGWWWG..",
+      "..GLLLG....GLLLG..",
+      ".GGLLLGG..GGLLLGG.",
+      "..GLLLGGGGGGLLLG..",
       "..GGGGGGGGGGGGGG..",
-      "..KKGGGGGGGGGGKK..",
-      ".GKKGGGGGGGGGGKKG.",
+      "..PPGGGGGGGGGGPP..",
+      ".GPPGGGGGGGGGGPPG.",
       ".GGGGGGGGGGGGGGGG.",
       ".GGGGRRRRRRRRGGGG.",
-      ".GGGGGLLLLLLGGGGG.",
-      "..GGLLLLLLLLLLGG..",
-      "...GLLLLLLLLLLG...",
-      ".....GLLLLLLG....."
+      ".GGGGGYYYYYYGGGGG.",
+      "..GGYYYYYYYYYYGG..",
+      "...GYYYYYYYYYYG...",
+      ".....GYYYYYYG....."
     ],
     "columns": [
       [
         {
-          "color": 2,
+          "color": 4,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -3183,7 +3183,7 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -3236,7 +3236,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -3261,57 +3261,57 @@
     "name": "Umbrella",
     "slots": 5,
     "picture": [
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCRRRWWWCCCCCC",
-      "CCCCWWRRRWWWRRCCCC",
-      "CCCWWWRRRWWWRRRCCC",
-      "CCRWWWRRRWWWRRRWCC",
-      "CRRWWWRRRWWWRRRWWC",
-      "CRRWWWRRRWWWRRRWWC",
-      "CRRWWWRRRWWWRRRWWC",
-      "RRRWWWRRRWWWRRRWWW",
-      "CCCCCCCCNNCCCCCCCC",
-      "CCCCCCCCNNCBBCCCCC",
-      "CCCCCCCCNNCBBCCCCC",
-      "CCBBCCCCNNCCCCCCCC",
-      "CCBBCCCCNNCCCBBCCC",
-      "CCCCCCCCNNCCCBBCCC",
-      "CCCCCNNCNNCCCCCCCC",
-      "CCCCCNNNCCCCCCCCCC",
-      "CCCCCCCCCCCCCCCCCC"
+      "LLLLLLLLLLLLLLLLLL",
+      "LLLLLLRRRYYYLLLLLL",
+      "LLLLYYRRRYYYRRLLLL",
+      "LLLYYYRRRYYYRRRLLL",
+      "LLRYYYRRRYYYRRRYLL",
+      "LRRYYYRRRYYYRRRYYL",
+      "LRRYYYRRRYYYRRRYYL",
+      "LRRYYYRRRYYYRRRYYL",
+      "RRRYYYRRRYYYRRRYYY",
+      "LLLLLLLLOOLLLLLLLL",
+      "LLLLLLLLOOLBBLLLLL",
+      "LLLLLLLLOOLBBLLLLL",
+      "LLBBLLLLOOLLLLLLLL",
+      "LLBBLLLLOOLLLBBLLL",
+      "LLLLLLLLOOLLLBBLLL",
+      "LLLLLOOLOOLLLLLLLL",
+      "LLLLLOOOLLLLLLLLLL",
+      "LLLLLLLLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 11,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 20,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 6,
           "miners": 19,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -3320,28 +3320,28 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 12,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 26,
           "hidden": false,
           "link": -1,
@@ -3350,28 +3350,28 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 18,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 33,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -3380,7 +3380,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 35,
           "hidden": false,
           "link": -1,
@@ -3394,7 +3394,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 19,
           "hidden": false,
           "link": -1,
@@ -3426,59 +3426,59 @@
     "name": "Snowman",
     "slots": 6,
     "picture": [
-      "BBBBBDDDDDDBBBBB",
-      "BWBBBDDDDDDBBBBB",
-      "BBBBBDDDDDDBBBWB",
-      "BBBDDDDDDDDDDBBB",
-      "BBBBBWWWWWWBBBBB",
-      "BBBBWWWWWWWWBBBB",
-      "BBBBWWWWWWWWBBBB",
-      "BBBBWWDWWDWWBBBB",
-      "BBBWWWWWWWWWBBBB",
-      "BBBBWWWWWWWWBWBB",
+      "BBBBBNNNNNNBBBBB",
+      "BLBBBNNNNNNBBBBB",
+      "BBBBBNNNNNNBBBLB",
+      "BBBNNNNNNNNNNBBB",
+      "BBBBBLLLLLLBBBBB",
+      "BBBBLLLLLLLLBBBB",
+      "BBBBLLLLLLLLBBBB",
+      "BBBBLLNLLNLLBBBB",
+      "BBBLLLLLLLLLBBBB",
+      "BBBBLLLLLLLLBLBB",
       "BBBBRRRRRRRRBBBB",
-      "BBBBWWWWWRRWBBBB",
-      "BBBWWWWWWRRWWBBB",
-      "BBWWWWWWDWWWWWBB",
-      "BBWWWWWWWWWWWWBB",
-      "BWWWWWWWDWWWWWBB",
-      "BBWWWWWWWWWWWWWB",
-      "BBBWWWWWDWWWWBBB",
-      "BBBBWWWWWWWWBBBB",
-      "WWWWWWWWWWWWWWWW"
+      "BBBBLLLLLRRLBBBB",
+      "BBBLLLLLLRRLLBBB",
+      "BBLLLLLLNLLLLLBB",
+      "BBLLLLLLLLLLLLBB",
+      "BLLLLLLLNLLLLLBB",
+      "BBLLLLLLLLLLLLLB",
+      "BBBLLLLLNLLLLBBB",
+      "BBBBLLLLLLLLBBBB",
+      "LLLLLLLLLLLLLLLL"
     ],
     "columns": [
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 33,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -3487,28 +3487,28 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 33,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -3517,28 +3517,28 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 13,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 30,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 11,
           "hidden": true,
           "link": -1,
@@ -3547,7 +3547,7 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 20,
           "hidden": false,
           "link": -1,
@@ -3561,14 +3561,14 @@
           "lock": 4
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -3594,26 +3594,26 @@
     "name": "Parrot",
     "slots": 5,
     "picture": [
-      "CCCCCCCCCCCCCCCCCC",
-      "CCCCCCCRRRRCCCCCCC",
-      "CCCCCCRRRRRRCCCCCC",
-      "CCCCCRRRRRRRYCCCCC",
-      "CCCCCRRRRRRRYYYCCC",
-      "CCCCCRRRRRRRYYCCCC",
-      "CCCCCBBBRRRRYCCCCC",
-      "CCCCCBBBRRRORCCCCC",
-      "CCCCBBBBBROOOCCCCC",
-      "CCCCBBGBBROOORCCCC",
-      "CCCCBGGGBROOORCCCC",
-      "CCCCBGGGBROOOCCCCC",
-      "CCCCBGGGBRRORCCCCC",
-      "CCCCCGGGRRRRRCCCCC",
-      "CCCCCGGGRRRRRCCCCC",
-      "CCCCCCGYYYYRCCCCCC",
+      "LLLLLLLLLLLLLLLLLL",
+      "LLLLLLLRRRRLLLLLLL",
+      "LLLLLLRRRRRRLLLLLL",
+      "LLLLLRRRRRRRYLLLLL",
+      "LLLLLRRRRRRRYYYLLL",
+      "LLLLLRRRRRRRYYLLLL",
+      "LLLLLBBBRRRRYLLLLL",
+      "LLLLLBBBRRRORLLLLL",
+      "LLLLBBBBBROOOLLLLL",
+      "LLLLBBGBBROOORLLLL",
+      "LLLLBGGGBROOORLLLL",
+      "LLLLBGGGBROOOLLLLL",
+      "LLLLBGGGBRRORLLLLL",
+      "LLLLLGGGRRRRRLLLLL",
+      "LLLLLGGGRRRRRLLLLL",
+      "LLLLLLGYYYYRLLLLLL",
       "NNNNNNNYYYYNNNNNNN",
-      "CCCCCCCYYYCCCCCCCC",
-      "CCCCCCCCYYCCCCCCCC",
-      "CCCCCCCCYYCCCCCCCC"
+      "LLLLLLLYYYLLLLLLLL",
+      "LLLLLLLLYYLLLLLLLL",
+      "LLLLLLLLYYLLLLLLLL"
     ],
     "columns": [
       [
@@ -3632,14 +3632,14 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 38,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -3655,14 +3655,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 19,
           "hidden": false,
           "link": 2,
@@ -3676,14 +3676,14 @@
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 2
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 14,
           "hidden": false,
           "link": -1,
@@ -3692,7 +3692,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -3706,14 +3706,14 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 17,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 39,
           "hidden": true,
           "link": -1,
@@ -3722,21 +3722,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 11,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -3783,9 +3783,9 @@
       "......GGGG......",
       "...OOOOOOOOOO...",
       "...OOOOOOOOOO...",
-      "....NNNNNNNN....",
-      "....NNNNNNN.....",
-      ".....NNNNNN....."
+      "....RRRRRRRR....",
+      "....RRRRRRR.....",
+      ".....RRRRRR....."
     ],
     "columns": [
       [
@@ -3797,14 +3797,14 @@
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 2
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -3820,14 +3820,14 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 13,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -3887,25 +3887,25 @@
     "name": "Crown",
     "slots": 6,
     "picture": [
-      "PPPPPPPPPWWPPPPPPPPP",
-      "PPPPPPPPPWWPPPPPPPPP",
-      "PPPPPPPPPYYPPPPPPPPP",
-      "WWPPPPPPPYYPPPPPPPWW",
-      "WWPPPPPPYYYYPPPPPPWW",
-      "PYPPPPPYYRRYYPPPPPYP",
-      "PYYPPPPYRRRRYPPPPYYP",
-      "PYYYPPYYRRRRYYPPYYYP",
-      "PPYYBBYYYRRYYYBBYYPP",
-      "PPYYBBYYYYYYYYBBYYPP",
-      "PPYYYYYYYYYYYYYYYYPP",
-      "PPOOOOOOOOOOOOOOOOPP",
-      "PPOROOROOROOROOROOPP",
-      "PPPPPPPPPPPPPPPPPPPP"
+      "NNNNNNNNNLLNNNNNNNNN",
+      "NNNNNNNNNLLNNNNNNNNN",
+      "NNNNNNNNNYYNNNNNNNNN",
+      "LLNNNNNNNYYNNNNNNNLL",
+      "LLNNNNNNYYYYNNNNNNLL",
+      "NYNNNNNYYRRYYNNNNNYN",
+      "NYYNNNNYRRRRYNNNNYYN",
+      "NYYYNNYYRRRRYYNNYYYN",
+      "NNYYBBYYYRRYYYBBYYNN",
+      "NNYYBBYYYYYYYYBBYYNN",
+      "NNYYYYYYYYYYYYYYYYNN",
+      "NNOOOOOOOOOOOOOOOONN",
+      "NNOROOROOROOROOROONN",
+      "NNNNNNNNNNNNNNNNNNNN"
     ],
     "columns": [
       [
         {
-          "color": 5,
+          "color": 7,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -3919,14 +3919,14 @@
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 27,
           "hidden": true,
           "link": -1,
@@ -3935,21 +3935,21 @@
       ],
       [
         {
-          "color": 5,
+          "color": 7,
           "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 35,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -3965,7 +3965,7 @@
       ],
       [
         {
-          "color": 5,
+          "color": 7,
           "miners": 30,
           "hidden": false,
           "link": -1,
@@ -3979,7 +3979,7 @@
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -3988,14 +3988,14 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 5,
+          "color": 7,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -4029,18 +4029,18 @@
     "slots": 5,
     "picture": [
       "....................",
-      "...LL........LL.....",
-      "..LLLLNGGGNGLLLL....",
-      "...LLNGGGNGGGLL.....",
-      "..GGNGGLLLLGNGGG....",
-      "..GNGGLLLLLLGGGNLLL.",
-      "..NGGLLLLLLLLGNLLLLL",
-      "..GGGLLLLLLLLNGLLLLL",
-      "..GGNGLLLLLLNGGGLLL.",
-      "..GNGGGLLLLNGGGN....",
-      "...LLGNGGGNGGLL.....",
-      "..LLLLGGGNGGLLLL....",
-      "...LL........LL.....",
+      "...YY........YY.....",
+      "..YYYYOGGGOGYYYY....",
+      "...YYOGGGOGGGYY.....",
+      "..GGOGGYYYYGOGGG....",
+      "..GOGGYYYYYYGGGOYYY.",
+      "..OGGYYYYYYYYGOYYYYY",
+      "..GGGYYYYYYYYOGYYYYY",
+      "..GGOGYYYYYYOGGGYYY.",
+      "..GOGGGYYYYOGGGO....",
+      "...YYGOGGGOGGYY.....",
+      "..YYYYGGGOGGYYYY....",
+      "...YY........YY.....",
       "...................."
     ],
     "columns": [
@@ -4053,14 +4053,14 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 9,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 17,
           "hidden": false,
           "link": -1,
@@ -4069,14 +4069,14 @@
       ],
       [
         {
-          "color": 7,
+          "color": 6,
           "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 8,
           "hidden": false,
           "link": 2,
@@ -4092,7 +4092,7 @@
       ],
       [
         {
-          "color": 2,
+          "color": 4,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -4106,7 +4106,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 8,
           "hidden": false,
           "link": 1,
@@ -4115,7 +4115,7 @@
       ],
       [
         {
-          "color": 2,
+          "color": 4,
           "miners": 12,
           "hidden": false,
           "link": -1,
@@ -4129,7 +4129,7 @@
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 20,
           "hidden": false,
           "link": -1,
@@ -4150,26 +4150,26 @@
     "name": "Hot Air Balloon",
     "slots": 6,
     "picture": [
-      "CCCCCCYOOOYYCCCCCC",
-      "CCCCCYYOOOYYRCCCCC",
-      "CCCCRYYOOOYYRRCCCC",
-      "CCCRRYYOOOYYRRYWWC",
-      "CCRRRYYOOOYYRRYYWC",
-      "CCRRRYYOOOYYRRYYCC",
-      "CCRRRYYOOOYYRRYYCC",
-      "CCRRRYYOOOYYRRYYCC",
-      "CCRRRYYOOOYYRRYYCC",
-      "CCRRRYYOOOYYRRYYCC",
-      "CCCRRYYOOOYYRRYCCC",
-      "CCCCRYYOOOYYRRCCCC",
-      "CCCCRRRRRRRRRCCCCC",
-      "CCCCCRRRRRRRCCCCCC",
-      "CWWWWWRRRRRCCCCCCC",
-      "CWWWWWWCNCNCCCCCCC",
-      "CCCCCCCCNCNCCCCCCC",
-      "CCCCCCCNNNNNCCCCCC",
-      "CCCCCCCNNNNNCCCCCC",
-      "CCCCCCCNNNNNCCCCCC"
+      "LLLLLLYOOOYYLLLLLL",
+      "LLLLLYYOOOYYRLLLLL",
+      "LLLLRYYOOOYYRRLLLL",
+      "LLLRRYYOOOYYRRYPPL",
+      "LLRRRYYOOOYYRRYYPL",
+      "LLRRRYYOOOYYRRYYLL",
+      "LLRRRYYOOOYYRRYYLL",
+      "LLRRRYYOOOYYRRYYLL",
+      "LLRRRYYOOOYYRRYYLL",
+      "LLRRRYYOOOYYRRYYLL",
+      "LLLRRYYOOOYYRRYLLL",
+      "LLLLRYYOOOYYRRLLLL",
+      "LLLLRRRRRRRRRLLLLL",
+      "LLLLLRRRRRRRLLLLLL",
+      "LPPPPPRRRRRLLLLLLL",
+      "LPPPPPPLNLNLLLLLLL",
+      "LLLLLLLLNLNLLLLLLL",
+      "LLLLLLLNNNNNLLLLLL",
+      "LLLLLLLNNNNNLLLLLL",
+      "LLLLLLLNNNNNLLLLLL"
     ],
     "columns": [
       [
@@ -4195,7 +4195,7 @@
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 11,
           "hidden": false,
           "link": -1,
@@ -4204,21 +4204,21 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 40,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 33,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": false,
           "link": -1,
@@ -4234,21 +4234,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 5,
           "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 32,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 25,
           "hidden": false,
           "link": -1,
@@ -4264,7 +4264,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 12,
           "hidden": false,
           "link": 1,
@@ -4280,7 +4280,7 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -4294,7 +4294,7 @@
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -4320,59 +4320,59 @@
     "name": "Robot",
     "slots": 5,
     "picture": [
-      "KKKKKKKKKKKKKKKKKK",
-      "KKKKKKKKDDKKKKKKKK",
-      "KKKKKKKKDDKKKKKKKK",
-      "KKKKAAAAAAAAAAKKKK",
-      "KKDDAAAAAAAAAADDKK",
-      "KKDDAACCAACCAADDKK",
-      "KKDDAACCAACCAADDKK",
-      "KKKKAAAAAAAAAAKKKK",
-      "KKKKAADDDDDDAAKKKK",
-      "KKKKAAAAAAAAAAKKKK",
-      "KKKKKKKKKKKKKKKKKK",
-      "AAABBBBBBBBBBBBAAA",
-      "AAABBBAAAAAABBBAAA",
-      "AAKBBBAAAAAABBBKAA",
-      "AAKBBBAAAAAABBBKAA",
-      "AAKBBBBBBBBBBBBKAA",
-      "KKKBBBBBBBBBBBBKKK",
-      "KKKKKDDDKKDDDKKKKK",
-      "KKKKKDDDKKDDDKKKKK",
-      "KKKKKDDDKKDDDKKKKK"
+      "PPPPPPPPPPPPPPPPPP",
+      "PPPPPPPPGGPPPPPPPP",
+      "PPPPPPPPGGPPPPPPPP",
+      "PPPPNNNNNNNNNNPPPP",
+      "PPGGNNNNNNNNNNGGPP",
+      "PPGGNNLLNNLLNNGGPP",
+      "PPGGNNLLNNLLNNGGPP",
+      "PPPPNNNNNNNNNNPPPP",
+      "PPPPNNGGGGGGNNPPPP",
+      "PPPPNNNNNNNNNNPPPP",
+      "PPPPPPPPPPPPPPPPPP",
+      "NNNBBBBBBBBBBBBNNN",
+      "NNNBBBNNNNNNBBBNNN",
+      "NNPBBBNNNNNNBBBPNN",
+      "NNPBBBNNNNNNBBBPNN",
+      "NNPBBBBBBBBBBBBPNN",
+      "PPPBBBBBBBBBBBBPPP",
+      "PPPPPGGGPPGGGPPPPP",
+      "PPPPPGGGPPGGGPPPPP",
+      "PPPPPGGGPPGGGPPPPP"
     ],
     "columns": [
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 37,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 37,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 28,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 14,
           "hidden": true,
           "link": -1,
@@ -4381,28 +4381,28 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 8,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 3,
           "miners": 13,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 10,
           "hidden": true,
           "link": -1,
@@ -4411,28 +4411,28 @@
       ],
       [
         {
-          "color": 11,
+          "color": 7,
           "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 23,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 3,
           "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 4
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 26,
           "hidden": false,
           "link": -1,
@@ -4441,28 +4441,28 @@
       ],
       [
         {
-          "color": 9,
+          "color": 5,
           "miners": 17,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 4
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 32,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 9,
+          "color": 5,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -4487,39 +4487,39 @@
     "name": "Whale",
     "slots": 5,
     "picture": [
-      "CCCWCCCWCCCCCCCCCCCCCC",
-      "CCCCCWCCCCCCCCCCCCCCCC",
-      "CCCCCWCCCCCCCCCCCCCCCC",
-      "CCCCCBBBBBBBBBBCCCCCCB",
-      "CCCBBBBBBBBBBBBBBCCCBB",
-      "CCBBBBBBBBBBBBBBBBCBBB",
-      "CBBBDDBBBBBBBBBBBBBBBB",
-      "CBBBBBBBBBBBBBBBBBBBBB",
-      "CBBBBBBBBBBBBBBBBBBBBB",
-      "CBWWWWWWWWWWWWWWWWBBBC",
-      "CCWWWWWWWWWWWWWWWWCCBB",
-      "CCCWWWWWWWWWWWWWWCCCCB",
-      "CCCCCWWWWWWWWWWCCCCCCC",
-      "DDDDDDDDDDDDDDDDDDDDDD"
+      "LLLYLLLYLLLLLLLLLLLLLL",
+      "LLLLLYLLLLLLLLLLLLLLLL",
+      "LLLLLYLLLLLLLLLLLLLLLL",
+      "LLLLLBBBBBBBBBBLLLLLLB",
+      "LLLBBBBBBBBBBBBBBLLLBB",
+      "LLBBBBBBBBBBBBBBBBLBBB",
+      "LBBBNNBBBBBBBBBBBBBBBB",
+      "LBBBBBBBBBBBBBBBBBBBBB",
+      "LBBBBBBBBBBBBBBBBBBBBB",
+      "LBYYYYYYYYYYYYYYYYBBBL",
+      "LLYYYYYYYYYYYYYYYYLLBB",
+      "LLLYYYYYYYYYYYYYYLLLLB",
+      "LLLLLYYYYYYYYYYLLLLLLL",
+      "NNNNNNNNNNNNNNNNNNNNNN"
     ],
     "columns": [
       [
         {
-          "color": 10,
+          "color": 4,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 16,
           "hidden": false,
           "link": -1,
           "lock": 4
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 18,
           "hidden": true,
           "link": -1,
@@ -4528,21 +4528,21 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 26,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 30,
           "hidden": false,
           "link": -1,
@@ -4551,21 +4551,21 @@
       ],
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 31,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 17,
           "hidden": true,
           "link": -1,
@@ -4574,21 +4574,21 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 30,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 28,
           "hidden": false,
           "link": -1,
@@ -4597,14 +4597,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 21,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 27,
           "hidden": true,
           "link": -1,
@@ -4625,41 +4625,41 @@
     "name": "Pumpkin",
     "slots": 6,
     "picture": [
-      "DDDDDDDDDDDDDDDDDDDD",
-      "DDDDDDDDDGGLLLLDDDDD",
-      "DDDDDDDDDGGLLLLDDDDD",
-      "DDDDDDDOOGGOODDDDDDD",
-      "DDDDONOOOONOOOONDDDD",
-      "DDDOONDOOONOODONODDD",
-      "DDOOODDDOONODDDNOODD",
-      "DOOOONOOOONOOOONOOOD",
-      "DOOOONOOOONOOOONOOOD",
-      "OOOOONOOOONOOOONOOOO",
-      "DOOOONOOOONOOOONOOOD",
-      "DOOOODDODDDDODDNOOOD",
-      "DDOOODDDDDDDDDDNOODD",
-      "DDDOONOOOONOOOONODDD",
-      "DDDDONOOOONOOOONDDDD",
-      "DDDDDDDOOONOODDDDDDD"
+      "NNNNNNNNNNNNNNNNNNNN",
+      "NNNNNNNNNGGYYYYNNNNN",
+      "NNNNNNNNNGGYYYYNNNNN",
+      "NNNNNNNOOGGOONNNNNNN",
+      "NNNNOROOOOROOOORNNNN",
+      "NNNOORNOOOROONORONNN",
+      "NNOOONNNOORONNNROONN",
+      "NOOOOROOOOROOOOROOON",
+      "NOOOOROOOOROOOOROOON",
+      "OOOOOROOOOROOOOROOOO",
+      "NOOOOROOOOROOOOROOON",
+      "NOOOONNONNNNONNROOON",
+      "NNOOONNNNNNNNNNROONN",
+      "NNNOOROOOOROOOORONNN",
+      "NNNNOROOOOROOOORNNNN",
+      "NNNNNNNOOOROONNNNNNN"
     ],
     "columns": [
       [
         {
-          "color": 7,
+          "color": 0,
           "miners": 29,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 31,
           "hidden": false,
           "link": -1,
           "lock": 3
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 14,
           "hidden": true,
           "link": -1,
@@ -4668,21 +4668,21 @@
       ],
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 10,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -4691,21 +4691,21 @@
       ],
       [
         {
-          "color": 12,
+          "color": 7,
           "miners": 38,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 27,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 21,
           "hidden": true,
           "link": -1,
@@ -4721,14 +4721,14 @@
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 24,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 25,
           "hidden": false,
           "link": -1,
@@ -4737,21 +4737,21 @@
       ],
       [
         {
-          "color": 1,
+          "color": 6,
           "miners": 35,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 14,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 4,
           "miners": 8,
           "hidden": true,
           "link": -1,
@@ -4780,35 +4780,35 @@
       "......................",
       "BBBBBBBBBBBBB.........",
       "BBBBBBBBBBBBB.........",
-      "BBWWWWWWWWWBBRRRRRR...",
-      "BBWWWWWWWWWBBRCCCRR...",
-      "BBWWWWWWWWWBBRCCCRRR..",
-      "BBWWWWWWWWWBBRRRRRRRR.",
+      "BBYYYYYYYYYBBRRRRRR...",
+      "BBYYYYYYYYYBBRLLLRR...",
+      "BBYYYYYYYYYBBRLLLRRR..",
+      "BBYYYYYYYYYBBRRRRRRRR.",
       "BBBBBBBBBBBBBRRRRRRRRR",
-      "BBBDDBBBBBBBBRRDDRRRR.",
-      "AADDDDAAAAAAAADDDDAAAA",
-      "..DAAD........DAAD....",
-      "..DDDD........DDDD....",
-      "...DD..........DD....."
+      "BBBGGBBBBBBBBRRGGRRRR.",
+      "NNGGGGNNNNNNNNGGGGNNNN",
+      "..GNNG........GNNG....",
+      "..GGGG........GGGG....",
+      "...GG..........GG....."
     ],
     "columns": [
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 25,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 14,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 3,
           "miners": 8,
           "hidden": false,
           "link": -1,
@@ -4824,14 +4824,14 @@
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 9,
           "hidden": false,
           "link": 2,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 4,
           "miners": 13,
           "hidden": false,
           "link": -1,
@@ -4840,7 +4840,7 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 10,
           "hidden": false,
           "link": -1,
@@ -4854,7 +4854,7 @@
           "lock": 0
         },
         {
-          "color": 8,
+          "color": 1,
           "miners": 12,
           "hidden": true,
           "link": -1,
@@ -4863,14 +4863,14 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 6,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 3,
           "miners": 20,
           "hidden": false,
           "link": 1,
@@ -4879,14 +4879,14 @@
       ],
       [
         {
-          "color": 8,
+          "color": 1,
           "miners": 19,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 7,
           "miners": 18,
           "hidden": true,
           "link": -1,
@@ -4908,41 +4908,41 @@
     "name": "Bee",
     "slots": 5,
     "picture": [
-      "LLLLLLLLLLLLLLLLLLLL",
-      "LLLLWWWWLLLWWWWLLLLL",
-      "LLLWWWWWWLWWWWWWLLLL",
-      "LLWWWWWWWWWWWWWWWLLL",
-      "LLWWWWWWWWWWWWWWWLLL",
-      "LLLWWWWYYYDYYWWWLLLL",
-      "LDLDYYDYYYDYYYDYLLLL",
-      "LDLDYYDYYYDYYYDYYLLL",
-      "LDDDYYDYYYDYYYDYYYLL",
-      "LDWDYYDYYYDYYYDYYYDL",
-      "LDDDYYDYYYDYYYDYYYDL",
-      "LDDDYYDYYYDYYYDYYYLL",
-      "LLLYYYDYYYDYYYDYYLLL",
-      "LLLLYYDYYYDYYYDYLLLL",
-      "LLLLLLLYYYDYYLLLLLLL",
-      "LLLLLLLLLLLLLLLLLLLL"
+      "GGGGGGGGGGGGGGGGGGGG",
+      "GGGGLLLLGGGLLLLGGGGG",
+      "GGGLLLLLLGLLLLLLGGGG",
+      "GGLLLLLLLLLLLLLLLGGG",
+      "GGLLLLLLLLLLLLLLLGGG",
+      "GGGLLLLYYYNYYLLLGGGG",
+      "GNGNYYNYYYNYYYNYGGGG",
+      "GNGNYYNYYYNYYYNYYGGG",
+      "GNNNYYNYYYNYYYNYYYGG",
+      "GNLNYYNYYYNYYYNYYYNG",
+      "GNNNYYNYYYNYYYNYYYNG",
+      "GNNNYYNYYYNYYYNYYYGG",
+      "GGGYYYNYYYNYYYNYYGGG",
+      "GGGGYYNYYYNYYYNYGGGG",
+      "GGGGGGGYYYNYYGGGGGGG",
+      "GGGGGGGGGGGGGGGGGGGG"
     ],
     "columns": [
       [
         {
-          "color": 2,
+          "color": 3,
           "miners": 12,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 3,
           "miners": 10,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 3,
           "miners": 16,
           "hidden": false,
           "link": -1,
@@ -4951,21 +4951,21 @@
       ],
       [
         {
-          "color": 10,
+          "color": 2,
           "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 2,
+          "color": 3,
           "miners": 37,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 33,
           "hidden": false,
           "link": 2,
@@ -4974,21 +4974,21 @@
       ],
       [
         {
-          "color": 2,
+          "color": 3,
           "miners": 30,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 12,
+          "color": 7,
           "miners": 10,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 10,
+          "color": 2,
           "miners": 28,
           "hidden": false,
           "link": 2,
@@ -4997,7 +4997,7 @@
       ],
       [
         {
-          "color": 2,
+          "color": 3,
           "miners": 21,
           "hidden": false,
           "link": -1,
@@ -5052,50 +5052,50 @@
     "name": "Treasure Chest",
     "slots": 5,
     "picture": [
-      "CCCCCCCCCCCCCCCCCCCCCC",
-      "CCCCCCCYYYYYYYYCCCCCCC",
-      "CCCCCCCYYYYYYYYCCCCCCC",
-      "CCCCCCCNNYYYYNNCCCCCCC",
-      "CCCNONNNNNNNNNNNNONCCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCNNONNNNNAANNNNNONNCC",
-      "CCOOOOOOOOAAOOOOOOOOCC",
-      "CCNNONNNNNAANNNNNONNCC",
-      "CCNNONNNNNAANNNNNONNCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCNNONNNNNNNNNNNNONNCC",
-      "CCOOOOOOOOOOOOOOOOOOCC",
+      "LLLLLLLLLLLLLLLLLLLLLL",
+      "LLLLLLLYYYYYYYYLLLLLLL",
+      "LLLLLLLYYYYYYYYLLLLLLL",
+      "LLLLLLLRRYYYYRRLLLLLLL",
+      "LLLRORRRRRRRRRRRRORLLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLRRORRRRRBBRRRRRORRLL",
+      "LLOOOOOOOOBBOOOOOOOOLL",
+      "LLRRORRRRRBBRRRRRORRLL",
+      "LLRRORRRRRBBRRRRRORRLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLRRORRRRRRRRRRRRORRLL",
+      "LLOOOOOOOOOOOOOOOOOOLL",
       "YYYYYYYYYYYYYYYYYYYYYY",
       "YYYYYYYYYYYYYYYYYYYYYY"
     ],
     "columns": [
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 39,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 11,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 18,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 19,
           "hidden": true,
           "link": -1,
@@ -5111,21 +5111,21 @@
           "lock": 0
         },
         {
-          "color": 11,
+          "color": 1,
           "miners": 8,
           "hidden": false,
           "link": -1,
           "lock": 3
         },
         {
-          "color": 1,
+          "color": 6,
           "miners": 35,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 24,
           "hidden": false,
           "link": -1,
@@ -5134,21 +5134,21 @@
       ],
       [
         {
-          "color": 6,
+          "color": 2,
           "miners": 26,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 38,
           "hidden": true,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 15,
           "hidden": false,
           "link": -1,
@@ -5157,21 +5157,21 @@
       ],
       [
         {
-          "color": 7,
+          "color": 0,
           "miners": 22,
           "hidden": false,
           "link": -1,
           "lock": 0
         },
         {
-          "color": 6,
+          "color": 2,
           "miners": 23,
           "hidden": false,
           "link": 1,
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 28,
           "hidden": false,
           "link": 2,
@@ -5194,7 +5194,7 @@
           "lock": 0
         },
         {
-          "color": 7,
+          "color": 0,
           "miners": 26,
           "hidden": false,
           "link": 2,

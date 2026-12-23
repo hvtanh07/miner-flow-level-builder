@@ -52,6 +52,26 @@ export function placeElements(lv,p,r){
 
 
 const title=a=>a.replace(/([A-Z])/g,' $1').replace(/^./,ch=>ch.toUpperCase());
+/* The pictures are drawn with the tool's first 13-color palette. recolor() moves a level onto the GDD's 8 colors:
+   each old color takes the first free color on its list, so no two colors of one level end up the same (a level
+   has at most 8 colors). Shapes, carts and elements stay as they are. */
+const RECOLOR={R:'RPO',O:'OYR',Y:'YO',G:'GLB',B:'BLN',P:'NPB',K:'PRN',C:'LB',L:'GYL',N:'ORN',W:'LYP',A:'BNL',D:'NBG'};
+const OLD_ORDER='ROYGBPKCLNWAD';
+export function recolorMap(letters){
+  const used=new Set(),map={};
+  [...OLD_ORDER].filter(k=>letters.includes(k)).forEach(k=>{
+    const c=[...RECOLOR[k]].find(x=>!used.has(x))||COLOR_KEYS.find(x=>!used.has(x));
+    if(!c)throw new Error('more than 8 colors in one level');map[k]=c;used.add(c);});
+  return map;
+}
+export function recolor(lv){
+  const m=recolorMap([...new Set(lv.WallRows.join('').replace(/\./g,''))].join(''));
+  lv.WallRows=lv.WallRows.map(r=>[...r].map(ch=>m[ch]||ch).join(''));
+  lv.Columns.forEach(col=>col.forEach(c=>{c.Color=m[c.Color]||c.Color;}));
+  lv.Colors=COLOR_KEYS.filter(k=>Object.values(m).includes(k)).join('');
+  return lv;
+}
+
 /* Builds PLAN[i] as level first+i. p.slotLock adds one more slot at the end, locked with that counter (as in the
    team's sample files: 5 open slots + 1 locked). */
 export function buildLevels(PLAN,ART,first=1,only=0){
@@ -71,6 +91,7 @@ export function buildLevels(PLAN,ART,first=1,only=0){
       const lv=normalize({Level:i+1,Name:p.name||title(p.art),Difficulty:p.diff||0,Colors:colorsOf(rows),SlotCount:slots,SlotLocks:locks,WallRows:rows,Columns:[],BlockedQueue:null});
       lv.Columns=genCarts(lv,{columns:q.cols,min:q.min,max:q.max,step:q.step,mix:q.mix,rand:r});
       placeElements(lv,p,r);
+      recolor(lv);
       if(check(lv).length)continue;
       const s=simulate(lv,{runs:16,think:0.5,seed:7});
       const rate=s.wins/s.runs,score=-Math.abs(rate-p.want);

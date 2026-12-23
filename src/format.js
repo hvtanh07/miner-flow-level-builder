@@ -24,31 +24,34 @@ export const VERSION=1;
 export const KEYS=['Level','Name','Difficulty','Colors','SlotCount','SlotLocks','WallRows','Columns','BlockedQueue'];
 export const CART_KEYS=['Color','Miners','Hidden','Lock','Link'];
 
-/* Color letters. None are confirmed by the game yet; the hex values are picked to read well in the tool. */
+/* The 8 colors of the GDD's color list (Core game object concept), in the GDD's order. The color number in the
+   level file is the place in that list counted from 0: it matches every number in the team's sample files
+   (L 2, Y 4, P 5, N 7, W 10). Hex values are the GDD's. Letters L, Y, P, N come from the sample files; R, B, G, O
+   are the tool's own until the game says otherwise. */
 export const PALETTE=[
-  {k:'R',name:'Red',hex:'#E5484D'},
-  {k:'O',name:'Orange',hex:'#F27A1A'},
-  {k:'Y',name:'Yellow',hex:'#F5C21A'},
-  {k:'L',name:'Lime',hex:'#9BD13A'},
-  {k:'G',name:'Green',hex:'#2FB457'},
-  {k:'C',name:'Cyan',hex:'#45C8E6'},
-  {k:'B',name:'Blue',hex:'#2F6FEB'},
-  {k:'P',name:'Purple',hex:'#7B4DDB'},
-  {k:'K',name:'Pink',hex:'#EE5FAE'},
-  {k:'N',name:'Brown',hex:'#9A5B2E'},
-  {k:'W',name:'White',hex:'#F2F4F8'},
-  {k:'A',name:'Gray',hex:'#8A93A6'},
-  {k:'D',name:'Black',hex:'#2B2F3A'},
+  {k:'R',n:0,name:'Red',hex:'#D9363E'},
+  {k:'B',n:1,name:'Blue',hex:'#2563EB'},
+  {k:'L',n:2,name:'Light blue',hex:'#22B8D1'},
+  {k:'G',n:3,name:'Green',hex:'#1B8641'},
+  {k:'Y',n:4,name:'Yellow',hex:'#F4BE0B'},
+  {k:'P',n:5,name:'Pink',hex:'#F472B6'},
+  {k:'O',n:6,name:'Orange',hex:'#F58220'},
+  {k:'N',n:7,name:'Purple',hex:'#7C4DDB'},
+];
+/* Colors the GDD lists after the 8 (seen in the references only). The tool reads them so a team file that uses one
+   loads without losing it, but they are not in the palette and the checks flag them. */
+export const EXTRA_COLORS=[
+  {k:'H',n:8,name:'Brown',hex:'#9A5B2E'},
+  {k:'D',n:9,name:'Dark blue',hex:'#1E2A8A'},
+  {k:'W',n:10,name:'White',hex:'#F3F1EA'},
 ];
 export const COLOR_KEYS=PALETTE.map(p=>p.k);
-/* Letter -> color number in the standard file. L 2, Y 4, P 5, N 7, W 10 come from the sample files;
-   the other numbers are a guess until the game's full color list is known. */
-export const STD_COLOR={R:0,O:1,L:2,G:3,Y:4,P:5,C:6,N:7,B:8,K:9,W:10,A:11,D:12};
-export const STD_CONFIRMED='LYPNW';
-const STD_LETTER=Object.fromEntries(Object.entries(STD_COLOR).map(([k,v])=>[v,k]));
-export const LIGHT=new Set(['W','Y','L','C']);
-export const colorHex=k=>(PALETTE.find(p=>p.k===k)||{hex:'#888'}).hex;
-export const colorName=k=>(PALETTE.find(p=>p.k===k)||{name:k}).name;
+const ALL_COLORS=[...PALETTE,...EXTRA_COLORS];
+export const STD_COLOR=Object.fromEntries(ALL_COLORS.map(p=>[p.k,p.n]));
+const STD_LETTER=Object.fromEntries(ALL_COLORS.map(p=>[p.n,p.k]));
+export const LIGHT=new Set(['L','Y','P','O','W']);
+export const colorHex=k=>(ALL_COLORS.find(p=>p.k===k)||{hex:'#888'}).hex;
+export const colorName=k=>(ALL_COLORS.find(p=>p.k===k)||{name:k}).name;
 export const EMPTY='.';
 export const DIFFICULTY=[{v:0,name:'Normal'},{v:1,name:'Hard'},{v:2,name:'Super hard'}];
 export const LIMITS={minColumns:1,maxColumns:5,minMiners:5,maxMiners:40,maxSlots:6,maxWall:48};
@@ -56,14 +59,14 @@ export const LIMITS={minColumns:1,maxColumns:5,minMiners:5,maxMiners:40,maxSlots
 export function blankLevel(n){
   const rows=[
     '..BBBB..',
-    '.BCCCCB.',
-    'BCCWWCCB',
-    'BCWWWWCB',
-    'BCCWWCCB',
-    '.BCCCCB.',
+    '.BLLLLB.',
+    'BLLYYLLB',
+    'BLYYYYLB',
+    'BLLYYLLB',
+    '.BLLLLB.',
     '..BBBB..'];
-  return normalize({Level:n||1,Difficulty:0,Colors:'BCW',SlotCount:5,SlotLocks:[0,0,0,0,0],WallRows:rows,
-    Columns:[[{Color:'B',Miners:10},{Color:'W',Miners:8}],[{Color:'C',Miners:10},{Color:'B',Miners:8}],[{Color:'C',Miners:8}]],BlockedQueue:null});
+  return normalize({Level:n||1,Difficulty:0,Colors:'BLY',SlotCount:5,SlotLocks:[0,0,0,0,0],WallRows:rows,
+    Columns:[[{Color:'B',Miners:10},{Color:'Y',Miners:8}],[{Color:'L',Miners:10},{Color:'B',Miners:8}],[{Color:'L',Miners:8}]],BlockedQueue:null});
 }
 
 /* Cart: keys in a fixed order, element keys only when set. */
@@ -219,7 +222,9 @@ export function check(lv){
   const bad=t=>out.push({lvl:'bad',t}),warn=t=>out.push({lvl:'warn',t});
   const colors=String(lv.Colors||'');
   if(!colors.length)bad('Colors is empty.');
-  [...colors].forEach(k=>{if(!COLOR_KEYS.includes(k))bad(`Colors has "${k}", which is not a known color letter.`);});
+  [...colors].forEach(k=>{if(COLOR_KEYS.includes(k))return;
+    if(k in STD_COLOR)warn(`Colors has "${k}" (${colorName(k)}), which is not one of the GDD's 8 colors.`);
+    else bad(`Colors has "${k}", which is not a known color letter.`);});
   if(new Set(colors).size!==colors.length)warn('Colors lists a color twice.');
   // wall
   const rows=lv.WallRows||[];
