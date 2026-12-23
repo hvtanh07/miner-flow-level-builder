@@ -234,7 +234,7 @@ export function check(lv){
   const n=+lv.SlotCount;
   if(!(n>0))bad('SlotCount must be above 0.');
   if(n>LIMITS.maxSlots)warn(`SlotCount is ${n}. RV Slot caps a level at ${LIMITS.maxSlots} slots, so a level should start below that.`);
-  else if(n===LIMITS.maxSlots)warn(`SlotCount is ${n}, the RV Slot cap: the RV Slot ad can't add a slot in this level.`);
+  else if(n===LIMITS.maxSlots&&!(lv.SlotLocks||[]).some(x=>x>0))warn(`SlotCount is ${n}, the RV Slot cap: the RV Slot ad can't add a slot in this level.`);
   const locks=lv.SlotLocks||[];
   if(locks.length!==n)bad(`SlotLocks has ${locks.length} numbers, SlotCount is ${n}.`);
   if(n>0&&locks.length&&locks.every(x=>x>0))bad('Every slot is locked: no cart can ever go up, so no lock can open.');
