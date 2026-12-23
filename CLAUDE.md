@@ -11,4 +11,4 @@ When asked to write or update level data in the sheet:
 
 # Level format
 
-The format is the game's standard format (team sample files in `tests/samples/`, 2026-12-21). Keys are in README.md. Colors are the GDD's 8 (PALETTE in `src/format.js`); the number is the place in the GDD list from 0.js`). Old v1 files still import.
+The format is the game's standard format (team sample files in `tests/samples/`, 2026-12-21). Keys are in README.md. Colors are the GDD's 8 (PALETTE in `src/format.js`); the number is the place in the GDD list from 0. Old v1 files still import.
